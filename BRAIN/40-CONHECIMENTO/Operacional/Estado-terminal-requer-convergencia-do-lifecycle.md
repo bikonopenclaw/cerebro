@@ -23,7 +23,11 @@ relationships:
   target: BRAIN/01-DIARIO/Semanal/2026-W47.md
   reason: Consolida camadas independentes, identidade composta de ownership e releitura do estado corrente antes de adotar ou repetir resultado.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-22-weekly.json
-updated: '2026-11-22T06:00:00Z'
+- type: derived_from
+  target: BRAIN/01-DIARIO/Semanal/2026-W48.md
+  reason: Separa release, execução, fechamento administrativo, completude do conteúdo e efeitos de negócio.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-29-weekly.json
+updated: '2026-11-29T06:00:00Z'
 ---
 
 # Estado terminal requer convergencia do lifecycle
@@ -31,9 +35,9 @@ updated: '2026-11-22T06:00:00Z'
 ```yaml
 categoria: operacional
 tipo: aprendizado_permanente
-fonte: consolidacao semanal 2026-W35, teste controlado de relatorios operacionais em 2026-09-02, publicacao Instagram Bikon em 2026-09-10, lifecycle ad-hoc ARX em 2026-09-16, consolidacao semanal 2026-W38, revisão documental de 2026-10-11 e consolidações semanais 2026-W42/W43/W46/W47
+fonte: consolidacao semanal 2026-W35, teste controlado de relatorios operacionais em 2026-09-02, publicacao Instagram Bikon em 2026-09-10, lifecycle ad-hoc ARX em 2026-09-16, consolidacao semanal 2026-W38, revisão documental de 2026-10-11 e consolidações semanais 2026-W42/W43/W46/W47/W48
 confiabilidade: alta
-ultima_revisao: 2026-11-22
+ultima_revisao: 2026-11-29
 tags: [lifecycle, execucao, registry, cgroup, terminalidade, reconciliacao, supervisao, transcript, produto-duravel, aceite]
 ```
 
@@ -85,6 +89,12 @@ No mesmo período, a identificação de Fábio chegou em conversa depois do cort
 A coleta WhatsApp de 14/11 mostrou que `RUN`, `PRODUCT`, `PIPELINE` e `DELIVERY` podem encerrar em estados diferentes: houve anomalia intermediária no run, mas o mesmo processo fechou com produto e gates produtivos `PASS`; a entrega permaneceu `NOT_REQUESTED`. Nenhuma dessas camadas deve herdar automaticamente o rótulo da outra.
 
 A mesma semana reforçou dois critérios antes de adotar fechamento ou repetir trabalho. Primeiro, ownership nativo deve coincidir por identidade composta — controller, origem, `run_id`, sessão filha e tarefa — e falhar fechado quando qualquer componente divergir. Segundo, a referência externa precisa ser relida: o histórico ARX ligado a `#2196` coexistiu com estado corrente em `#2241` e condição diferente. Callback solto, texto semelhante ou memória histórica não substituem convergência por identidade e estado atual. Síntese em [[01-DIARIO/Semanal/2026-W47|W47]].
+
+## Fechamento administrativo sem completude herdada — semana 2026-W48
+
+A Ronda de 25/11 confirmou promoção de release, ticket `#2259`, resumo privado, fechamento `Resolvido/5000`, painel e controlador `SUCCESS/IDLE`. O mesmo ciclo congelou **5/6** respostas, manteve Backups dos clientes sem resposta e registrou o checkpoint de 13:00 como expirado. O lifecycle administrativo convergiu para o contrato daquele controle; o conteúdo operacional não ficou completo por herança.
+
+A evidência NinjaOne reforçou a separação: publicação byte a byte e consulta peer read-only permitiram reutilizar a mesma identidade sem recoleta, mas falhas intermediárias de rota continuaram fatos próprios. Um fechamento robusto deve registrar separadamente **release/configuração**, **execução**, **produto**, **completude**, **efeitos externos**, **entrega/aceite** e **saúde futura**. Terminalidade em um eixo não preenche os demais, e recuperação deve reutilizar identidade aceita sem replay. Síntese em [[01-DIARIO/Semanal/2026-W48|W48]].
 
 ## Relacoes
 

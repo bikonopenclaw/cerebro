@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-11-25T02:00:00Z'
+updated: '2026-11-29T06:00:00Z'
 relationships:
 - type: derived_from
   target: BRAIN/01-DIARIO/Semanal/2026-W39.md
@@ -56,6 +56,10 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-11-24.md
   reason: Distingue prova concreta de transporte Telegram de status semântico não reconhecido pelo provider.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-24-daily.json
+- type: derived_from
+  target: BRAIN/01-DIARIO/Semanal/2026-W48.md
+  reason: Separa resposta técnica, transporte, snapshot temporal e item sem resposta como evidências de camadas distintas.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-29-weekly.json
 ---
 
 # Ausência de evidência não é status operacional
@@ -63,9 +67,9 @@ relationships:
 ```yaml
 categoria: operacional
 tipo: aprendizado_permanente
-fonte: consolidação semanal 2026-W28; Portal 213 Stage 1B R2.4 em 2026-08-20; qualificacao mensal ARX em 2026-09-08/09; fechamento semanal Relatorios Operacionais em 2026-09-14; consolidacao semanal 2026-W38; consolidações semanais 2026-W42/W43/W46/W47; piloto read-only de status Telegram em 2026-11-24
+fonte: consolidação semanal 2026-W28; Portal 213 Stage 1B R2.4 em 2026-08-20; qualificacao mensal ARX em 2026-09-08/09; fechamento semanal Relatorios Operacionais em 2026-09-14; consolidacao semanal 2026-W38; consolidações semanais 2026-W42/W43/W46/W47/W48; piloto read-only de status Telegram em 2026-11-24
 confiabilidade: alta
-ultima_revisao: 2026-11-24
+ultima_revisao: 2026-11-29
 tags: [monitoramento, evidencia, recencia, revalidacao, ninjaone, backup, hyper-v, operacao, checkpoint, cobertura-temporal, paginacao, canario, prova-estreita]
 ```
 
@@ -303,3 +307,9 @@ No canal Telegram padrão, o ingresso do pedido e um envio direto com ACK `messa
 Essas provas não se anulam nem são intercambiáveis. O ACK sustenta o transporte concreto observado; HTTP 200 sustenta resposta do endpoint; valor não reconhecido impede classificar o estado semântico do provider. O consumidor deve mapear explicitamente o vocabulário aceito e falhar fechado para valores desconhecidos, sem converter resposta técnica em “conectado” ou “desconectado” e sem repetir a consulta para obter status conveniente.
 
 Fonte: sessão main `12be8775-f7ab-4326-a0d7-9c3a862fa59d`, linhas 8–33, e sessões Sentinel `8644b8ef-bb7e-4dd6-a286-f6fdee4e8249`, `e1aa6c51-9f0a-42f8-bec3-456920cc2cbe` e `c09e3a6a-3a36-4b64-9871-c4dee9046764`, linhas 5–8; identidades no recibo diário de 24/11.
+
+## Evidência estreita não preenche item ausente — semana 2026-W48
+
+A semana reuniu sinais positivos e lacunas que coexistem sem se corrigir. Ingresso e ACK Telegram provaram uma interação concreta; HTTP 200 provou resposta do endpoint; valor não reconhecido impediu classificar o status do provider. Na Ronda, ticket, resumo, fechamento e painel foram confirmados, mas **Backups dos clientes** permaneceu sem resposta e o checkpoint de 13:00 expirou. Na evidência NinjaOne, cópias idênticas por hash provaram integridade dos bytes observados, não leitura humana, atualidade além da referência ou saúde geral do tenant.
+
+A regra é manter cada conclusão na sua camada e no seu instante: resposta técnica não vira significado operacional; sucesso administrativo não vira verificação; hash não vira atualidade; snapshot não vira histórico completo; ausência de resposta não vira `OK` ou falha. Evidência posterior, quando existir, precisa de identidade temporal própria e não deve reescrever o snapshot congelado. Síntese em [[01-DIARIO/Semanal/2026-W48|W48]].

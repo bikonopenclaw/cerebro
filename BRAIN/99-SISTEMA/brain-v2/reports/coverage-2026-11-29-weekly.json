@@ -1,0 +1,436 @@
+{
+  "schema_version": "1.0",
+  "cycle": "weekly",
+  "cycle_at": "2026-11-29T06:00:00Z",
+  "job_id": "1a1ed29a-fd45-4c5f-93f6-c3b556a2743c",
+  "run_id": "fff44a8d-701c-4212-ac10-c707df2f4f6f",
+  "session_key": "agent:main:cron:1a1ed29a-fd45-4c5f-93f6-c3b556a2743c:run:fff44a8d-701c-4212-ac10-c707df2f4f6f",
+  "recovery_instruction": "OPENCLAW_OPERATIONAL_RECOVERY_20261003_V1",
+  "focal_correction": "CORREÇÃO FOCAL 01/11/2026 — chamadas completas e leituras opcionais",
+  "base_commit": "12d65d8230b194bd10fa7b9e0dd4b51002f1bc95",
+  "product_state": "PRODUCT_INCOMPLETE",
+  "local_synthesis_state": "PRODUCED_DOCUMENTARY_PARTIAL",
+  "coverage_complete": false,
+  "blocked_product": "Cobertura integral dos sete dias e das fontes primárias inventariadas. A síntese documental disponível não encerra o histórico vivo.",
+  "window": {
+    "reference_utc": "2026-11-29T06:00:00Z",
+    "diary_dates_inclusive": [
+      "2026-11-23",
+      "2026-11-29"
+    ],
+    "iso_week": "2026-W48",
+    "timezone": "America/Sao_Paulo",
+    "sunday_still_open": true
+  },
+  "scope": "Leitura integral dos cinco diários existentes, continuidade W47, governança central, recorte estruturado dos cinco recibos diários e deduplicação lexical. Não houve revisão integral nova de conversas brutas, trajectories, sessões Codex, memórias, payloads, anexos, serviços ou providers.",
+  "sources_reviewed": [
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-11-23.md",
+      "path_base": "brain",
+      "sha256": "1fae9fadd1ce6d65ac147513054b6cfc37e2ccad94d248dc34bea9feaf9e8aeb",
+      "bytes": 5161,
+      "read_scope": "Documento completo",
+      "disposition": "Métricas WhatsApp, divergência de janela, bloqueio ARX #2241 e limites de transporte/aceite.",
+      "target_notes": [
+        "BRAIN/01-DIARIO/Semanal/2026-W48.md",
+        "BRAIN/40-CONHECIMENTO/Operacional/Contagem-nao-e-percentual-de-conclusao.md"
+      ]
+    },
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-11-24.md",
+      "path_base": "brain",
+      "sha256": "11a5bc7c2faf0e8de9c6595f5aed9c18b5b5d566dd31c28adf72c1117e09191c",
+      "bytes": 5881,
+      "read_scope": "Documento completo",
+      "disposition": "Snapshot NinjaOne e separação entre HTTP 200, vocabulário do provider e transporte Telegram.",
+      "target_notes": [
+        "BRAIN/01-DIARIO/Semanal/2026-W48.md",
+        "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md"
+      ]
+    },
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-11-25.md",
+      "path_base": "brain",
+      "sha256": "0d5e3479c0bfd79638d45daf36a6c36e5e6b308293dae78d58fc3179219b9279",
+      "bytes": 7929,
+      "read_scope": "Documento completo",
+      "disposition": "Release/ciclo da Ronda, 5/6 respostas, checkpoint expirado, reutilização da evidência NinjaOne e falhas de rota.",
+      "target_notes": [
+        "BRAIN/01-DIARIO/Semanal/2026-W48.md",
+        "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md",
+        "BRAIN/40-CONHECIMENTO/Operacional/Estado-terminal-requer-convergencia-do-lifecycle.md"
+      ]
+    },
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-11-26.md",
+      "path_base": "brain",
+      "sha256": "5b65d4ba05cf3dba26643f1063c23ab26ac2a08b7ce49ca80c1da15a715f4add",
+      "bytes": 3768,
+      "read_scope": "Documento completo",
+      "disposition": "Continuidade por identidade sem delta temático nem promoção de sync a cobertura.",
+      "target_notes": [
+        "BRAIN/01-DIARIO/Semanal/2026-W48.md"
+      ]
+    },
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-11-27.md",
+      "path_base": "brain",
+      "sha256": "41d6b06193d22052b9c3f60a60f3122c872601c217d0f64b7021a2f8f2211dc3",
+      "bytes": 3772,
+      "read_scope": "Documento completo",
+      "disposition": "Continuidade por identidade, preservação de pendências e ausência de novidade artificial.",
+      "target_notes": [
+        "BRAIN/01-DIARIO/Semanal/2026-W48.md"
+      ]
+    }
+  ],
+  "governance_and_continuity_read": [
+    {
+      "path": "BRAIN/99-SISTEMA/FILOSOFIA.md",
+      "path_base": "brain",
+      "sha256": "d4b9e39d381debdc2bce19bbd7d4b1d4ae7d9337859cbb503b5542ca0483598f",
+      "bytes": 8482,
+      "read_scope": "Documento completo",
+      "disposition": "Critérios de relevância, promoção, conexão e arquivamento aplicados."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/ROTINA-CONSOLIDACAO.md",
+      "path_base": "brain",
+      "sha256": "53ff9e88f0d6347545eb7cf0f58b5b819cb2cd8add324b134f0f836f43f51ae8",
+      "bytes": 6961,
+      "read_scope": "Documento completo",
+      "disposition": "Rotina semanal, inventário, recibo e separação Git/transporte aplicados."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/CONFIG.md",
+      "path_base": "brain",
+      "sha256": "9c30d7fdd2df9e7b6b6e28b4eabdb585c6c59e5c92cdaeb02b378db9a37658bd",
+      "bytes": 6594,
+      "read_scope": "Linhas 1–220 e estrutura oficial",
+      "disposition": "Critérios de relevância e responsabilidade do Brain aplicados."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/governance/semantic-coverage-and-archive.md",
+      "path_base": "brain",
+      "sha256": "22fc1d904a547a25eebc45074aba6bfc2b330c26ebd59ce786a62f2ed2b2aa2a",
+      "bytes": 11520,
+      "read_scope": "Documento completo",
+      "disposition": "Cobertura, retenção, relações e limites do arquivamento aplicados."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/Semanal/2026-W47.md",
+      "path_base": "brain",
+      "sha256": "89f3643c4ba6ea79a39df72b170d18f4f21fd4471e7d615fdf484fd0e88973ed",
+      "bytes": 8147,
+      "read_scope": "Documento completo",
+      "disposition": "Continuidade semanal aceita sem reconsolidar fases já aceitas."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-22-weekly.json",
+      "path_base": "brain",
+      "sha256": "1bed87ccc70ddf101eb975c5baf1c38937f667d79c33c4a21e07e5ae48ac8aff",
+      "bytes": 17588,
+      "read_scope": "Documento completo",
+      "disposition": "Estrutura do recibo e pendências W47 reutilizadas por identidade."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-23-daily.json",
+      "path_base": "brain",
+      "sha256": "1e73d3b990322a76d5c970734e0f85e7992f4f32e3126bf7a04c1b10b121af20",
+      "bytes": 16548,
+      "read_scope": "Recorte estruturado: identidade, inventário, busca, produtos e pendências",
+      "disposition": "Pendências e limites do ciclo diário carregados sem reprocessar operações."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-24-daily.json",
+      "path_base": "brain",
+      "sha256": "f0e121670a09ada98d36dbb59744eafdb28ad3f2284d8463baaca60b8be97b29",
+      "bytes": 19142,
+      "read_scope": "Recorte estruturado: identidade, inventário, busca, produtos e pendências",
+      "disposition": "Pendências e limites do ciclo diário carregados sem reprocessar operações."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-25-daily.json",
+      "path_base": "brain",
+      "sha256": "7bf12e5826f2e78023ddc91722d69d30c45a92e6ce2794843c4ad695e3c64327",
+      "bytes": 24914,
+      "read_scope": "Recorte estruturado: identidade, inventário, busca, produtos e pendências",
+      "disposition": "Pendências e limites do ciclo diário carregados sem reprocessar operações."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-26-daily.json",
+      "path_base": "brain",
+      "sha256": "f46da7c80dda24c31454ea6409a97be2215ec2ee95e2367ec6159c864fef5d2e",
+      "bytes": 14001,
+      "read_scope": "Recorte estruturado: identidade, inventário, busca, produtos e pendências",
+      "disposition": "Pendências e limites do ciclo diário carregados sem reprocessar operações."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-27-daily.json",
+      "path_base": "brain",
+      "sha256": "b1750ab90f48cfbf83298e2781c36ad970e95e3095823dfa86f400a268406345",
+      "bytes": 14182,
+      "read_scope": "Recorte estruturado: identidade, inventário, busca, produtos e pendências",
+      "disposition": "Pendências e limites do ciclo diário carregados sem reprocessar operações."
+    }
+  ],
+  "sources_absent_or_not_reviewed": {
+    "missing_daily_notes": [
+      {
+        "path": "BRAIN/01-DIARIO/2026/2026-11-28.md",
+        "exists": false,
+        "role": "missing_dependency_not_evidence"
+      },
+      {
+        "path": "BRAIN/01-DIARIO/2026/2026-11-29.md",
+        "exists": false,
+        "role": "missing_dependency_not_evidence"
+      }
+    ],
+    "daily_receipts_structurally_reviewed": [
+      "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-23-daily.json",
+      "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-24-daily.json",
+      "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-25-daily.json",
+      "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-26-daily.json",
+      "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-27-daily.json"
+    ],
+    "inventory_sources": "Históricos, trajectories, sessões Codex e memórias emitidos pelo inventário permaneceram metadata-only, unreviewed/content_read=false nesta semanal.",
+    "missing_inventory_surfaces": [
+      "/home/openclaw/.openclaw-kowalski/agents/main/codex-home/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/main/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/main/codex-home/sessions",
+      "/data/.openclaw/workspace-kowalski/MEMORY.md",
+      "/home/openclaw/.openclaw-kowalski/agents/kowalski/codex-home/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/kowalski/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/kowalski/codex-home/sessions",
+      "/data/.openclaw/workspace-darth-vader/MEMORY.md",
+      "/home/openclaw/.openclaw-kowalski/agents/darth-vader/codex-home/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/darth-vader/codex-home/sessions",
+      "/data/.openclaw/workspace-robotnik/MEMORY.md",
+      "/home/openclaw/.openclaw-kowalski/agents/robotnik/codex-home/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/robotnik/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/robotnik/codex-home/sessions",
+      "/data/.openclaw/workspace-sentinel/MEMORY.md",
+      "/home/openclaw/.openclaw-kowalski/agents/sentinel/codex-home/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/sentinel/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/sentinel/codex-home/sessions"
+    ]
+  },
+  "inventory": {
+    "command": "python3 scripts/brain-source-inventory.py --days 7",
+    "workdir": "/data/.openclaw/workspace/Brain",
+    "generated_at": "2026-11-29T06:00:18.508651+00:00",
+    "window_days": 7,
+    "coverage_complete": false,
+    "errors": [],
+    "surface_count": 40,
+    "missing_surface_count": 18,
+    "source_count": null,
+    "source_count_limitation": "A chamada obrigatória foi executada e aceita, mas a saída detalhada excedeu o limite de exibição e não foi persistida antes da análise. O estágio não foi repetido apenas para reconstruir uma contagem."
+  },
+  "products": [
+    {
+      "path": "BRAIN/01-DIARIO/Semanal/2026-W48.md",
+      "path_base": "brain",
+      "sha256": "07b75af872dd4dc4328bf2387c446c51b47070130844ecc37e40fc6261f8bd08",
+      "bytes": 8482
+    },
+    {
+      "path": "BRAIN/40-CONHECIMENTO/Operacional/Contagem-nao-e-percentual-de-conclusao.md",
+      "path_base": "brain",
+      "sha256": "2432235b3b1a83663b832871aad0706113f71e923716008abc0921a1bae953b4",
+      "bytes": 5294
+    },
+    {
+      "path": "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md",
+      "path_base": "brain",
+      "sha256": "28a660da9b096c42ccab40c3bd7ef78f4b8a2da26d22624fca70bbca646c2e44",
+      "bytes": 37432
+    },
+    {
+      "path": "BRAIN/40-CONHECIMENTO/Operacional/Estado-terminal-requer-convergencia-do-lifecycle.md",
+      "path_base": "brain",
+      "sha256": "884fef898d105a6ddcbb8d1abbabf66a52434564ba265bc3dd2d4349e4a1cc28",
+      "bytes": 24190
+    },
+    {
+      "path": "BRAIN/01-DIARIO/README.md",
+      "path_base": "brain",
+      "sha256": "3630d3348c7b43ab0f64ff7d3ed326fb4b3e8f0444da04f58ffec07a4bb93b32",
+      "bytes": 5371
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/CHANGELOG.md",
+      "path_base": "brain",
+      "sha256": "bcef20b546c7c93e59f36cf7639221f9d1197ac26aceafc8751d4088e820853c",
+      "bytes": 182432
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/HEALTH.md",
+      "path_base": "brain",
+      "sha256": "6739d7c44ead2576c6916cc84fb557341e9c2a14183603f65c47f8b045a2c5ea",
+      "bytes": 133250
+    }
+  ],
+  "patterns": [
+    "metric_requires_type_denominator_population_and_window",
+    "technical_response_does_not_define_operational_meaning",
+    "administrative_closure_does_not_complete_content",
+    "identity_and_hash_do_not_expand_evidence_scope",
+    "fail_closed_before_retry_or_owner_substitution"
+  ],
+  "permanent_promotions": {
+    "count": 3,
+    "mode": "Atualização de notas existentes com síntese transversal W48; nenhuma nota permanente nova.",
+    "targets": [
+      "BRAIN/40-CONHECIMENTO/Operacional/Contagem-nao-e-percentual-de-conclusao.md",
+      "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md",
+      "BRAIN/40-CONHECIMENTO/Operacional/Estado-terminal-requer-convergencia-do-lifecycle.md"
+    ]
+  },
+  "archive": {
+    "moved": [],
+    "deleted": [],
+    "evaluated_notes": [
+      "BRAIN/01-DIARIO/2026/2026-11-23.md",
+      "BRAIN/01-DIARIO/2026/2026-11-24.md",
+      "BRAIN/01-DIARIO/2026/2026-11-25.md",
+      "BRAIN/01-DIARIO/2026/2026-11-26.md",
+      "BRAIN/01-DIARIO/2026/2026-11-27.md",
+      "BRAIN/40-CONHECIMENTO/Operacional/Contagem-nao-e-percentual-de-conclusao.md",
+      "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md",
+      "BRAIN/40-CONHECIMENTO/Operacional/Estado-terminal-requer-convergencia-do-lifecycle.md"
+    ],
+    "disposition": "Retidas por decisão, limite de evidência, identidade, pendência ou continuidade. Ruído de sync foi reduzido à síntese; cobertura parcial impede declarar candidato seguro.",
+    "eligible_for_raw_deletion": false
+  },
+  "pending": [
+    {
+      "id": "PRIMARY_WINDOW_BACKLOG",
+      "dependency": "Ler e dispor unidades relevantes dos históricos, trajectories, sessões Codex e memórias emitidos pelo inventário; metadados não são cobertura."
+    },
+    {
+      "id": "MISSING_DAILY_PRODUCTS",
+      "dependency": "Diários de 28 e 29/11 ausentes; não fabricar retroativamente."
+    },
+    {
+      "id": "ARX_2241_CONTROLLED_BLOCK",
+      "dependency": "No próximo ciclo natural, reler ticket #2241, chave de idempotência e condição atual; não repetir criação por memória."
+    },
+    {
+      "id": "CHANNEL_STATUS_PROVIDER_VOCABULARY",
+      "dependency": "Mapear explicitamente os estados aceitos pelo adapter; preservar PROVIDER_STATUS_UNRECOGNIZED como inconclusivo até correção autorizada."
+    },
+    {
+      "id": "RONDA_2026_11_25_INCOMPLETE",
+      "dependency": "Preservar Backups dos clientes sem resposta e checkpoint de 13:00 expirado no snapshot; evidência posterior exige identidade temporal própria."
+    },
+    {
+      "id": "NINJAONE_LOGICAL_CYCLE_2026_11_25",
+      "dependency": "Consumir somente evidência própria após publicação; a evidência 24/11 não substitui o ciclo seguinte."
+    },
+    {
+      "id": "WHATSAPP_WINDOW_LABEL",
+      "dependency": "Reconciliar o rótulo 16–21/11 do consumidor com 16–20/11 do fechamento arquivado antes de ampliar denominador ou contrato."
+    },
+    {
+      "id": "PRIOR_BACKLOG",
+      "dependency": "Manter filas individualizadas dos recibos de 23–27/11 e cadeia W47, exceto disposições explicitamente reconciliadas."
+    },
+    {
+      "id": "BUSINESS_ACCEPTANCE",
+      "dependency": "PGL/Golden, owners e gates de negócio permanecem próprios; curadoria não concede produção, replay, deploy, emissão, transporte ou aceite."
+    }
+  ],
+  "semantic_search": {
+    "native_memory_search": {
+      "query": "Brain consolidação semanal 2026-11-23 2026-11-29 padrões aprendizados recibo cobertura checkpoint",
+      "backend": "builtin",
+      "provider": "none",
+      "effectiveMode": "n/a",
+      "hits": 10,
+      "disposition": "Resultados históricos ou gerais; não foram promovidos como novidade da janela."
+    },
+    "status": "SEMANTIC_PROVIDER_UNAVAILABLE_LEXICAL_FALLBACK",
+    "specific_limitation": "provider=none e effectiveMode=n/a; não foi estabelecida busca semântica por embeddings neste run.",
+    "fallback": "Leitura direta dos cinco diários, recorte estruturado dos recibos e busca lexical local nas notas atuais.",
+    "index_refresh_executed": false,
+    "post_edit_index_currentness": "NOT_ESTABLISHED"
+  },
+  "validation": {
+    "structural_gate_before": {
+      "path": ".openclaw/tmp/brain-weekly-20261129/gate-before.json",
+      "path_base": "workspace",
+      "sha256": "b0ae219437da4a72138bc7f8c11a50d8f4b4dcee66eb1010d10baa3bba3c3c81",
+      "bytes": 22251
+    },
+    "structural_gate_after": {
+      "path": ".openclaw/tmp/brain-weekly-20261129/gate-after.json",
+      "path_base": "workspace",
+      "sha256": "c64718e807fa3b239d742bdb9d0aa35933c46f0d400f6ab33d9287e470066b35",
+      "bytes": 22251
+    },
+    "structural_gate_ok": true,
+    "structural_metrics": {
+      "markdown_total": 467,
+      "internal_links": 1137,
+      "broken_internal_links": 0,
+      "uncategorized_markdown": 0,
+      "duplicate_ids": {},
+      "duplicate_aliases": {},
+      "secret_candidates": []
+    },
+    "schema_and_relationships": {
+      "path": ".openclaw/tmp/brain-weekly-20261129/schema-relationships.json",
+      "path_base": "workspace",
+      "status": "PASS",
+      "notes": 7,
+      "relationships": 25,
+      "errors": []
+    },
+    "product_readback_before_receipt": {
+      "status": "PASS",
+      "path": ".openclaw/tmp/brain-weekly-20261129/product-manifest-pre-receipt.json",
+      "path_base": "workspace",
+      "products_read": 7
+    },
+    "coverage_not_measured_by_gates": true,
+    "final_readback": "VALIDATED_IN_SAME_RUN_BY_CHECKPOINT",
+    "checkpoint_path": ".openclaw/tmp/brain-weekly-20261129/checkpoint.json",
+    "checkpoint_path_base": "workspace"
+  },
+  "publication": {
+    "local_commit": "NOT_EXECUTED_FORBIDDEN_BY_CURRENT_RECOVERY",
+    "push": "NOT_EXECUTED",
+    "sync": "NOT_INVOKED",
+    "remote_confirmation": "NOT_QUERIED",
+    "scheduled_git_routines": "UNCHANGED"
+  },
+  "operational_recovery": {
+    "invalid_tool_calls": 0,
+    "failed_read_calls": 0,
+    "failed_commands": 0,
+    "optional_path_probe_absences": [
+      "BRAIN/99-SISTEMA/brain-v2/contracts/note.schema.json",
+      "BRAIN/99-SISTEMA/brain-v2/governance/relationship-types.yaml"
+    ],
+    "recovered_paths": [
+      "BRAIN/99-SISTEMA/brain-v2/schemas/note.schema.json",
+      "BRAIN/99-SISTEMA/brain-v2/relationships/relationship-types.yaml"
+    ],
+    "mutation_repeated": false,
+    "stages_repeated": []
+  },
+  "safety": {
+    "silent": true,
+    "messages_sent": 0,
+    "external_access": false,
+    "sessions_spawn": false,
+    "sessions_yield": false,
+    "new_agent_or_scheduler": false,
+    "config_changes": false,
+    "business_effects": false,
+    "push_or_sync": false,
+    "PGL_Golden_gates": "PRESERVED"
+  }
+}

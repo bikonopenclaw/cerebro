@@ -10,7 +10,7 @@ tags:
 - provimento-213
 - qualidade
 - semantica
-updated: '2026-11-01T06:00:00Z'
+updated: '2026-11-29T06:00:00Z'
 id: brain-753db6fa62413010ae52
 type: knowledge
 title: Contagem não é percentual de conclusão
@@ -23,6 +23,10 @@ relationships:
   target: BRAIN/01-DIARIO/Semanal/2026-W44.md
   reason: Aplica o princípio a inventários temporais cuja contagem não prova identidade, leitura ou cobertura.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-01-weekly.json
+- type: derived_from
+  target: BRAIN/01-DIARIO/Semanal/2026-W48.md
+  reason: Reforça que métricas operacionais exigem tipo, denominador, população e janela identificados.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-29-weekly.json
 ---
 
 # Contagem nao e percentual de conclusao
@@ -71,3 +75,9 @@ Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-parallel-batch10-2026
 Em uma janela temporal móvel, contagem menor pode significar apenas expiração de arquivos antigos; contagem estável pode ocultar troca de composição. Nenhum dos casos demonstra descarte, leitura, cobertura ou melhora. Para concluir sobre processamento, comparar a identidade das fontes e sua disposição, preservando separadamente superfícies ausentes, índices mutáveis e duplicação potencial entre history e trajectory.
 
 Assim, `126 arquivos inventariados` é metadado de escopo, não denominador de conclusão nem prova de 126 conversas distintas. Síntese em [[01-DIARIO/Semanal/2026-W44|W44]].
+
+## Tipo, população e janela da métrica — semana 2026-W48
+
+Uma contagem operacional precisa declarar o que conta, de qual população e em qual período. No fechamento WhatsApp, redução de volume, taxa de espera e taxa de atendimento variaram de forma distinta; uma violação absoluta a menos coexistiu com taxa pior porque o denominador caiu. Sem tempos individuais, conformidade em até 5 minutos ou 4 horas não autoriza calcular tempo médio.
+
+O mesmo limite vale para snapshots: `observation_count=3` no board NinjaOne descreve três itens observados na coleta, não três tickets criados na data de referência. Divergência entre janela rotulada `16–21/11` e fechamento arquivado `16–20/11` deve permanecer explícita, sem ampliar população por inferência. Comparação reutilizável exige **tipo da métrica, numerador, denominador, população, janela, timezone e identidade da fonte**. Síntese em [[01-DIARIO/Semanal/2026-W48|W48]].

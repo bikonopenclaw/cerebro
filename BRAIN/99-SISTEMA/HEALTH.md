@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-11-28T02:00:00Z'
+updated: '2026-11-29T06:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,16 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação semanal — 2026-11-29
+
+- [[01-DIARIO/Semanal/2026-W48|W48]]: cinco diários existentes de 23–29/11 lidos integralmente; faltam 28 e 29/11, datas de fim de semana, sem inferência de ausência de atividade.
+- O inventário obrigatório declarou `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40. A saída detalhada excedeu o limite de exibição e não foi repetida apenas para reconstruir contagem; históricos, trajectories, sessões Codex e memórias ficaram sem leitura de conteúdo nesta semanal.
+- Cinco padrões foram reconciliados e três notas permanentes existentes atualizadas. Tipo/denominador/janela, resposta técnica/status semântico, lifecycle/completude, hash/cobertura e bloqueio/retry permanecem dimensões independentes.
+- Produto documental local produzido; cobertura integral bloqueada (`PRODUCT_INCOMPLETE`) por dois diários ausentes, fontes primárias inventariadas sem leitura de conteúdo e backlog dos recibos anteriores. ARX `#2241`, vocabulário do provider, Ronda 5/6, ciclo NinjaOne posterior e divergência de janela WhatsApp mantêm dependências próprias.
+- A busca nativa respondeu pelo backend builtin com `provider: none` e `effectiveMode: n/a`; resultados foram históricos ou gerais. Leitura direta dos diários e busca lexical local foram o fallback, sem instalação, reindexação ou refresh.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-11-29-weekly.json`. Validação estrutural e hashes ficam no checkpoint local; score legado 96/100 mantido sem recálculo e sem equivalência com cobertura.
+- Nenhum arquivamento/exclusão, commit, push ou sync nesta recuperação. Restrições PGL/Golden, owners e gates vigentes foram preservados.
 
 ## Verificação de cobertura — 2026-11-27 (execução em 28/11 às 02:00 UTC)
 
