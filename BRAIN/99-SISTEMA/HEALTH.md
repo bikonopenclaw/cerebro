@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-11-29T06:00:00Z'
+updated: '2026-12-01T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,16 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação de cobertura — 2026-11-30 (execução em 01/12 às 02:00 UTC)
+
+- Data de ciclo calculada em `America/Sao_Paulo`: 30/11. O inventário obrigatório persistido declarou 127 fontes, `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40; metadados não comprovam leitura de conteúdo ou saúde viva.
+- A semanal W48 foi consumida por identidade no commit `5772e69`; recibo e sete produtos declarados coincidiram por SHA-256 e tamanho. O sync de 29/11 às 09:00 UTC publicou esse checkpoint, e sete syncs seguintes não encontraram delta. Isso comprova somente os checkpoints Git observados.
+- As coletas semanais WhatsApp e NinjaOne de 28/11 tiveram validação obrigatória `PASS` e nenhuma entrega externa. A coleta semanal ARX falhou por timeout após 720 segundos sem produto/publicação certificados; ticketing posterior não substitui essa unidade.
+- O snapshot executivo de 29/11 não comprovou a coleta semanal Bitdefender de 28/11. O recorte diário de 30/11 mostrou 25 decisões `NOOP`, sem requests ao provider, para achados já representados por tickets; isso não fecha a lacuna semanal nem certifica o terminal completo do job.
+- Históricos não selecionados, trajectories, Codex bruto, memórias, payloads, providers, anexos e a sessão mutável deste run permaneceram pendentes. Ausência de evidência viva de Darth Vader e Robotnik não prova inatividade ou saúde.
+- Pesquisa semântica local executada read-only/sem refresh. O índice era de 29/11 às 09:02 UTC e serviu somente para navegação; não certifica o delta posterior.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-11-30-daily.json`. Score legado 96/100 mantido sem recálculo; gates estruturais não certificam conteúdo, completude semântica, saúde viva ou transporte.
 
 ## Verificação semanal — 2026-11-29
 

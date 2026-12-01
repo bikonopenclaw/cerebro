@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-10-27T02:00:00Z'
+updated: '2026-12-01T02:00:00Z'
 relationships:
 - type: references
   target: BRAIN/20-EMPRESAS/BIKON/README.md
@@ -20,15 +20,19 @@ relationships:
   target: BRAIN/40-CONHECIMENTO/Operacional/Separar-teste-rascunho-e-producao-em-automacoes-externas.md
   reason: Relação já declarada pelo autor na seção Relações; conversão de caminho literal para link navegável.
   source: BRAIN/70-AUTOMACOES/BITDEFENDER-GRAVITYZONE.md#relações
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-11-30.md
+  reason: Vincula a lacuna da coleta semanal de 28/11 e o recorte diário de deduplicação observado em 30/11.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-30-daily.json
 ---
 
 # Bitdefender GravityZone - integração Bikon
 
 ```yaml
 categoria: automacao_seguranca
-fonte: conversa com Hebert em 2026-06-18/19, documentação pública Bitdefender consultada na sessão, relatório executivo gerado em 2026-06-19, relatórios operacionais read-only até 2026-08-12, solicitação de licenciamento em 2026-10-20 e recuperação semanal reconciliada em 2026-10-26
+fonte: conversa com Hebert em 2026-06-18/19, documentação pública Bitdefender consultada na sessão, relatório executivo gerado em 2026-06-19, relatórios operacionais read-only até 2026-08-12, solicitação de licenciamento em 2026-10-20, recuperação semanal reconciliada em 2026-10-26 e fechamento executivo/auditoria local de 2026-11-29/30
 confiabilidade: media
-ultima_revisao: 2026-10-26
+ultima_revisao: 2026-11-30
 tags: [bikon, bitdefender, gravityzone, seguranca, inventario, endpoints, licenciamento, relatorios, ninjaone, tickets]
 ```
 
@@ -219,3 +223,11 @@ Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-parallel-batch14-2026
 No resumo histórico de junho/2026 preservado em um backup de sessions.json, os 587 dispositivos com licença confirmada no detalhe eram uma métrica distinta de 647 dispositivos gerenciados e 651 slots usados; esses denominadores não deviam ser intercambiados. A descoberta daquela integração usava network/getCompaniesList, network/getEndpointsList por parentId, detalhe somente para endpoints gerenciados e licensing/getLicenseInfo por companyId, omitindo licenseKey. Esses contratos eram referências observadas naquela versão, não validação da API atual nem autorização de coleta direta por Kowalski: a rota posterior delega a fonte ao Sentinel. O mesmo resumo preservava o caso Capixaba de22/06 já consolidado em Kowalski: inventário e eventos auditáveis não autorizavam inventar histórico granular, e a norma não foi tratada como obrigação direta de trocar computadores. Contadores intermediários de máquinas, fases de substituição e paths de entrega eram checkpoints históricos; não são inventário atual nem nova autorização de contato. Fonte: unidade9103.
 
 Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-metadata-summary-9103-20260921.json`.
+
+## Lacuna semanal e deduplicação diária — 29–30/11/2026
+
+- No fechamento executivo de 29/11 às 18:00 BRT, o estado persistido ainda mostrava o último início da coleta semanal em 21/11 e não comprovava a ocorrência prevista para 28/11. O envio semanal anterior, de 23/11, havia terminado em erro. Essa observação é lacuna de telemetria/produto, não prova de falha do GravityZone nem autorização para repetir coleta ou envio.
+- Em 30/11, o recorte `1527–1551` do log local de produção Bitdefender → NinjaOne registrou `25` auditorias da execução `bd-cycle-f8ca6bbf822f4776a9bfd7f92da9549b`. Todas decidiram `NOOP`, mantiveram `provider_request_sent=false` e registraram `provider_result=NO_MUTATION_VERIFIED` após correspondência entre achado autenticado atual e ticket já existente.
+- Esse recorte comprova a supressão de duplicidade somente para as 25 identidades auditadas. Não certifica o terminal completo do job, a coleta semanal ausente, entrega do relatório, saúde futura do provider ou resolução dos tickets lidos.
+
+Proveniência: sessão main `96dfb372-ca1e-4230-867a-b738b274b29c`, linha 16; log `/data/.openclaw/workspace-kowalski/bitdefender-gravityzone/jobs/bitdefender-ninja-ticket-production-log.jsonl`, linhas 1527–1551, com identidades no recibo diário de 30/11.

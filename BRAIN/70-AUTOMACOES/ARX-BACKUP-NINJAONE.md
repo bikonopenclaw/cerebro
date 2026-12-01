@@ -15,16 +15,20 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-11-23.md
   reason: Vincula a recorrência semanal de 21/11 e a reconciliação da recuperação mensal Capixaba.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-23-daily.json
-updated: '2026-11-24T02:00:00Z'
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-11-30.md
+  reason: Vincula a coleta semanal de 28/11 encerrada por timeout sem produto ou publicação certificados.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-30-daily.json
+updated: '2026-12-01T02:00:00Z'
 ---
 
 # ARX Backup diário → tickets NinjaOne
 
 ```yaml
 categoria: automacao_monitoramento
-fonte: execuções cron Kowalski em 2026-06-19, 2026-06-23, 2026-06-24, 2026-06-25, 2026-06-26, 2026-06-29, 2026-07-02, 2026-07-06, relatorios operacionais ate 2026-08-12, checkpoints de reativacao em 2026-08-24/25, relatorios Cartorio Gerusa em 2026-08-26, qualificacao/ciclo ARX de 2026-09-08 a 2026-09-10, fechamento semanal entregue em 2026-09-14, ciclo diario de 2026-09-15, requests mensais/qualificacao nativa reconciliadas em 2026-09-16/19, recuperacao mensal de outubro reconciliada em 2026-11-02/23, fechamentos executivos somente leitura de 2026-11-08, 2026-11-15 e 2026-11-22 e diagnóstico read-only de 2026-11-20
+fonte: execuções cron Kowalski em 2026-06-19, 2026-06-23, 2026-06-24, 2026-06-25, 2026-06-26, 2026-06-29, 2026-07-02, 2026-07-06, relatorios operacionais ate 2026-08-12, checkpoints de reativacao em 2026-08-24/25, relatorios Cartorio Gerusa em 2026-08-26, qualificacao/ciclo ARX de 2026-09-08 a 2026-09-10, fechamento semanal entregue em 2026-09-14, ciclo diario de 2026-09-15, requests mensais/qualificacao nativa reconciliadas em 2026-09-16/19, recuperacao mensal de outubro reconciliada em 2026-11-02/23, fechamentos executivos somente leitura de 2026-11-08, 2026-11-15, 2026-11-22 e 2026-11-29, diagnóstico read-only de 2026-11-20 e coleta semanal de 2026-11-28
 confiabilidade: alta
-ultima_revisao: 2026-11-23
+ultima_revisao: 2026-11-30
 tags: [arx, backup, ninjaone, tickets, monitoramento, kowalski, relatorio-mensal, no-send]
 ```
 
@@ -378,3 +382,12 @@ O mesmo parecer leu dentro de uma sessão um extrato com quatro aceitações SMT
 No caso de `archive_enrollment`, ausência no retorno resumido foi distinguida de presença no handoff identificado pelo revisor. A semântica registrada é captura de observações autenticadas com lacunas explícitas; contagem de fontes não demonstra quantidade de contas novas nem fechamento mensal integral. Outros diagnósticos de shell/runtime permanecem históricos e não são causas presumidas das falhas atuais.
 
 Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-10-03-recovered-child-reviews.json`, que identifica hashes dos três pareceres locais recuperados e suas disposições. Esta incorporação é documental, datada de 03/10; não reexecuta fontes, não cria recibo retroativo, não amplia cobertura primária nem executa efeito financeiro, criativo ou transporte.
+
+## Coleta semanal de 28/11 — timeout sem produto certificado
+
+- A execução Sentinel iniciada em 28/11 às 00:35 BRT excedeu `720` segundos no cliente read-only ARX e terminou com código `2`, `PRODUCTIVE_RESULT=FAIL`, `MANDATORY_VALIDATION=FAIL` e `ERROR_CLASS=TimeoutExpired`.
+- A ferramenta não emitiu `GENERATION_SHA256`, `SOURCE_COVERAGE`, `SOURCE_SHA256`, `LOGICAL_CYCLE`, pós-checagem ou limpeza antes do encerramento. Não há evidência de publicação da coleta nessa ocorrência.
+- O ciclo separado ARX → tickets posterior ter sido reportado como OK não substitui a coleta semanal nem amplia sua cobertura. Nenhuma reexecução foi realizada na ocorrência ou por esta consolidação.
+- Retomada segura exige reconciliar a mesma identidade e localizar evidência válida antes do próximo consumo natural; não repetir ticket, coleta ou envio apenas para obter `PASS`.
+
+Proveniência: sessão Sentinel `95fdbeb7-09c5-40cb-afd9-d699860d0023`, linhas 2–37; fechamentos somente leitura Kowalski `7d9da177-d513-474b-9fb2-68a9d8da0fc6` e main `96dfb372-ca1e-4230-867a-b738b274b29c`; identidades no recibo diário de 30/11.

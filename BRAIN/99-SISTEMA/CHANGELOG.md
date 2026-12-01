@@ -4,13 +4,24 @@ type: state
 title: CHANGELOG.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-11-29T06:00:00Z'
+updated: '2026-12-01T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
 ---
 
 # CHANGELOG.md
+
+## 2026-11-30, consolidação diária silenciosa — execução em 01/12 às 02:00 UTC
+
+- Criado o diário da data de ciclo em `America/Sao_Paulo` e atualizado o MOC cronológico.
+- Atualizados os registros existentes de ARX Backup → NinjaOne e Bitdefender GravityZone; nenhuma nota temática, pessoa, empresa, projeto ou agente novo foi criado.
+- A coleta semanal ARX de 28/11 foi preservada como falha por timeout de 720 segundos, sem geração, cobertura ou publicação certificadas. O OK posterior de ARX → tickets não foi usado como substituto.
+- A lacuna semanal Bitdefender observada no fechamento de 29/11 permaneceu separada do recorte de ticketing diário. Em 30/11, 25 auditorias locais decidiram `NOOP`, sem request ao provider, após readback de tickets existentes; isso prova deduplicação apenas para as identidades observadas.
+- Coletas semanais WhatsApp e NinjaOne de 28/11 foram consumidas com validação `PASS` e `EXTERNAL_DELIVERY=NONE`, sem inferir entrega.
+- Consumida por identidade a semanal W48 no commit `5772e69`: recibo e sete produtos declarados coincidiram por SHA-256 e tamanho. O sync de 29/11 às 09:00 UTC publicou o commit; sete checkpoints seguintes não encontraram delta.
+- O inventário obrigatório persistido declarou 127 fontes, `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40. Pesquisa semântica executada read-only/sem refresh.
+- HEALTH e recibo `brain-v2/reports/coverage-2026-11-30-daily.json` atualizados. Sem push, sync, mensagem, ticket, provider, reenvio ou mutação financeira por esta consolidação; o commit é somente local.
 
 ## 2026-11-29, consolidação semanal silenciosa — 2026-W48
 
