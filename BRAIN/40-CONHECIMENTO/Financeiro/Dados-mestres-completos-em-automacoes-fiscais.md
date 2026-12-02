@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-09-21T19:08:05.502633Z'
+updated: '2026-12-02T02:00:00Z'
 relationships:
 - type: references
   target: BRAIN/70-AUTOMACOES/NOTAAS-NFSE.md
@@ -20,6 +20,10 @@ relationships:
   target: BRAIN/70-AUTOMACOES/FATURAMENTO-TELEGRAM.md
   reason: Relação já declarada pelo autor na seção Relações; conversão de caminho literal para link navegável.
   source: BRAIN/40-CONHECIMENTO/Financeiro/Dados-mestres-completos-em-automacoes-fiscais.md#relações
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-01.md
+  reason: Vincula o bloqueio do lote 7 por dados fiscais incompletos e efeitos automáticos não neutralizados.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-01-daily.json
 ---
 
 # Dados mestres completos em automações fiscais
@@ -27,9 +31,9 @@ relationships:
 ```yaml
 categoria: financeiro_fiscal
 tipo: aprendizado_permanente
-fonte: consolidação de 2026-06-20 e revisão semanal 2026-W25
+fonte: consolidação de 2026-06-20, revisão semanal 2026-W25 e preflight fiscal de 2026-12-01
 confiabilidade: alta
-ultima_revisao: 2026-06-21
+ultima_revisao: 2026-12-01
 tags: [nfse, cadastro, tomador, dados-mestres, automacao-fiscal, bikon]
 ```
 
@@ -69,3 +73,11 @@ No diagnóstico NotaAS de 13/06/2026, removerInscrição Estadual não resolvia 
 Em 17/06/2026, Hebert corrigiu a cidade do cadastro Nicole Debus Advocacia de CACAVEL para CASCAVEL. O relato de execução afirmou atualização coerente de JSON, CSV e SQLite. A lição é reconciliar representações do cadastro após correção de dado mestre; essa evidência histórica não substitui conferência da base vigente nem autoriza emitir a partir de cópia antiga. Fonte: unidades 30856.
 
 Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-parallel-batch5-20260921.json`. Casos históricos não comprovam estado atual nem autorizam reexecução.
+
+## Aplicação ao lote 7 — dados completos e boundary de comunicação
+
+Em 01/12/2026, o lote fiscal permaneceu bloqueado antes da emissão porque um cliente não tinha município, código fiscal e ISS comprovados, além de faltarem os artefatos de autorização e payload do lote. A lição amplia o princípio: cadastro suficiente para identificar o tomador ainda pode ser insuficiente para a operação fiscal exata.
+
+Campos de contato também precisam ser tratados pelo efeito que causam. Se a API fiscal usa `tomador.email` para comunicar automaticamente e o escopo atual proíbe envio, o campo deve ser omitido no payload, sem perder o e-mail da fonte mestre. Preservar dado mestre e impedir seu uso em uma operação específica são decisões compatíveis.
+
+Autenticação produtiva do provider não supera cadastro incompleto, autorização ausente ou boundary de comunicação não comprovado. Fonte: [[01-DIARIO/2026/2026-12-01|diário de 01/12]] e recibo de cobertura correspondente.

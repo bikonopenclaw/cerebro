@@ -6,8 +6,16 @@ created: '2026-09-21T19:00:06.782473Z'
 created_semantics: Data de registro estruturado, não data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-relationships: []
-updated: '2026-09-21T21:33:26.060207Z'
+relationships:
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-01.md
+  reason: Vincula o preflight do lote 7, bloqueado antes de NFS-e, boleto e comunicação externa.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-01-daily.json
+- type: references
+  target: BRAIN/40-CONHECIMENTO/Financeiro/Dados-mestres-completos-em-automacoes-fiscais.md
+  reason: Relaciona o bloqueio por dados fiscais incompletos e o controle de efeitos automáticos no payload.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-01-daily.json
+updated: '2026-12-02T02:00:00Z'
 ---
 
 # Skill Notaas NFS-e
@@ -356,3 +364,13 @@ Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-parallel-batch27-2026
 No pedido histórico de junho, descontos e identificação da unidade Celi/Aracruz foram confirmados pelo usuário. Emissão desejada em 22/06, vencimento em 25/06 e sequências de boleto eram instruções daquele lote, não prova de emissão, pagamento ou sequência vigente. A composição literal de 26 notas e 95 itens foi recuperada em referência privada na VPS, fora do Git, incluindo antes/depois da correção de unidade e proveniência. Os 1.024 campos foram conferidos. Revalidar cadastro, valores e sequência antes de qualquer nova operação; não reemitir por memória.
 
 Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-external-data-preservation-20260921.json`, unidades 36229 e 36234. O registro privado precisa continuar verificável para sustentar descarte dos históricos que o continham.
+
+## Preflight do lote 7 com Asaas — bloqueio antes de efeitos em 01/12/2026
+
+- O preflight conferiu a planilha e o total de **R$ 60.406,31**, mas produziu zero NFS-e, zero boletos Asaas e zero comunicações. Nenhum manifesto foi assinado e o estágio P05 não foi preparado ou enviado.
+- Os bloqueios foram concretos: ausência de P03 assinado para as operações exatas, referências P02/batch e payloads P04 completos, além de cadastro fiscal insuficiente de Corpus — município, código fiscal e ISS não estavam comprovados.
+- A autenticação Asaas em produção observada no preflight prova capacidade, não autorização de POST. O adaptador exige `notificationDisabled=true` antes da criação e fixa `postalService=false`.
+- Quando o escopo proíbe comunicação automática, o payload fiscal Notaas deve omitir `tomador.email`; a API pode usar esse campo para disparo. E-mail ao cliente continua etapa posterior, com aprovação própria.
+- Retomada segura: completar P02/P03/P04 e o cadastro fiscal, verificar novamente os boundaries de comunicação e repetir somente o preflight necessário. O recibo de 01/12 não é reutilizável como autorização de emissão.
+
+Proveniência: sessão Darth Vader `c04c9471-af95-48da-99ac-59d3151e3ee1`, linhas 1–132; identidade completa no recibo diário de 01/12.

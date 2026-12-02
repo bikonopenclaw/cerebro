@@ -19,16 +19,20 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-11-30.md
   reason: Vincula a coleta semanal de 28/11 encerrada por timeout sem produto ou publicação certificados.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-30-daily.json
-updated: '2026-12-01T02:00:00Z'
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-01.md
+  reason: Vincula as quatro coletas e prévias mensais de novembro concluídas sem envio, preservando as falhas intermediárias.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-01-daily.json
+updated: '2026-12-02T02:00:00Z'
 ---
 
 # ARX Backup diário → tickets NinjaOne
 
 ```yaml
 categoria: automacao_monitoramento
-fonte: execuções cron Kowalski em 2026-06-19, 2026-06-23, 2026-06-24, 2026-06-25, 2026-06-26, 2026-06-29, 2026-07-02, 2026-07-06, relatorios operacionais ate 2026-08-12, checkpoints de reativacao em 2026-08-24/25, relatorios Cartorio Gerusa em 2026-08-26, qualificacao/ciclo ARX de 2026-09-08 a 2026-09-10, fechamento semanal entregue em 2026-09-14, ciclo diario de 2026-09-15, requests mensais/qualificacao nativa reconciliadas em 2026-09-16/19, recuperacao mensal de outubro reconciliada em 2026-11-02/23, fechamentos executivos somente leitura de 2026-11-08, 2026-11-15, 2026-11-22 e 2026-11-29, diagnóstico read-only de 2026-11-20 e coleta semanal de 2026-11-28
+fonte: execuções cron Kowalski em 2026-06-19, 2026-06-23, 2026-06-24, 2026-06-25, 2026-06-26, 2026-06-29, 2026-07-02, 2026-07-06, relatorios operacionais ate 2026-08-12, checkpoints de reativacao em 2026-08-24/25, relatorios Cartorio Gerusa em 2026-08-26, qualificacao/ciclo ARX de 2026-09-08 a 2026-09-10, fechamento semanal entregue em 2026-09-14, ciclo diario de 2026-09-15, requests mensais/qualificacao nativa reconciliadas em 2026-09-16/19, recuperacao mensal de outubro reconciliada em 2026-11-02/23, fechamentos executivos somente leitura de 2026-11-08, 2026-11-15, 2026-11-22 e 2026-11-29, diagnóstico read-only de 2026-11-20, coleta semanal de 2026-11-28 e prévias mensais de novembro reconciliadas em 2026-12-01
 confiabilidade: alta
-ultima_revisao: 2026-11-30
+ultima_revisao: 2026-12-01
 tags: [arx, backup, ninjaone, tickets, monitoramento, kowalski, relatorio-mensal, no-send]
 ```
 
@@ -391,3 +395,12 @@ Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-10-03-recovered-
 - Retomada segura exige reconciliar a mesma identidade e localizar evidência válida antes do próximo consumo natural; não repetir ticket, coleta ou envio apenas para obter `PASS`.
 
 Proveniência: sessão Sentinel `95fdbeb7-09c5-40cb-afd9-d699860d0023`, linhas 2–37; fechamentos somente leitura Kowalski `7d9da177-d513-474b-9fb2-68a9d8da0fc6` e main `96dfb372-ca1e-4230-867a-b738b274b29c`; identidades no recibo diário de 30/11.
+
+## Prévias mensais de novembro — recuperação e reedição sem envio em 01/12
+
+- Os quatro jobs canônicos de Alzira, Camburi, Capixaba e Vila Velha primeiro terminaram a janela como pendentes, sem produto validado e sem SMTP. Três tentativas delimitadas de recuperação falharam fechadas por timeout de metadata, conferência de identidade do cliente e input inválido; esses diagnósticos permanecem históricos e não foram apagados pelo sucesso posterior.
+- Quatro coletas Sentinel posteriores terminaram `SUCCESS_NO_SEND`, com cobertura declarada `COMPLETE` e handoffs próprios. Kowalski gerou quatro prévias mensais 3.1 da competência `2026-11`, todas `VALIDATED_NO_SEND`; nenhuma entrega foi realizada.
+- Reedições posteriores preservaram os dados aceitos e registraram zero chamadas a provider, SMTP e cron. Elas corrigem apenas a apresentação autorizada e não provam aprovação de envio, aceite SMTP, entrega na caixa ou leitura humana.
+- Layout e cobertura continuam sujeitos à revisão do operador. Não recolher dados, regenerar ou enviar apenas para obter um estado conveniente; qualquer transporte exige gate e recibo próprios.
+
+Proveniência: sessões Sentinel e Kowalski individualizadas em `BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-01-daily.json`.

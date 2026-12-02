@@ -6,12 +6,16 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-09-21T19:50:50.519705Z'
+updated: '2026-12-02T02:00:00Z'
 relationships:
 - type: references
   target: BRAIN/99-SISTEMA/brain-v2/governance/semantic-coverage-and-archive.md
   reason: Registra o processo de cobertura e reconciliação autorizado para este projeto.
   source: user-request-20260921-brain-coverage
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-01.md
+  reason: Registra que o ciclo mensal de novembro não persistiu síntese nem recibo e que um gate temporário não equivale ao produto.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-01-daily.json
 ---
 
 # Brain Enterprise
@@ -60,6 +64,7 @@ Manter o Brain como repositório vivo de conhecimento para preservar contexto, d
 - Validar o Commit Link Gate depois de consolidações reais para comprovar que a rotina diária não volta a gerar nota solta.
 - Reconciliar o script legado de sync GitHub com a política fail-closed antes de tratar o gate como mecanismo obrigatório de commit automático.
 - Manter o filtro Obsidian alinhado ao escopo cognitivo: snapshots versionados continuam como inventario operacional, nao como conhecimento navegavel do grafo.
+- Retomar a consolidação mensal de novembro no ciclo apropriado: `Mensal/2026-11.md` e seu recibo não foram persistidos em 01/12; o `gate-before.json` temporário publicado pelo sync não substitui esses produtos.
 
 ## Relações
 
@@ -95,3 +100,9 @@ Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-parallel-batch8-20260
 Em diagnóstico OpenClaw, separar autenticação OAuth do agente de faturamento/credencial do provedor de embeddings. Uma falha histórica billing_not_active da memória/embeddings não é resolvida necessariamente refazendo login OAuth do agente; verificar o subsistema efetivamente bloqueado antes de alterar autenticação. Fonte: unidades 37477.
 
 Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-parallel-batch9-20260921.json`. Casos históricos não comprovam estado atual nem autorizam reexecução.
+
+## Ocorrência mensal de 01/12/2026
+
+A execução mensal leu os semanais de novembro, inventariou fontes e passou pelo gate estrutural, mas terminou sem síntese mensal, recibo de cobertura ou atualização de métricas persistidos. O sync seguinte publicou somente `.openclaw/tmp/brain-monthly-20261201/gate-before.json`, um artefato intermediário que não comprova consolidação.
+
+Estado: `PRODUCT_INCOMPLETE`. A retomada deve reutilizar apenas fontes e estágios cuja identidade ainda coincida, produzir os documentos reais e preservar a diferença entre validação estrutural, produto documental, cobertura e transporte. A consolidação diária removeu o temporário da árvore de trabalho; não executou a mensal nem push.

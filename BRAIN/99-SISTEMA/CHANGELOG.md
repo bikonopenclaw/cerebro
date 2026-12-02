@@ -4,13 +4,23 @@ type: state
 title: CHANGELOG.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-01T02:00:00Z'
+updated: '2026-12-02T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
 ---
 
 # CHANGELOG.md
+
+## 2026-12-01, consolidação diária silenciosa — execução em 02/12 às 02:00 UTC
+
+- Criado o diário da data de ciclo em `America/Sao_Paulo` e atualizado o MOC cronológico.
+- Atualizados os registros existentes de ARX Backup → NinjaOne, Notaas NFS-e, dados mestres fiscais e Brain Enterprise; nenhuma pessoa, empresa, agente ou automação nova foi criada.
+- Reconciliadas quatro coletas e prévias mensais ARX de novembro como `SUCCESS_NO_SEND / VALIDATED_NO_SEND`, preservando três falhas fail-closed intermediárias. Quatro reedições registraram zero chamadas a provider, SMTP e cron; nenhuma entrega foi inferida.
+- Registrado o preflight do lote 7: total de R$ 60.406,31 conferido, mas zero NFS-e, boletos e comunicações por ausência de gates estruturados, payloads completos e dados fiscais suficientes. Autenticação produtiva não foi tratada como autorização de POST.
+- A execução mensal de 01/12 permaneceu `PRODUCT_INCOMPLETE`: não persistiu síntese de novembro nem recibo. O único artefato publicado pelo sync das 09:00 UTC era um `gate-before.json` temporário, removido da árvore de trabalho neste ciclo.
+- O inventário obrigatório persistido declarou 166 fontes, `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40. Pesquisa semântica executada read-only/sem refresh; busca nativa retornou apenas material histórico.
+- HEALTH e recibo `brain-v2/reports/coverage-2026-12-01-daily.json` atualizados. Sem push, sync, mensagem, ticket, provider, envio ou mutação financeira por esta consolidação; o commit é somente local.
 
 ## 2026-11-30, consolidação diária silenciosa — execução em 01/12 às 02:00 UTC
 

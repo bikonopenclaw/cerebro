@@ -1,0 +1,383 @@
+{
+  "schema_version": "1.0",
+  "cycle": "daily",
+  "cycle_date": "2026-12-01",
+  "cycle_timezone": "America/Sao_Paulo",
+  "executed_at_utc": "2026-12-02T02:00:00Z",
+  "job_id": "d95bbe73-24d9-4e2b-ba57-0032082bb54b",
+  "run_id": "5dca21f7-9ffc-43f3-b774-b84415e27897",
+  "session_key": "agent:main:cron:d95bbe73-24d9-4e2b-ba57-0032082bb54b:run:5dca21f7-9ffc-43f3-b774-b84415e27897",
+  "recovery_instruction": "OPENCLAW_OPERATIONAL_RECOVERY_20261003_V1",
+  "reliability_instruction": "BRAIN_DAILY_RELIABILITY_20261026",
+  "base_commit": "bbb3ff293ce792d306b6767a2cc712415c228a6c",
+  "product_state": "PRODUCED_DOCUMENTARY_PARTIAL",
+  "coverage_complete": false,
+  "window": {
+    "inventory_days": 7,
+    "inventory_generated_at": "2026-12-02T02:03:50.977336+00:00",
+    "selected_delta_start_utc": "2026-12-01T03:00:00Z",
+    "selected_delta_end_utc": "2026-12-02T02:00:00Z",
+    "note": "Data de ciclo em America/Sao_Paulo separada da execução UTC. A sessão ativa desta consolidação permanece mutável e não certifica a própria cobertura."
+  },
+  "scope": "Revisão local seletiva da execução mensal do Brain, do preflight fiscal Darth Vader, dos fluxos ARX mensais de novembro e de quatro checkpoints Git. Trajectories, duplicatas Codex, históricos fora das unidades declaradas, memórias, payloads, providers e anexos não foram revisados integralmente.",
+  "sources_reviewed": [
+    {
+      "path": "/data/.openclaw/agents/main/sessions/7d6b6050-e7ae-41fe-8355-54b03f68cc11.jsonl",
+      "sha256": "66ecef0dd8d68603bc4a2104d30479fc62b2433f8ece79e36a49aa3d795e1d79",
+      "bytes": 592982,
+      "mtime_ns": 1796108470994730078,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 27], "complete_document": true},
+      "disposition": "Ciclo mensal leu fontes e gate, mas não persistiu síntese de novembro nem recibo; produto mensal mantido incompleto.",
+      "target_notes": ["BRAIN/01-DIARIO/2026/2026-12-01.md", "BRAIN/50-PROJETOS/Em-Andamento/Brain-Enterprise.md", "BRAIN/99-SISTEMA/HEALTH.md"]
+    },
+    {
+      "path": "/home/openclaw/.openclaw-darth-vader/agents/darth-vader/sessions/c04c9471-af95-48da-99ac-59d3151e3ee1.jsonl",
+      "sha256": "732b0102af5b426d97035636e57e580a9a68ec61ee0b3a22bb261fc7ff8d5f51",
+      "bytes": 869097,
+      "mtime_ns": 1796131822010473578,
+      "agent": "darth-vader",
+      "profile": "darth-vader",
+      "read_scope": {"jsonl_lines": [1, 132], "complete_document": true},
+      "disposition": "Registrar preflight fiscal bloqueado antes de NFS-e, boleto ou comunicação, com total, dependências e boundaries de envio sanitizados.",
+      "target_notes": ["BRAIN/01-DIARIO/2026/2026-12-01.md", "BRAIN/70-AUTOMACOES/NOTAAS-NFSE.md", "BRAIN/40-CONHECIMENTO/Financeiro/Dados-mestres-completos-em-automacoes-fiscais.md"]
+    },
+    {
+      "path": "/data/.openclaw/agents/main/sessions/315e0bb3-d72c-4fcb-a9ea-a8c22427230d.jsonl",
+      "sha256": "76b7fab9416da8cac52eec282e0a4c441ea021c02caba1f25ac1589d3aa4e4ad",
+      "bytes": 21588,
+      "mtime_ns": 1796124322783856681,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 8], "complete_document": true},
+      "disposition": "Alzira: janela canônica terminou pendente, sem SMTP; preservar antes da recuperação posterior."
+    },
+    {
+      "path": "/data/.openclaw/agents/main/sessions/3703d779-24a6-492c-824b-402ed173980e.jsonl",
+      "sha256": "bd6b839ec4601187ab02fc196cbb9cc15803c57e26a8ca0b7394ca541a7b987b",
+      "bytes": 31119,
+      "mtime_ns": 1796125847135769924,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 10], "complete_document": true},
+      "disposition": "Camburi: janela canônica terminou pendente, sem SMTP; preservar antes da recuperação posterior."
+    },
+    {
+      "path": "/data/.openclaw/agents/main/sessions/5037474e-761b-4ae3-b1c9-e611cca3e23b.jsonl",
+      "sha256": "96ff26c133c96b8a3702748174b2df2056f9cce8fdd8d3ab5c13e029ee063b59",
+      "bytes": 20786,
+      "mtime_ns": 1796127362010580817,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 8], "complete_document": true},
+      "disposition": "Capixaba: janela canônica terminou pendente, sem envio externo; preservar antes da recuperação posterior."
+    },
+    {
+      "path": "/data/.openclaw/agents/main/sessions/f3a95ffd-5640-4b1d-926e-84c3308ef807.jsonl",
+      "sha256": "a1fb744c2a58b65e51dc1d547517df83c250109c0f2a8a349f269450f93f396e",
+      "bytes": 22307,
+      "mtime_ns": 1796128880513885417,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 8], "complete_document": true},
+      "disposition": "Vila Velha: janela canônica terminou pendente, sem envio externo; preservar antes da recuperação posterior."
+    },
+    {
+      "path": "/data/.openclaw/agents/sentinel/sessions/1b3b6a93-7088-4935-bb8d-00c97c446d58.jsonl",
+      "sha256": "33fcc8f7174430e01a7f2bca526e107c61649d0cb4c4a3b52f908a35e3baa84b",
+      "bytes": 4495,
+      "mtime_ns": 1796130659909024938,
+      "agent": "sentinel",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 5], "complete_document": true},
+      "disposition": "Preservar timeout de metadata como falha fail-closed; redispatch não permitido."
+    },
+    {
+      "path": "/data/.openclaw/agents/sentinel/sessions/b79a3f01-4580-494f-827d-15cf9778183e.jsonl",
+      "sha256": "218c9ce8be399f1c41eab2a64fef2e6c3cfbb1ed80050241942c02bd1e7ce297",
+      "bytes": 4519,
+      "mtime_ns": 1796130726540250608,
+      "agent": "sentinel",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 5], "complete_document": true},
+      "disposition": "Preservar falha de conferência de identidade do cliente como fail-closed; redispatch não permitido."
+    },
+    {
+      "path": "/data/.openclaw/agents/sentinel/sessions/fb377c98-d12b-42f2-91e3-b96783193ede.jsonl",
+      "sha256": "3d7bb6a404f812eb8514ddcc374096e4b4d3fdddc7f04389efde89e3e166f06d",
+      "bytes": 5493,
+      "mtime_ns": 1796132281370720752,
+      "agent": "sentinel",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 5], "complete_document": true},
+      "disposition": "Preservar input inválido e bloqueio fail-closed; ferramenta chamada uma vez, sem repetição."
+    },
+    {
+      "path": "/data/.openclaw/agents/sentinel/sessions/94082bb9-763a-416d-b87d-562165adc6a2.jsonl",
+      "sha256": "b8d7186cb4ad1a4b9dbb03746597974c8c5c6a0e681219e82f3b48fe21581d29",
+      "bytes": 7109,
+      "mtime_ns": 1796131943722806257,
+      "agent": "sentinel",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 5], "complete_document": true},
+      "disposition": "Alzira: handoff SUCCESS_NO_SEND, cobertura declarada COMPLETE, sem entrega."
+    },
+    {
+      "path": "/data/.openclaw/agents/sentinel/sessions/5b68d858-5ee8-481d-a447-112feaaad17c.jsonl",
+      "sha256": "bef8b2d21194b9f2e05c51e24db2d2b4dc4e418c9b68dc78a3e768ffc52c77bf",
+      "bytes": 7127,
+      "mtime_ns": 1796132076875168116,
+      "agent": "sentinel",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 5], "complete_document": true},
+      "disposition": "Camburi: handoff SUCCESS_NO_SEND, cobertura declarada COMPLETE, sem entrega."
+    },
+    {
+      "path": "/data/.openclaw/agents/sentinel/sessions/068a5e1e-f902-4450-af18-07ed1af4addd.jsonl",
+      "sha256": "a5f5d71ede3d60cc0c54cf82deca71733a10802c04b2a51a66b08e234c9d2bc1",
+      "bytes": 7111,
+      "mtime_ns": 1796132222640562357,
+      "agent": "sentinel",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 5], "complete_document": true},
+      "disposition": "Capixaba: handoff SUCCESS_NO_SEND, cobertura declarada COMPLETE, sem entrega."
+    },
+    {
+      "path": "/data/.openclaw/agents/sentinel/sessions/d53988b7-ef1f-4128-afef-80cb57734d45.jsonl",
+      "sha256": "1d6393a8f1d4880c6ad4225ccb33bb6abc932a87da75ceee8264d912c7818129",
+      "bytes": 7103,
+      "mtime_ns": 1796133080171840760,
+      "agent": "sentinel",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 5], "complete_document": true},
+      "disposition": "Vila Velha: handoff SUCCESS_NO_SEND, cobertura declarada COMPLETE, sem entrega."
+    },
+    {
+      "path": "/home/openclaw/.openclaw-kowalski/agents/kowalski/sessions/3f4fdc38-e62a-4e2c-be32-6f885ee38f3f.jsonl",
+      "sha256": "7a122fb7a9c5624f8fcc0738b52135706c8c5a6f84fdb555d051345e942f572a",
+      "bytes": 33490,
+      "mtime_ns": 1796131972917885761,
+      "agent": "kowalski",
+      "profile": "kowalski",
+      "read_scope": {"jsonl_lines": [1, 12], "complete_document": true},
+      "disposition": "Alzira: prévia 3.1 VALIDATED_NO_SEND; revisão de layout e cobertura pendente."
+    },
+    {
+      "path": "/home/openclaw/.openclaw-kowalski/agents/kowalski/sessions/a41f98d0-7f98-4281-9aee-cf0e1d0f755b.jsonl",
+      "sha256": "4db7ba2700bb085f463128ecdb72d21feae753605658a41041cb637bb8f4d3fd",
+      "bytes": 33797,
+      "mtime_ns": 1796132116467275372,
+      "agent": "kowalski",
+      "profile": "kowalski",
+      "read_scope": {"jsonl_lines": [1, 12], "complete_document": true},
+      "disposition": "Camburi: prévia 3.1 VALIDATED_NO_SEND; revisão de layout e cobertura pendente."
+    },
+    {
+      "path": "/home/openclaw/.openclaw-kowalski/agents/kowalski/sessions/e6b1d9b9-613e-4e6d-8b82-bcdc743fedd9.jsonl",
+      "sha256": "ea003918f28a77e68bdce6c98d8a3b3415d0059e34579cc8c0a31c2794d97633",
+      "bytes": 41014,
+      "mtime_ns": 1796132251179639355,
+      "agent": "kowalski",
+      "profile": "kowalski",
+      "read_scope": {"jsonl_lines": [1, 14], "complete_document": true},
+      "disposition": "Capixaba: prévia 3.1 VALIDATED_NO_SEND; revisão de layout e cobertura pendente."
+    },
+    {
+      "path": "/home/openclaw/.openclaw-kowalski/agents/kowalski/sessions/ec040de9-5aab-4c1b-ac8a-609ffb1760b6.jsonl",
+      "sha256": "6760af9f872ae66ca5404de5ba5d90f131bfd040dc9e1dedbef282891000b621",
+      "bytes": 40907,
+      "mtime_ns": 1796133114114894341,
+      "agent": "kowalski",
+      "profile": "kowalski",
+      "read_scope": {"jsonl_lines": [1, 14], "complete_document": true},
+      "disposition": "Vila Velha: prévia 3.1 VALIDATED_NO_SEND; revisão de layout e cobertura pendente."
+    },
+    {
+      "path": "/home/openclaw/.openclaw-kowalski/agents/kowalski/sessions/a7c04a42-19f8-4e47-880b-363ffe5b31b2.jsonl",
+      "sha256": "6aed2825f08debe6a5327db310103ad300eb2fe088fcf2074ad5948218627de3",
+      "bytes": 55074,
+      "mtime_ns": 1796134552525839922,
+      "agent": "kowalski",
+      "profile": "kowalski",
+      "read_scope": {"jsonl_lines": [1, 14], "complete_document": true},
+      "disposition": "Vila Velha: reedição validada sem recolha, provider, SMTP ou cron."
+    },
+    {
+      "path": "/home/openclaw/.openclaw-kowalski/agents/kowalski/sessions/2d260fb5-7392-41fc-ba1e-5ca724158952.jsonl",
+      "sha256": "f43522bdf7250951c7dcb048e375b212341618cdae6c9898337f60f0a706c292",
+      "bytes": 19561,
+      "mtime_ns": 1796134604038028915,
+      "agent": "kowalski",
+      "profile": "kowalski",
+      "read_scope": {"jsonl_lines": [1, 8], "complete_document": true},
+      "disposition": "Alzira: reedição validada sem recolha, provider, SMTP ou cron."
+    },
+    {
+      "path": "/home/openclaw/.openclaw-kowalski/agents/kowalski/sessions/a48728e5-04cd-4f43-bebf-3baa252e5bf1.jsonl",
+      "sha256": "bf9635dc0bf7c6264f157650a4316612bc3331f1e796b6b968424031a1b5b15b",
+      "bytes": 52322,
+      "mtime_ns": 1796134677140286674,
+      "agent": "kowalski",
+      "profile": "kowalski",
+      "read_scope": {"jsonl_lines": [1, 14], "complete_document": true},
+      "disposition": "Camburi: reedição validada sem recolha, provider, SMTP ou cron."
+    },
+    {
+      "path": "/home/openclaw/.openclaw-kowalski/agents/kowalski/sessions/0e160776-b6e0-4263-9133-49f875981402.jsonl",
+      "sha256": "ad329488f5b28a75852a4599ae6c5879bce7333d248847ec85b535c12d95d663",
+      "bytes": 50955,
+      "mtime_ns": 1796134830997795682,
+      "agent": "kowalski",
+      "profile": "kowalski",
+      "read_scope": {"jsonl_lines": [1, 14], "complete_document": true},
+      "disposition": "Capixaba: reedição validada sem recolha, provider, SMTP ou cron."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/CONFIG.md",
+      "path_base": "brain",
+      "sha256": "9c30d7fdd2df9e7b6b6e28b4eabdb585c6c59e5c92cdaeb02b378db9a37658bd",
+      "bytes": 6594,
+      "read_scope": "Documento completo",
+      "disposition": "Critérios de relevância, atualização e estrutura aplicados."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/ROTINA-CONSOLIDACAO.md",
+      "path_base": "brain",
+      "sha256": "53ff9e88f0d6347545eb7cf0f58b5b819cb2cd8add324b134f0f836f43f51ae8",
+      "bytes": 6961,
+      "read_scope": "Documento completo",
+      "disposition": "Rotina diária, inventário, cobertura, recibo e separação Git/transporte aplicados."
+    }
+  ],
+  "transport_sources_reviewed": [
+    {"path": "/data/.openclaw/agents/main/sessions/95ddbe11-5e15-4815-bfd4-0c33c25a4e84.jsonl", "sha256": "ca30fb8931a51d2745e119d6a5d6438bd3a7b186388860fa69fd85a051e44dea", "bytes": 11723, "mtime_ns": 1796115622462478015, "read_scope": {"jsonl_lines": [1, 8]}, "disposition": "Sync de 01/12 09:00 UTC criou e publicou bbb3ff2, contendo somente o gate temporário do mensal."},
+    {"path": "/data/.openclaw/agents/main/sessions/40fdeb32-4d29-4137-9cd4-db1142367859.jsonl", "sha256": "e199ff0f372af815959ec0ceabb1b90cbb9d1c60f63f98e17c12c23948b70905", "bytes": 12027, "mtime_ns": 1796137235643817322, "read_scope": {"jsonl_lines": [1, 8]}, "disposition": "Sync de 01/12 15:00 UTC sem delta."},
+    {"path": "/data/.openclaw/agents/main/sessions/a9a623d7-a279-4da4-92cb-88688e31b2eb.jsonl", "sha256": "1ac43ac8b8bbb419b23007c406888d347104b67e5b11b0fb6663fd2ddb289ce5", "bytes": 11244, "mtime_ns": 1796155228825799143, "read_scope": {"jsonl_lines": [1, 8]}, "disposition": "Sync de 01/12 20:00 UTC sem delta."},
+    {"path": "/data/.openclaw/agents/main/sessions/d178ca19-f72c-441e-a119-0e794c05c574.jsonl", "sha256": "7d2ae1d2cc1364099ada82114cfe48af0586bbf39281741ad59890e3eec9ec14", "bytes": 13359, "mtime_ns": 1796173229671732497, "read_scope": {"jsonl_lines": [1, 10]}, "disposition": "Sync de 02/12 01:00 UTC sem delta; checkpoint bbb3ff2."}
+  ],
+  "source_recheck_before_receipt": {
+    "status": "PASS",
+    "command": "python3 local SHA-256/size verifier over 25 mutable source files",
+    "matching_mutable_sources": 25,
+    "total_mutable_sources": 25,
+    "note": "A sessão ativa desta consolidação não integrou a comparação."
+  },
+  "inventory": {
+    "mandatory_command": "python3 /data/.openclaw/workspace/Brain/scripts/brain-source-inventory.py --days 7",
+    "mandatory_workdir": "/data/.openclaw/workspace/Brain",
+    "first_attempt": "COMPLETED; saída integral excedeu o limite de exibição",
+    "persisted_command": "python3 /data/.openclaw/workspace/Brain/scripts/brain-source-inventory.py --days 7 > /data/.openclaw/workspace/.openclaw/tmp/brain-daily-20261201/inventory.json",
+    "persisted_path": "/data/.openclaw/workspace/.openclaw/tmp/brain-daily-20261201/inventory.json",
+    "persisted_sha256": "1e23191896fcc8fcc0de6aa49c2469b151bea67bb9eb0eac9d2206134e8977a1",
+    "persisted_bytes": 74544,
+    "generated_at": "2026-12-02T02:03:50.977336+00:00",
+    "coverage_complete": false,
+    "errors": [],
+    "surface_count": 40,
+    "missing_surface_count": 18,
+    "source_count": 166,
+    "source_count_by_kind": {"openclaw_history": 148, "codex_history": 18},
+    "source_attributions": {"main": 88, "sentinel": 47, "darth-vader": 8, "kowalski": 23},
+    "limitation": "A segunda execução persistiu o JSON completo após truncamento visual da primeira. Inventário de metadados não prova leitura de conteúdo; atribuições podem compartilhar fontes."
+  },
+  "sources_not_reviewed": {
+    "active_run_source": "/data/.openclaw/agents/main/sessions/5dca21f7-9ffc-43f3-b774-b84415e27897.jsonl",
+    "active_run_disposition": "PENDING_MUTABLE_SOURCE; muda durante esta execução e não pode certificar a própria cobertura.",
+    "classes": ["trajectories", "Codex bruto duplicado ou não selecionado", "memórias não selecionadas", "históricos fora das unidades declaradas", "payloads", "providers", "anexos", "audit logs fora do recorte"],
+    "meaning": "Não revisado ou ausente não significa ausência de conhecimento, inatividade ou saúde."
+  },
+  "knowledge_dispositions": {
+    "updated_existing": [
+      "BRAIN/70-AUTOMACOES/ARX-BACKUP-NINJAONE.md",
+      "BRAIN/70-AUTOMACOES/NOTAAS-NFSE.md",
+      "BRAIN/40-CONHECIMENTO/Financeiro/Dados-mestres-completos-em-automacoes-fiscais.md",
+      "BRAIN/50-PROJETOS/Em-Andamento/Brain-Enterprise.md",
+      "BRAIN/01-DIARIO/README.md",
+      "BRAIN/99-SISTEMA/CHANGELOG.md",
+      "BRAIN/99-SISTEMA/HEALTH.md"
+    ],
+    "created_required_daily": ["BRAIN/01-DIARIO/2026/2026-12-01.md"],
+    "new_permanent_notes": [],
+    "new_people_companies_projects_agents": [],
+    "archive_or_delete": [".openclaw/tmp/brain-monthly-20261201/gate-before.json"],
+    "reason": "As novidades úteis pertencem a registros existentes. O gate temporário publicado não era produto cognitivo ou recibo e foi removido da árvore de trabalho."
+  },
+  "products": [
+    {"path": "BRAIN/01-DIARIO/2026/2026-12-01.md", "sha256": "52c74f6a7e02194f74e00d5fcbc4b25784607428f92d49b77578e51959212fce", "bytes": 7599},
+    {"path": "BRAIN/70-AUTOMACOES/ARX-BACKUP-NINJAONE.md", "sha256": "8fdb8450addd90e2c54f40a834522165348ca7b1d1e0cd0def4c3577b6e81120", "bytes": 48143},
+    {"path": "BRAIN/70-AUTOMACOES/NOTAAS-NFSE.md", "sha256": "8561310b1db18e0ed39b3177e83f8f88b596d29c32b8fc20cf7c5ee354a7abf2", "bytes": 27059},
+    {"path": "BRAIN/40-CONHECIMENTO/Financeiro/Dados-mestres-completos-em-automacoes-fiscais.md", "sha256": "895f12425a7c848505abd342d896bf9d9f4277577544a5a56867875605fa6c08", "bytes": 5817},
+    {"path": "BRAIN/50-PROJETOS/Em-Andamento/Brain-Enterprise.md", "sha256": "acb556f42afe3c884af1e362b4fa4af7590ec3797b8b22b24f7d86fe8e0626cc", "bytes": 9128},
+    {"path": "BRAIN/01-DIARIO/README.md", "sha256": "4f8e27534f8395b43d3269736df7bfd2d74cef483520274ac03063f4d92bb8fa", "bytes": 5457},
+    {"path": "BRAIN/99-SISTEMA/CHANGELOG.md", "sha256": "bbeb1ba619caf8529010ac77609d5f61e54ea5423396f7ace02692989fd83589", "bytes": 185639},
+    {"path": "BRAIN/99-SISTEMA/HEALTH.md", "sha256": "66870fab3a1eb2b8ad45c5608a77ac8bdc2e95b2320d5d740aa1aaaa3212b0d7", "bytes": 136804}
+  ],
+  "removed_intermediate": {
+    "path": ".openclaw/tmp/brain-monthly-20261201/gate-before.json",
+    "base_commit_sha256": "d47c3c2d3c42410a2f6ff60784f1c7cd347fd41e59b38aa2fcbb43f695ff3de2",
+    "base_commit_bytes": 22251,
+    "disposition": "Removido da árvore de trabalho por ser gate temporário, não síntese mensal nem recibo. Histórico permanece no commit bbb3ff2."
+  },
+  "pending": [
+    {"id": "BRAIN_MONTHLY_2026_11_PRODUCT_INCOMPLETE", "dependency": "Produzir no ciclo mensal apropriado a síntese de novembro, recibo, métricas e validação reais; não reutilizar o gate temporário como produto."},
+    {"id": "ARX_MONTHLY_2026_11_REVIEW_AND_DELIVERY", "dependency": "Revisar layout e cobertura das quatro prévias; qualquer SMTP exige autorização e recibo próprios, sem nova coleta para obter status."},
+    {"id": "BILLING_BATCH7_PREFLIGHT_BLOCKED", "dependency": "Completar P02/P03/P04, cadastro fiscal de Corpus e boundaries de comunicação; emissão, boleto e e-mail continuam gates separados."},
+    {"id": "PRIMARY_WINDOW_BACKLOG", "dependency": "Trajectories, Codex bruto não selecionado, memórias, históricos fora das unidades declaradas, payloads, providers, anexos e audits fora do recorte não foram revisados integralmente."},
+    {"id": "LIVE_AGENT_HEALTH_UNPROVEN", "dependency": "O recorte não comprova saúde viva ou filas atuais dos agentes."},
+    {"id": "PRIOR_BACKLOG", "dependency": "Pendências W48 e anteriores permanecem por identidade, exceto disposições explicitamente reconciliadas em ciclos posteriores."}
+  ],
+  "semantic_search": {
+    "command": "/data/.openclaw/skills/brain-semantic-search/scripts/search \"Quais decisões, mudanças de projetos, agentes, automações, riscos e aprendizados de 1 de dezembro de 2026 já estão registrados no Brain?\"",
+    "mode": "read_only_no_refresh",
+    "index_at": "2026-12-01T02:12:21.221510Z",
+    "source_digest": "75f5463536495783280590b97b229834ee1a1a032db1169306c59781650cf1f1",
+    "status": "COMPLETED_CANDIDATES_ONLY",
+    "disposition": "Candidatos orientaram navegação. O índice antecede o delta de 01/12 e não certifica cobertura ou estado atual.",
+    "index_refresh_executed": false
+  },
+  "native_memory_search": {
+    "query": "decisões projetos mudanças agentes automações riscos aprendizados em 1 de dezembro de 2026",
+    "status": "HISTORICAL_HITS_ONLY",
+    "provider": "none",
+    "disposition": "Resultados eram históricos e não foram promovidos como novidade de 01/12."
+  },
+  "validation": {
+    "product_readback_before_receipt": {"status": "PASS", "command": "native reads plus python3 full-file UTF-8/SHA-256/size calculation", "products_read": 8},
+    "json_parse": {"status": "PASS", "command": "python3 -m json.tool BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-01-daily.json >/dev/null"},
+    "schema_and_relationships": {"status": "PASS", "command": "python3 local validator using note.schema.json and relationships/relationship-types.yaml for changed Markdown notes", "notes": 8, "relationships": 17, "errors": []},
+    "link_gate": {"status": "PASS", "command": "python3 BRAIN/99-SISTEMA/brain-v2/tools/brain_link_gate.py --root . --json", "markdown_total": 469, "internal_links": 1140, "broken_internal_links": 0, "uncategorized_markdown": 0, "duplicate_ids": {}, "duplicate_aliases": {}, "secret_candidates": [], "graph_components": 1, "reachability_rate": 1.0, "failures": []},
+    "content_or_coverage_certified": false,
+    "limitation": "Gates reais certificam schema, vínculos e integridade estrutural; não certificam conteúdo, cobertura semântica, saúde viva, aceite humano ou transporte."
+  },
+  "publication": {
+    "previous_commit_remote_transport": "bbb3ff2 published by scheduled sync at 2026-12-01T09:00Z",
+    "current_local_commit": "PENDING_AT_RECEIPT_CREATION",
+    "push": "NOT_EXECUTED",
+    "sync": "NOT_INVOKED",
+    "remote_confirmation_for_current_cycle": "NOT_QUERIED",
+    "scheduled_git_routines": "UNCHANGED"
+  },
+  "operational_recovery": {
+    "invalid_tool_calls": 0,
+    "failed_read_calls": 0,
+    "failed_commands": 0,
+    "failed_patch_calls": 1,
+    "patch_recovery": "Uma aplicação multiarquivo não encontrou a frase exata no registro ARX e não alterou arquivo algum; os mesmos objetivos foram aplicados por edições exatas individuais antes da validação.",
+    "inventory_display_recovery": "O inventário obrigatório inicial concluiu com saída truncada; uma segunda execução somente leitura persistiu o JSON completo para resumo verificável.",
+    "semantic_search_continuation": "A busca read-only excedeu o yield inicial e concluiu no mesmo processo por uma única consulta de status; nenhum refresh ou busca duplicada foi executado.",
+    "mutation_repeated": false
+  },
+  "safety": {
+    "silent": true,
+    "messages_sent_by_consolidation": 0,
+    "external_access_by_consolidation": false,
+    "sessions_spawn": false,
+    "sessions_yield": false,
+    "new_agent_or_scheduler": false,
+    "config_changes": false,
+    "business_effects": false,
+    "tickets_or_financial_mutations": false,
+    "push_or_sync": false
+  }
+}

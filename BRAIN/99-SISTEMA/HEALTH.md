@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-01T02:00:00Z'
+updated: '2026-12-02T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,16 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação de cobertura — 2026-12-01 (execução em 02/12 às 02:00 UTC)
+
+- Data de ciclo calculada em `America/Sao_Paulo`: 01/12. O inventário obrigatório persistido declarou 166 fontes, `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40; metadados não comprovam leitura de conteúdo ou saúde viva.
+- Quatro coletas Sentinel e quatro prévias Kowalski da competência 11/2026 terminaram sem envio. Três recuperações fail-closed anteriores e os quatro jobs inicialmente pendentes foram preservados; sucesso posterior não apagou os diagnósticos.
+- O lote fiscal 7 permaneceu bloqueado antes de qualquer POST por gates, payloads e cadastro fiscal incompletos. Zero NFS-e, boleto e comunicação foram produzidos; autenticação produtiva observada não equivale a autorização operacional.
+- A consolidação mensal de novembro não persistiu síntese nem recibo e permanece `PRODUCT_INCOMPLETE`. O sync de 01/12 às 09:00 UTC publicou apenas um gate temporário; esse arquivo foi removido da árvore de trabalho diária e não foi tratado como produto mensal.
+- Históricos não selecionados, trajectories, Codex bruto não reconciliado, memórias, payloads, providers, anexos e a sessão mutável deste run permaneceram pendentes. Ausência de evidência viva não prova inatividade ou saúde dos agentes.
+- Pesquisa semântica local executada read-only/sem refresh com índice de 01/12 às 02:12 UTC. Similaridade serviu apenas para navegação; a busca nativa retornou material histórico.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-12-01-daily.json`. Score legado 96/100 mantido sem recálculo; gates estruturais não certificam conteúdo, completude semântica, saúde viva, aceite humano ou transporte.
 
 ## Verificação de cobertura — 2026-11-30 (execução em 01/12 às 02:00 UTC)
 
