@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-02T02:00:00Z'
+updated: '2026-12-03T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,16 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação de cobertura — 2026-12-02 (execução em 03/12 às 02:00 UTC)
+
+- Data de ciclo calculada em `America/Sao_Paulo`: 02/12. O inventário obrigatório persistido declarou 139 fontes, `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40; metadados não comprovam leitura de conteúdo ou saúde viva.
+- O ciclo anterior foi consumido por identidade no commit `01a8ca8`; recibo e oito produtos declarados coincidiram por SHA-256 e tamanho. O sync de 02/12 às 09:00 UTC publicou o checkpoint, enquanto 15:00, 20:00 e 01:00 UTC não encontraram delta. Isso comprova somente o transporte Git observado.
+- Nenhuma unidade temática nova apareceu no delta selecionado. A mensal de novembro, a revisão/entrega ARX e o lote fiscal 7 permanecem pendentes por identidade; checkpoints Git não substituem evidência operacional ou aceite.
+- Históricos não selecionados, trajectories, Codex bruto, memórias, payloads, providers, anexos e a sessão mutável deste run permaneceram pendentes. Ausência de evidência viva não prova inatividade ou saúde dos agentes.
+- Pesquisa semântica local executada read-only/sem refresh com índice de 02/12 às 02:15 UTC. Os candidatos gerais serviram apenas para navegação e não certificam o delta posterior.
+- Duas leituras iniciais usaram caminhos inexistentes na raiz para CHANGELOG/HEALTH e foram recuperadas pelos caminhos canônicos antes da análise; nenhuma mutação documental ou de negócio foi repetida.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-12-02-daily.json`. Score legado 96/100 mantido sem recálculo; gates estruturais não certificam conteúdo, completude semântica, saúde viva, aceite humano ou transporte.
 
 ## Verificação de cobertura — 2026-12-01 (execução em 02/12 às 02:00 UTC)
 
