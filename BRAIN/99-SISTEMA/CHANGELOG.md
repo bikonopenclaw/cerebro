@@ -4,13 +4,21 @@ type: state
 title: CHANGELOG.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-04T02:00:00Z'
+updated: '2026-12-05T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
 ---
 
 # CHANGELOG.md
+
+## 2026-12-04, consolidação diária silenciosa — execução em 05/12 às 02:00 UTC
+
+- Criado o diário da data de ciclo em `America/Sao_Paulo` e atualizado o MOC cronológico.
+- Nenhuma novidade temática justificou criar ou atualizar registro permanente de pessoa, empresa, projeto, agente, automação ou conhecimento; pendências anteriores foram preservadas por identidade.
+- Consumido por identidade o ciclo anterior no commit `8d6bfcf`: recibo e quatro produtos declarados coincidiram por SHA-256 e tamanho. O sync de 04/12 às 09:00 UTC publicou esse commit; 15:00, 20:00 e 01:00 UTC não encontraram delta.
+- O inventário obrigatório persistido declarou 139 fontes, `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40. Pesquisa semântica executada read-only/sem refresh; os candidatos gerais não certificam o delta.
+- HEALTH e recibo `brain-v2/reports/coverage-2026-12-04-daily.json` atualizados. Sem push, sync, mensagem, ticket, provider, reenvio ou mutação financeira por esta consolidação; o commit é somente local.
 
 ## 2026-12-03, consolidação diária silenciosa — execução em 04/12 às 02:00 UTC
 
