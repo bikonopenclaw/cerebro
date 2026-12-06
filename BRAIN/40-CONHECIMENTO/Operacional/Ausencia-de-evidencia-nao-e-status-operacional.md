@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-11-29T06:00:00Z'
+updated: '2026-12-06T06:00:00Z'
 relationships:
 - type: derived_from
   target: BRAIN/01-DIARIO/Semanal/2026-W39.md
@@ -60,6 +60,10 @@ relationships:
   target: BRAIN/01-DIARIO/Semanal/2026-W48.md
   reason: Separa resposta técnica, transporte, snapshot temporal e item sem resposta como evidências de camadas distintas.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-29-weekly.json
+- type: derived_from
+  target: BRAIN/01-DIARIO/Semanal/2026-W49.md
+  reason: Limita deduplicação, publicação Git e ausência de delta às populações e camadas efetivamente observadas.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-06-weekly.json
 ---
 
 # Ausência de evidência não é status operacional
@@ -67,9 +71,9 @@ relationships:
 ```yaml
 categoria: operacional
 tipo: aprendizado_permanente
-fonte: consolidação semanal 2026-W28; Portal 213 Stage 1B R2.4 em 2026-08-20; qualificacao mensal ARX em 2026-09-08/09; fechamento semanal Relatorios Operacionais em 2026-09-14; consolidacao semanal 2026-W38; consolidações semanais 2026-W42/W43/W46/W47/W48; piloto read-only de status Telegram em 2026-11-24
+fonte: consolidação semanal 2026-W28; Portal 213 Stage 1B R2.4 em 2026-08-20; qualificacao mensal ARX em 2026-09-08/09; fechamento semanal Relatorios Operacionais em 2026-09-14; consolidacao semanal 2026-W38; consolidações semanais 2026-W42/W43/W46/W47/W48/W49; piloto read-only de status Telegram em 2026-11-24
 confiabilidade: alta
-ultima_revisao: 2026-11-29
+ultima_revisao: 2026-12-06
 tags: [monitoramento, evidencia, recencia, revalidacao, ninjaone, backup, hyper-v, operacao, checkpoint, cobertura-temporal, paginacao, canario, prova-estreita]
 ```
 
@@ -313,3 +317,9 @@ Fonte: sessão main `12be8775-f7ab-4326-a0d7-9c3a862fa59d`, linhas 8–33, e ses
 A semana reuniu sinais positivos e lacunas que coexistem sem se corrigir. Ingresso e ACK Telegram provaram uma interação concreta; HTTP 200 provou resposta do endpoint; valor não reconhecido impediu classificar o status do provider. Na Ronda, ticket, resumo, fechamento e painel foram confirmados, mas **Backups dos clientes** permaneceu sem resposta e o checkpoint de 13:00 expirou. Na evidência NinjaOne, cópias idênticas por hash provaram integridade dos bytes observados, não leitura humana, atualidade além da referência ou saúde geral do tenant.
 
 A regra é manter cada conclusão na sua camada e no seu instante: resposta técnica não vira significado operacional; sucesso administrativo não vira verificação; hash não vira atualidade; snapshot não vira histórico completo; ausência de resposta não vira `OK` ou falha. Evidência posterior, quando existir, precisa de identidade temporal própria e não deve reescrever o snapshot congelado. Síntese em [[01-DIARIO/Semanal/2026-W48|W48]].
+
+## Deduplicação e transporte não fecham cobertura — semana 2026-W49
+
+Em 30/11, 25 decisões Bitdefender `NOOP` com `provider_request_sent=false` provaram que aquelas identidades já estavam representadas por tickets. Isso não comprovou a coleta semanal de 28/11, o terminal completo do job ou a entrega do relatório. De 02 a 04/12, syncs e checkpoints confirmaram o transporte de commits específicos e ausência de delta na árvore observada; não demonstraram resolução das pendências mensal, ARX ou fiscal, cobertura semântica ou saúde viva.
+
+Conclusões positivas devem carregar **população**, **camada**, **janela** e **efeito comprovado**. Deduplicação de um recorte não vira cobertura da rotina; publicação Git não vira aceite; ausência de delta não vira ausência de atividade nem resolução. Preservar a lacuna por identidade até existir fonte própria, sem repetir operação para fabricar evidência. Síntese em [[01-DIARIO/Semanal/2026-W49|W49]].

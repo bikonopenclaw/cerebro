@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-05T02:00:00Z'
+updated: '2026-12-06T06:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,16 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação semanal — 2026-12-06
+
+- [[01-DIARIO/Semanal/2026-W49|W49]]: cinco diários existentes de 30/11–06/12 lidos integralmente; faltam 05 e 06/12, datas de fim de semana, sem inferência de ausência de atividade.
+- O inventário obrigatório declarou `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40. A saída detalhada excedeu o limite de exibição e não foi repetida; históricos, trajectories, sessões Codex e memórias permaneceram metadata-only nesta semanal.
+- Seis padrões foram reconciliados e três notas permanentes existentes atualizadas. Coleta/ticketing/entrega, autenticação/autorização/payload, falha/recuperação, prova estreita/cobertura, continuidade/delta e campo/efeito continuam dimensões independentes.
+- Produto documental local produzido; cobertura integral bloqueada (`PRODUCT_INCOMPLETE`) por dois diários ausentes, fontes primárias inventariadas sem leitura de conteúdo e backlog dos recibos anteriores. Mensal de novembro, revisão/entrega ARX, lote fiscal 7 e lacunas semanais ARX/Bitdefender mantêm dependências próprias.
+- A busca nativa respondeu pelo backend builtin com `provider: none` e `effectiveMode: n/a`; resultados foram históricos. Leitura direta dos diários, recorte lexical e leitura estruturada dos recibos foram o fallback, sem instalação, reindexação ou refresh.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-12-06-weekly.json`. Validação estrutural e hashes ficam no checkpoint local; score legado 96/100 mantido sem recálculo e sem equivalência com cobertura.
+- Nenhum arquivamento/exclusão, commit, push ou sync nesta recuperação. Restrições PGL/Golden, owners e gates vigentes foram preservados.
 
 ## Verificação de cobertura — 2026-12-04 (execução em 05/12 às 02:00 UTC)
 

@@ -27,7 +27,11 @@ relationships:
   target: BRAIN/01-DIARIO/Semanal/2026-W48.md
   reason: Separa release, execução, fechamento administrativo, completude do conteúdo e efeitos de negócio.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-29-weekly.json
-updated: '2026-11-29T06:00:00Z'
+- type: derived_from
+  target: BRAIN/01-DIARIO/Semanal/2026-W49.md
+  reason: Consolida recuperação sem apagamento, gate temporário e preflight como estados distintos do produto terminal.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-06-weekly.json
+updated: '2026-12-06T06:00:00Z'
 ---
 
 # Estado terminal requer convergencia do lifecycle
@@ -35,9 +39,9 @@ updated: '2026-11-29T06:00:00Z'
 ```yaml
 categoria: operacional
 tipo: aprendizado_permanente
-fonte: consolidacao semanal 2026-W35, teste controlado de relatorios operacionais em 2026-09-02, publicacao Instagram Bikon em 2026-09-10, lifecycle ad-hoc ARX em 2026-09-16, consolidacao semanal 2026-W38, revisão documental de 2026-10-11 e consolidações semanais 2026-W42/W43/W46/W47/W48
+fonte: consolidacao semanal 2026-W35, teste controlado de relatorios operacionais em 2026-09-02, publicacao Instagram Bikon em 2026-09-10, lifecycle ad-hoc ARX em 2026-09-16, consolidacao semanal 2026-W38, revisão documental de 2026-10-11 e consolidações semanais 2026-W42/W43/W46/W47/W48/W49
 confiabilidade: alta
-ultima_revisao: 2026-11-29
+ultima_revisao: 2026-12-06
 tags: [lifecycle, execucao, registry, cgroup, terminalidade, reconciliacao, supervisao, transcript, produto-duravel, aceite]
 ```
 
@@ -95,6 +99,12 @@ A mesma semana reforçou dois critérios antes de adotar fechamento ou repetir t
 A Ronda de 25/11 confirmou promoção de release, ticket `#2259`, resumo privado, fechamento `Resolvido/5000`, painel e controlador `SUCCESS/IDLE`. O mesmo ciclo congelou **5/6** respostas, manteve Backups dos clientes sem resposta e registrou o checkpoint de 13:00 como expirado. O lifecycle administrativo convergiu para o contrato daquele controle; o conteúdo operacional não ficou completo por herança.
 
 A evidência NinjaOne reforçou a separação: publicação byte a byte e consulta peer read-only permitiram reutilizar a mesma identidade sem recoleta, mas falhas intermediárias de rota continuaram fatos próprios. Um fechamento robusto deve registrar separadamente **release/configuração**, **execução**, **produto**, **completude**, **efeitos externos**, **entrega/aceite** e **saúde futura**. Terminalidade em um eixo não preenche os demais, e recuperação deve reutilizar identidade aceita sem replay. Síntese em [[01-DIARIO/Semanal/2026-W48|W48]].
+
+## Recuperação não apaga falhas; preparação não é terminal — semana 2026-W49
+
+As quatro prévias ARX de novembro terminaram `SUCCESS_NO_SEND / VALIDATED_NO_SEND` depois de timeout de metadata, falha de conferência de identidade e input inválido. O terminal posterior qualificou a finalidade recuperada, mas não apagou esses eventos nem comprovou revisão humana ou entrega. Em paralelo, a consolidação mensal publicou apenas `gate-before.json`, e o lote fiscal concluiu somente preflight: ambos permaneceram sem os produtos e recibos exigidos para terminalidade.
+
+O fechamento deve preservar a sequência **tentativa → falha observada → mudança causal → recuperação → produto → validação → entrega/aceite**. Gate temporário, preflight, autenticação, arquivo publicado ou código zero não substituem artefato durável e recibo da etapa. Sucesso posterior não reescreve o histórico; permite avançar apenas no escopo que convergiu. Síntese em [[01-DIARIO/Semanal/2026-W49|W49]].
 
 ## Relacoes
 

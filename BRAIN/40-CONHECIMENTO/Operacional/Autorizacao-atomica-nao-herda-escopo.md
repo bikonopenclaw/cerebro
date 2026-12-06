@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-09-21T20:54:07.904960Z'
+updated: '2026-12-06T06:00:00Z'
 relationships:
 - type: references
   target: BRAIN/40-CONHECIMENTO/Operacional/Confirmacao-antes-de-acoes-com-impacto.md
@@ -24,6 +24,10 @@ relationships:
   target: BRAIN/40-CONHECIMENTO/Operacional/Validacao-tecnica-nao-substitui-aceite-humano.md
   reason: Complementa o limite de escopo da autorização com a exigência de aceite aplicável à versão do artefato; não equipara aprovação técnica e humana.
   source: git:2e5f3ed0e3bfcc873f2044df1a3fe80e3097be97:BRAIN/40-CONHECIMENTO/Operacional/Autorizacao-atomica-nao-herda-escopo.md; BRAIN/40-CONHECIMENTO/Operacional/Validacao-tecnica-nao-substitui-aceite-humano.md
+- type: derived_from
+  target: BRAIN/01-DIARIO/Semanal/2026-W49.md
+  reason: Consolida autenticação, preflight, payload e efeitos externos como gates independentes que não herdam autorização.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-06-weekly.json
 ---
 
 # Autorizacao atomica nao herda escopo
@@ -31,10 +35,10 @@ relationships:
 ```yaml
 categoria: operacional
 tipo: guardrail
-fonte: consolidacao semanal 2026-W31; consolidacao semanal 2026-W37; projeto LinkedIn Robotnik 2026-09-17
+fonte: consolidacao semanal 2026-W31; consolidacao semanal 2026-W37; projeto LinkedIn Robotnik 2026-09-17; consolidação semanal 2026-W49
 confiabilidade: alta
-ultima_revisao: 2026-09-18
-tags: [approval, checkpoints, escopo, governanca, fail-closed, provimento-213, linkedin, oauth, versao, artefato, publicacao]
+ultima_revisao: 2026-12-06
+tags: [approval, checkpoints, escopo, governanca, fail-closed, provimento-213, linkedin, oauth, versao, artefato, publicacao, fiscal, efeitos]
 ```
 
 ## Principio
@@ -61,6 +65,12 @@ Na semana 2026-W31, o OpenClaw - Provimento 213 teve EPs documentais, commits, h
 Na semana 2026-W37, o marketing Bikon preservou autoridade por versao: o aceite do piloto inicial nao autorizou publicacao; o parecer da V3 do 365 Control nao alcançou a V6; e a publicacao comprovada de 10/09 bloqueou novo `media_publish` mesmo enquanto readback e recibo permaneciam pendentes.
 
 No LinkedIn Robotnik, Hebert autorizou somente o Gate A de credenciamento. A falta de navegador anexável bloqueou a execução antes do portal; o approval não foi interpretado como permissão para OAuth, secret store, scope adicional ou publicação.
+
+## Autenticação e preflight não autorizam efeitos — semana 2026-W49
+
+No lote fiscal 7, autenticação produtiva do provider, conferência da planilha e total de R$ 60.406,31 não autorizaram POST de NFS-e, criação de boleto ou comunicação. P02, P03, P04, dados fiscais e payloads continuaram gates próprios. Campos capazes de disparar efeitos — como `tomador.email`, notificações do Asaas e `postalService` — também integram o escopo operacional, mesmo quando o dado existe corretamente no cadastro mestre.
+
+Separar **credencial disponível**, **preflight válido**, **autorização estruturada**, **payload aprovado**, **emissão**, **cobrança** e **comunicação**. Nenhuma etapa herda autoridade da anterior; o boundary deve incluir tanto chamadas explícitas quanto campos que acionam comunicação automática. Síntese em [[01-DIARIO/Semanal/2026-W49|W49]].
 
 ## Relacoes
 
