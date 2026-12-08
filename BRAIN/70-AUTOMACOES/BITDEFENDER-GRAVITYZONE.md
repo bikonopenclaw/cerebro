@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-12-01T02:00:00Z'
+updated: '2026-12-08T02:00:00Z'
 relationships:
 - type: references
   target: BRAIN/20-EMPRESAS/BIKON/README.md
@@ -24,15 +24,19 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-11-30.md
   reason: Vincula a lacuna da coleta semanal de 28/11 e o recorte diário de deduplicação observado em 30/11.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-30-daily.json
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-07.md
+  reason: Vincula a anomalia temporal observada no fluxo semanal e a ausência de prova do consumo de 07/12.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-07-daily.json
 ---
 
 # Bitdefender GravityZone - integração Bikon
 
 ```yaml
 categoria: automacao_seguranca
-fonte: conversa com Hebert em 2026-06-18/19, documentação pública Bitdefender consultada na sessão, relatório executivo gerado em 2026-06-19, relatórios operacionais read-only até 2026-08-12, solicitação de licenciamento em 2026-10-20, recuperação semanal reconciliada em 2026-10-26 e fechamento executivo/auditoria local de 2026-11-29/30
+fonte: conversa com Hebert em 2026-06-18/19, documentação pública Bitdefender consultada na sessão, relatório executivo gerado em 2026-06-19, relatórios operacionais read-only até 2026-08-12, solicitação de licenciamento em 2026-10-20, recuperação semanal reconciliada em 2026-10-26, fechamento executivo/auditoria local de 2026-11-29/30 e fechamentos somente leitura de 2026-12-05/06
 confiabilidade: media
-ultima_revisao: 2026-11-30
+ultima_revisao: 2026-12-07
 tags: [bikon, bitdefender, gravityzone, seguranca, inventario, endpoints, licenciamento, relatorios, ninjaone, tickets]
 ```
 
@@ -118,6 +122,15 @@ O recibo de reconciliação de 26/10 registrou correções na inicialização do
 Uma execução posterior do fechamento semanal terminou com `PRODUCTIVE_RESULT=PASS`, `MANDATORY_VALIDATION=PASS`, `OPTIONAL_POSTCHECK=WARNING` e `CLEANUP=PASS` para o ciclo lógico `weekly:2026-10-19:2026-10-23`. O produto declarou `SOURCE_COVERAGE=INCOMPLETE_HISTORICAL_COVERAGE`, hash de geração `cd472bc13a8434eb945bff925eb8d0d8cd327379d196692a0f2241283e87a0a7` e `EXTERNAL_DELIVERY=NONE`.
 
 Portanto, existe produto local autenticado com validação obrigatória aprovada, mas não há prova de continuidade histórica integral nem de entrega externa. Reinícios reais impedem fechar a cobertura completa; a ausência de data nos status de tarefa deixou de contaminar os totais AV, mas não virou evento temporal. Este fechamento também não satisfaz o pedido distinto de XLSX detalhado por empresa/licença de 20/10, não certifica ciclos futuros de tickets e não autoriza remediação, ticket, mudança de endpoint/política ou comunicação externa.
+
+## Anomalia temporal do fluxo semanal observada em 05–06/12/2026
+
+- A Torre de 05/12 e o fechamento executivo de 06/12 observaram a coleta semanal com último resultado em 21/11 e próxima execução persistida em 28/11, já passada. O envio semanal Kowalski acumulava dois erros, o último em 30/11.
+- O detalhe disponível do ciclo de 21/11 preservava produto com cobertura histórica incompleta e `EXTERNAL_DELIVERY=NONE`. Isso não prova o estado da coleta de 28/11 ou de 05/12, nem autoriza reutilizar o produto antigo.
+- A combinação foi classificada como anomalia de atualização/agendamento e lacuna de produto, não como processo comprovadamente travado ou indisponibilidade do GravityZone. A causa exata do envio não foi verificada no limite das consultas.
+- As fontes selecionadas pela consolidação de 07/12 não trouxeram o resultado efetivo da janela normal de consumo de segunda-feira. O estado permanece não comprovado; verificar a evidência canônica antes de consumo, retry, ticket ou comunicação.
+
+Proveniência: Torre Kowalski `ec8b3a6a-521e-4a20-be0a-d7e587b1f97c` e fechamento main `5ecacb80-937b-476f-834a-bd95b9573320`; identidades completas no recibo diário de 07/12.
 
 
 ## Relatório diário de ameaças 2026-07-02

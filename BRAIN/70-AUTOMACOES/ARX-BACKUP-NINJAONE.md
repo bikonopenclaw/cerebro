@@ -23,16 +23,20 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-12-01.md
   reason: Vincula as quatro coletas e prévias mensais de novembro concluídas sem envio, preservando as falhas intermediárias.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-01-daily.json
-updated: '2026-12-02T02:00:00Z'
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-07.md
+  reason: Vincula a recorrência da falha na coleta semanal de 05/12 e sua separação do ticketing posterior.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-07-daily.json
+updated: '2026-12-08T02:00:00Z'
 ---
 
 # ARX Backup diário → tickets NinjaOne
 
 ```yaml
 categoria: automacao_monitoramento
-fonte: execuções cron Kowalski em 2026-06-19, 2026-06-23, 2026-06-24, 2026-06-25, 2026-06-26, 2026-06-29, 2026-07-02, 2026-07-06, relatorios operacionais ate 2026-08-12, checkpoints de reativacao em 2026-08-24/25, relatorios Cartorio Gerusa em 2026-08-26, qualificacao/ciclo ARX de 2026-09-08 a 2026-09-10, fechamento semanal entregue em 2026-09-14, ciclo diario de 2026-09-15, requests mensais/qualificacao nativa reconciliadas em 2026-09-16/19, recuperacao mensal de outubro reconciliada em 2026-11-02/23, fechamentos executivos somente leitura de 2026-11-08, 2026-11-15, 2026-11-22 e 2026-11-29, diagnóstico read-only de 2026-11-20, coleta semanal de 2026-11-28 e prévias mensais de novembro reconciliadas em 2026-12-01
+fonte: execuções cron Kowalski em 2026-06-19, 2026-06-23, 2026-06-24, 2026-06-25, 2026-06-26, 2026-06-29, 2026-07-02, 2026-07-06, relatorios operacionais ate 2026-08-12, checkpoints de reativacao em 2026-08-24/25, relatorios Cartorio Gerusa em 2026-08-26, qualificacao/ciclo ARX de 2026-09-08 a 2026-09-10, fechamento semanal entregue em 2026-09-14, ciclo diario de 2026-09-15, requests mensais/qualificacao nativa reconciliadas em 2026-09-16/19, recuperacao mensal de outubro reconciliada em 2026-11-02/23, fechamentos executivos somente leitura de 2026-11-08, 2026-11-15, 2026-11-22, 2026-11-29 e 2026-12-06, diagnóstico read-only de 2026-11-20, coletas semanais de 2026-11-28 e 2026-12-05 e prévias mensais de novembro reconciliadas em 2026-12-01
 confiabilidade: alta
-ultima_revisao: 2026-12-01
+ultima_revisao: 2026-12-07
 tags: [arx, backup, ninjaone, tickets, monitoramento, kowalski, relatorio-mensal, no-send]
 ```
 
@@ -395,6 +399,16 @@ Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-10-03-recovered-
 - Retomada segura exige reconciliar a mesma identidade e localizar evidência válida antes do próximo consumo natural; não repetir ticket, coleta ou envio apenas para obter `PASS`.
 
 Proveniência: sessão Sentinel `95fdbeb7-09c5-40cb-afd9-d699860d0023`, linhas 2–37; fechamentos somente leitura Kowalski `7d9da177-d513-474b-9fb2-68a9d8da0fc6` e main `96dfb372-ca1e-4230-867a-b738b274b29c`; identidades no recibo diário de 30/11.
+
+## Coleta semanal de 05/12 — segunda falha consecutiva sem produto certificado
+
+- A execução Sentinel de 05/12 às 00:35 BRT voltou a expirar após 720 segundos no cliente read-only ARX e encerrou com código `2`, `PRODUCTIVE_RESULT=FAIL`, `MANDATORY_VALIDATION=FAIL` e `ERROR_CLASS=TimeoutExpired`.
+- Não foram emitidos ciclo lógico, `GENERATION_SHA256`, `SOURCE_COVERAGE`, `SOURCE_SHA256`, pós-checagem ou limpeza. Nenhuma publicação da coleta foi confirmada.
+- A Torre de 05/12 e o fechamento de 06/12 classificaram a ocorrência como segunda falha consecutiva. O fluxo separado ARX → tickets registrou `OK`, mas não substitui coleta, produto semanal ou validação.
+- O envio semanal anterior, em 30/11, falhou por ausência do artefato esperado `semanal-2026-11-27.txt`. Isso é evidência de uma ocorrência anterior, não diagnóstico automático para 05/12.
+- Antes de retry, consumo ou envio, reconciliar a identidade `ORDER-SENTINEL-SCHEDULED-ARX-9BE90BE6E18B4196CA933187` e a evidência das chamadas já iniciadas. Não lançar nova coleta apenas para obter estado verde.
+
+Proveniência: sessão Sentinel `915bd75e-9aa9-49d6-8731-11df95708dae`, linhas 2–35; Torre Kowalski `ec8b3a6a-521e-4a20-be0a-d7e587b1f97c`; fechamento main `5ecacb80-937b-476f-834a-bd95b9573320`; identidades completas no recibo diário de 07/12.
 
 ## Prévias mensais de novembro — recuperação e reedição sem envio em 01/12
 

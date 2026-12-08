@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-11-26T02:00:00Z'
+updated: '2026-12-08T02:00:00Z'
 relationships:
 - type: references
   target: BRAIN/60-AGENTES/KOWALSKI.md
@@ -36,15 +36,19 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-11-25.md
   reason: Vincula a evidência diária de 24/11 e a consulta peer read-only exercitada em 25/11.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-25-daily.json
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-07.md
+  reason: Vincula as coletas semanais WhatsApp e NinjaOne validadas para 30/11–04/12 sem entrega externa.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-07-daily.json
 ---
 
 # Relatórios Operacionais Telegram
 
 ```yaml
 categoria: canal_operacional
-fonte: decisão do Hebert em 2026-06-22, ajuste operacional de crons em 2026-08-03, reparo de rota em 2026-08-17, alias-router em 2026-08-19, checkpoint de crons em 2026-08-24, autoridade controlada de Felipe em 2026-08-26, incidente P1 em 2026-08-27/29, cancelamento RSE em 2026-08-31, snapshot da Torre de Controle em 2026-09-01, teste controlado ponta a ponta em 2026-09-02, qualificacao ARX em 2026-09-08/09, fechamento semanal de 2026-09-14, qualificacao do fluxo universal em 2026-09-16, fechamento executivo somente leitura de 2026-11-15, reconciliação da Torre de 2026-11-20, fechamentos WhatsApp de 2026-11-23 e evidências diárias NinjaOne de 2026-11-24/25
+fonte: decisão do Hebert em 2026-06-22, ajuste operacional de crons em 2026-08-03, reparo de rota em 2026-08-17, alias-router em 2026-08-19, checkpoint de crons em 2026-08-24, autoridade controlada de Felipe em 2026-08-26, incidente P1 em 2026-08-27/29, cancelamento RSE em 2026-08-31, snapshot da Torre de Controle em 2026-09-01, teste controlado ponta a ponta em 2026-09-02, qualificacao ARX em 2026-09-08/09, fechamento semanal de 2026-09-14, qualificacao do fluxo universal em 2026-09-16, fechamento executivo somente leitura de 2026-11-15, reconciliação da Torre de 2026-11-20, fechamentos WhatsApp de 2026-11-23, evidências diárias NinjaOne de 2026-11-24/25 e coletas semanais de 2026-12-05
 confiabilidade: alta
-ultima_revisao: 2026-11-25
+ultima_revisao: 2026-12-07
 tags: [telegram, relatorios, kowalski, ninjaone, eol, operacao, gateway, identidade-visual, supervisao, idempotencia]
 ```
 
@@ -118,6 +122,16 @@ Proveniência: `/data/.openclaw/workspace-sentinel/evidence/ninjaone/canonical-t
 - Um goal main duplicado foi encerrado sem nova operação, coleta ou mensagem. A entrega canônica anterior ficou preservada no recibo Telegram `18071`; sucesso posterior não reclassifica as tentativas anteriores como bem-sucedidas.
 
 Proveniência: evidência canônica e cópia publicada com SHA-256 `50d70a…`; sessões main `cf1a2a0d-c4a5-4419-be16-ce662b492fff`, `85f0d4cf-d621-424e-9f6f-f9e234d76bec` e `9bedaeb9-f012-40c9-a2b8-b19cc9ab6bd1`; sessões Kowalski/Sentinel/Darth delimitadas no recibo diário de 25/11.
+
+## Coletas semanais WhatsApp e NinjaOne — ciclo 30/11–04/12 observado em 05/12/2026
+
+- As duas execuções Sentinel terminaram `PRODUCTIVE_RESULT=PASS`, `MANDATORY_VALIDATION=PASS`, `OPTIONAL_POSTCHECK=PASS` e `CLEANUP=PASS` para `weekly:2026-11-30:2026-12-04`.
+- WhatsApp: geração SHA-256 `06c2ecb46478bb07c77f8723d4ae2876382c72c0c1fc54d5843ff03ab3fb8429`; fonte SHA-256 `3c19ca4a68974f7d093d4debf1fe825bd6a3b22056b20275c7b3cdc7bb3e54f4`.
+- NinjaOne: geração SHA-256 `7509eeb38e1e18ea1bf657f2318447c47e22076ae7f3385c902e0d5fd0ff69f0`; fonte SHA-256 `27687f091cc7c391eb3a6ca0b922ec2585bd7d97a05814a3bd852658e2cb38e1`.
+- Ambas declararam `SOURCE_COVERAGE=AUTHENTICATED_EXPLICIT_LIMITS` e `EXTERNAL_DELIVERY=NONE`. Isso certifica os produtos delimitados, não consumo por Kowalski, transporte ao grupo ou leitura humana.
+- Os fechamentos de 05 e 06/12 trataram esses produtos como prontos para a janela normal de segunda-feira. As fontes selecionadas nesta consolidação não comprovaram o resultado efetivo dos consumos de 07/12; não inferir entrega nem repetir envio.
+
+Proveniência: sessões Sentinel `d8c16e32-9863-4b60-a958-13b68656433f` e `0cd5ad36-2d5e-4840-90e0-def08b7093d3`; identidades completas no recibo diário de 07/12.
 
 ## Grupo
 

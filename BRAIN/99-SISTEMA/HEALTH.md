@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-06T06:00:00Z'
+updated: '2026-12-08T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,16 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação de cobertura — 2026-12-07 (execução em 08/12 às 02:00 UTC)
+
+- Data de ciclo calculada em `America/Sao_Paulo`: 07/12. O inventário obrigatório persistido declarou 139 fontes, `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40; metadados não comprovam leitura de conteúdo ou saúde viva.
+- As coletas semanais WhatsApp e NinjaOne de 05/12 passaram validação para `weekly:2026-11-30:2026-12-04`, ambas sem entrega externa. A coleta ARX falhou pela segunda vez consecutiva por timeout de 720 segundos, sem produto/publicação certificados; ticketing posterior não substitui essa unidade.
+- Os fechamentos somente leitura de 05–06/12 observaram 22 de 30 crons ativos com último resultado `OK` e oito com erro. O fluxo semanal Bitdefender apareceu temporalmente desatualizado e com dois erros de envio; não houve prova do resultado dos consumos de 07/12 nem de causa comum.
+- A semanal W49 foi consumida por identidade no commit `d19930d`: recibo e sete produtos declarados coincidiram por SHA-256 e tamanho. O sync de 06/12 às 09:00 UTC publicou o checkpoint; sete syncs posteriores até 08/12 às 01:00 UTC não encontraram delta.
+- Históricos não selecionados, trajectories, Codex bruto, memórias, payloads, providers, anexos e a sessão mutável deste run permaneceram pendentes. A cobertura lida não comprova saúde viva ou filas atuais de Darth Vader e Robotnik.
+- Pesquisa semântica local executada read-only/sem refresh com índice de 06/12 às 09:02 UTC. Os candidatos gerais serviram apenas para navegação; o índice não contém históricos brutos nem certifica o delta deste ciclo.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-12-07-daily.json`. Score legado 96/100 mantido sem recálculo; gates estruturais não certificam conteúdo, completude semântica, saúde viva, aceite humano ou transporte.
 
 ## Verificação semanal — 2026-12-06
 
