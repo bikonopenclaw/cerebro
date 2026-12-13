@@ -4,13 +4,23 @@ type: state
 title: CHANGELOG.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-08T02:00:00Z'
+updated: '2026-12-13T06:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
 ---
 
 # CHANGELOG.md
+
+## 2026-12-13, consolidação semanal silenciosa — 2026-W50
+
+- Revisado integralmente o único diário existente de 07–13/12; faltam 08–13/12, inclusive quatro dias úteis, e nenhum diário retroativo foi fabricado.
+- Criado `BRAIN/01-DIARIO/Semanal/2026-W50.md` com cinco padrões: gates independentes, prova temporal estreita, ausência de diário sem inferência, transporte Git limitado aos bytes e continuidade por identidade.
+- Atualizadas duas notas permanentes existentes: ausência de evidência e convergência do lifecycle. O MOC Diário foi atualizado; nenhuma nota nova foi criada apenas para cumprir quota.
+- Inventário obrigatório executado isoladamente com `coverage_complete=false` e zero erros. Fontes listadas permaneceram metadata-only nesta semanal; históricos brutos, trajectories, Codex, memórias e sessão ativa não foram revisados integralmente.
+- Pesquisa semântica local concluída read-only/sem refresh com índice de 08/12 às 02:13 UTC. Candidatos gerais serviram somente à navegação; o índice não contém históricos brutos nem certifica o fim da janela.
+- Nenhum candidato seguro a arquivamento. HEALTH e recibo `brain-v2/reports/coverage-2026-12-13-weekly.json` atualizados; checkpoint local preserva caminhos, hashes, referências e estado `PRODUCT_INCOMPLETE`.
+- Sem commit, push, sync, mensagem externa, agente Brain, scheduler novo ou alteração de gates PGL/Golden, conforme a recuperação operacional vigente.
 
 ## 2026-12-07, consolidação diária silenciosa — execução em 08/12 às 02:00 UTC
 

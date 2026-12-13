@@ -31,7 +31,11 @@ relationships:
   target: BRAIN/01-DIARIO/Semanal/2026-W49.md
   reason: Consolida recuperação sem apagamento, gate temporário e preflight como estados distintos do produto terminal.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-06-weekly.json
-updated: '2026-12-06T06:00:00Z'
+- type: derived_from
+  target: BRAIN/01-DIARIO/Semanal/2026-W50.md
+  reason: Separa coleta, ticketing, relatório, transporte e entrega quando unidades adjacentes encerram em estados diferentes.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-13-weekly.json
+updated: '2026-12-13T06:00:00Z'
 ---
 
 # Estado terminal requer convergencia do lifecycle
@@ -39,9 +43,9 @@ updated: '2026-12-06T06:00:00Z'
 ```yaml
 categoria: operacional
 tipo: aprendizado_permanente
-fonte: consolidacao semanal 2026-W35, teste controlado de relatorios operacionais em 2026-09-02, publicacao Instagram Bikon em 2026-09-10, lifecycle ad-hoc ARX em 2026-09-16, consolidacao semanal 2026-W38, revisão documental de 2026-10-11 e consolidações semanais 2026-W42/W43/W46/W47/W48/W49
+fonte: consolidacao semanal 2026-W35, teste controlado de relatorios operacionais em 2026-09-02, publicacao Instagram Bikon em 2026-09-10, lifecycle ad-hoc ARX em 2026-09-16, consolidacao semanal 2026-W38, revisão documental de 2026-10-11 e consolidações semanais 2026-W42/W43/W46/W47/W48/W49/W50
 confiabilidade: alta
-ultima_revisao: 2026-12-06
+ultima_revisao: 2026-12-13
 tags: [lifecycle, execucao, registry, cgroup, terminalidade, reconciliacao, supervisao, transcript, produto-duravel, aceite]
 ```
 
@@ -105,6 +109,12 @@ A evidência NinjaOne reforçou a separação: publicação byte a byte e consul
 As quatro prévias ARX de novembro terminaram `SUCCESS_NO_SEND / VALIDATED_NO_SEND` depois de timeout de metadata, falha de conferência de identidade e input inválido. O terminal posterior qualificou a finalidade recuperada, mas não apagou esses eventos nem comprovou revisão humana ou entrega. Em paralelo, a consolidação mensal publicou apenas `gate-before.json`, e o lote fiscal concluiu somente preflight: ambos permaneceram sem os produtos e recibos exigidos para terminalidade.
 
 O fechamento deve preservar a sequência **tentativa → falha observada → mudança causal → recuperação → produto → validação → entrega/aceite**. Gate temporário, preflight, autenticação, arquivo publicado ou código zero não substituem artefato durável e recibo da etapa. Sucesso posterior não reescreve o histórico; permite avançar apenas no escopo que convergiu. Síntese em [[01-DIARIO/Semanal/2026-W49|W49]].
+
+## Unidades adjacentes não compartilham terminalidade — semana 2026-W50
+
+As coletas semanais WhatsApp e NinjaOne fecharam `PASS`, enquanto a coleta ARX de 05/12 expirou sem produto certificado. O `OK` posterior de ARX → tickets pertenceu a outra unidade e não completou coleta, relatório ou entrega. Proximidade temática ou temporal não cria uma única identidade de lifecycle.
+
+Cada etapa deve declarar **identidade**, **autoridade**, **produto**, **validação** e **recibo** próprios. Uma unidade pode ser terminal enquanto a vizinha permanece falha ou desconhecida; retry só pode considerar a linhagem incompleta depois de reconciliar efeitos e chamadas já iniciadas. Síntese em [[01-DIARIO/Semanal/2026-W50|W50]].
 
 ## Relacoes
 

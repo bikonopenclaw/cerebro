@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "cycle": "weekly",
+  "cycle_date": "2026-12-13",
+  "iso_week": "2026-W50",
+  "cycle_timezone": "America/Sao_Paulo",
+  "executed_at_utc": "2026-12-13T06:00:00Z",
+  "job_id": "1a1ed29a-fd45-4c5f-93f6-c3b556a2743c",
+  "run_id": "18020bb1-a9a0-4a8b-a7c9-b43f870a052e",
+  "session_key": "agent:main:cron:1a1ed29a-fd45-4c5f-93f6-c3b556a2743c:run:18020bb1-a9a0-4a8b-a7c9-b43f870a052e",
+  "recovery_instruction": "OPENCLAW_OPERATIONAL_RECOVERY_20261003_V1",
+  "focal_correction": "CORREÇÃO FOCAL 01/11/2026 — chamadas completas e leituras opcionais",
+  "base_commit": "9fc42721caf01d3e2fdd13d2d92455d003ce2cab",
+  "product_state": "PRODUCED_DOCUMENTARY_PARTIAL",
+  "coverage_state": "PRODUCT_INCOMPLETE",
+  "coverage_complete": false,
+  "window": {
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-13",
+    "iso_week": "2026-W50",
+    "note": "A execução ocorreu no domingo às 03:00 America/Sao_Paulo; o domingo ainda estava aberto no corte."
+  },
+  "scope": "Consolidação semanal documental das daily notes existentes na janela. Fontes locais complementares foram usadas somente para filosofia, rotina, continuidade W49, recibo diário e deduplicação das notas permanentes. Não houve revisão integral de históricos brutos, trajectories, Codex ou memórias.",
+  "sources_reviewed": [
+    {
+      "path": "BRAIN/99-SISTEMA/FILOSOFIA.md",
+      "sha256": "d4b9e39d381debdc2bce19bbd7d4b1d4ae7d9337859cbb503b5542ca0483598f",
+      "bytes": 8482,
+      "read_scope": "Documento completo",
+      "disposition": "Princípios de relevância, conexão, esquecimento e consolidação aplicados."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/ROTINA-CONSOLIDACAO.md",
+      "sha256": "53ff9e88f0d6347545eb7cf0f58b5b819cb2cd8add324b134f0f836f43f51ae8",
+      "bytes": 6961,
+      "read_scope": "Documento completo",
+      "disposition": "Rotina semanal, inventário, recibo e separação de Git/transporte aplicados."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-12-07.md",
+      "sha256": "9099d91fac6a71515633f4dd1e21ee3377d1cb6ff66aaf2957039ebbfcdc3555",
+      "bytes": 6241,
+      "read_scope": "Documento completo",
+      "disposition": "Único diário existente na janela; base factual da síntese W50."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/Semanal/2026-W49.md",
+      "sha256": "4c2afdf96077f25910fb270e0feebd031f8614846d8a86154f2c86d4c4d8246e",
+      "bytes": 9291,
+      "read_scope": "Documento completo",
+      "disposition": "Continuidade dos padrões e pendências anteriores, sem reprocessamento das fases aceitas."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-07-daily.json",
+      "sha256": "520989e2b4f946426cfdde9cb31d3c8bb13f1d62dae6d09b6fe04368ef96fac2",
+      "bytes": 19003,
+      "read_scope": "Documento completo",
+      "disposition": "Identidades, produtos, limitações e pendências do diário conferidos."
+    },
+    {
+      "path": "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md",
+      "sha256_before": "88c48b78a6eeb207d32439b1f2e4aae7cbf03762d572dfb2e7b89f4902863a00",
+      "bytes_before": 38687,
+      "read_scope": "Documento completo",
+      "disposition": "Nota existente selecionada para promoção sem duplicação."
+    },
+    {
+      "path": "BRAIN/40-CONHECIMENTO/Operacional/Estado-terminal-requer-convergencia-do-lifecycle.md",
+      "sha256_before": "e8db06446c907beec414d2f4aecee23dea396ea543d99c99d3b78773a7847cbb",
+      "bytes_before": 25476,
+      "read_scope": "Documento completo",
+      "disposition": "Nota existente selecionada para promoção sem duplicação."
+    }
+  ],
+  "daily_notes": {
+    "reviewed": ["BRAIN/01-DIARIO/2026/2026-12-07.md"],
+    "absent": [
+      "BRAIN/01-DIARIO/2026/2026-12-08.md",
+      "BRAIN/01-DIARIO/2026/2026-12-09.md",
+      "BRAIN/01-DIARIO/2026/2026-12-10.md",
+      "BRAIN/01-DIARIO/2026/2026-12-11.md",
+      "BRAIN/01-DIARIO/2026/2026-12-12.md",
+      "BRAIN/01-DIARIO/2026/2026-12-13.md"
+    ],
+    "meaning": "Ausência de arquivo não prova ausência de atividade. 08–11/12 eram dias úteis; 12–13/12 eram fim de semana. Nenhuma nota retroativa foi fabricada."
+  },
+  "inventory": {
+    "command": "python3 scripts/brain-source-inventory.py --days 7",
+    "workdir": "/data/.openclaw/workspace/Brain",
+    "generated_at": "2026-12-13T06:00:30.356532+00:00",
+    "coverage_complete": false,
+    "errors": [],
+    "content_read": false,
+    "disposition": "Executado uma vez no estágio obrigatório. A saída listou superfícies e fontes recentes como não revisadas; não foi repetido para persistência ou reconstrução de métricas. Inventário de stat não prova cobertura de conteúdo."
+  },
+  "sources_absent_or_not_reviewed": {
+    "absent_daily_notes": 6,
+    "classes_not_reviewed_integrally": [
+      "openclaw histories fora das fontes já consolidadas no diário",
+      "trajectories",
+      "Codex histories",
+      "memórias de main, Kowalski, Darth Vader, Robotnik e Sentinel",
+      "payloads, providers, anexos e audit logs fora do recorte",
+      "sessão ativa mutável desta consolidação"
+    ],
+    "missing_surfaces_observed_by_inventory": [
+      "alguns MEMORY.md de workspaces de agentes",
+      "vários históricos Codex dos perfis kowalski e darth-vader",
+      "vários históricos OpenClaw do perfil darth-vader"
+    ],
+    "meaning": "Fonte ausente ou não lida não significa ausência de conhecimento, inatividade, fila vazia ou saúde."
+  },
+  "semantic_search": {
+    "command": "/data/.openclaw/skills/brain-semantic-search/scripts/search \"Quais padrões, decisões, riscos e aprendizados de 7 a 13 de dezembro de 2026 devem entrar na consolidação semanal W50 do Brain?\"",
+    "mode": "read_only_no_refresh",
+    "index_at": "2026-12-08T02:13:46.709109Z",
+    "source_digest": "bedf9f9ded83877dad2c430363417c8dc0719ae41e9cdda547d1b092c685b3a2",
+    "status": "COMPLETED_CANDIDATES_ONLY",
+    "disposition": "A busca estava disponível e retornou candidatos gerais já consolidados. O índice é anterior ao fim da janela, não consulta históricos brutos e não certifica o delta posterior.",
+    "index_refresh_executed": false
+  },
+  "knowledge_dispositions": {
+    "created_weekly_summary": ["BRAIN/01-DIARIO/Semanal/2026-W50.md"],
+    "updated_permanent_notes": [
+      "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md",
+      "BRAIN/40-CONHECIMENTO/Operacional/Estado-terminal-requer-convergencia-do-lifecycle.md"
+    ],
+    "updated_system_notes": [
+      "BRAIN/01-DIARIO/README.md",
+      "BRAIN/99-SISTEMA/CHANGELOG.md",
+      "BRAIN/99-SISTEMA/HEALTH.md"
+    ],
+    "new_permanent_notes": [],
+    "archive_or_delete": [],
+    "archive_reason": "Nenhum candidato seguro: o único diário existente mantém valor decisório e a cobertura parcial impede provar irrelevância e ausência de dependências."
+  },
+  "products": [
+    {"path": "BRAIN/01-DIARIO/Semanal/2026-W50.md", "sha256": "c32ab7dd749e36cc1a405b5a14b748c395745391b14bae12e9053ce25fb31726", "bytes": 7658},
+    {"path": "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md", "sha256": "e60499a274e6aaa811f0fce6b775c1fe6b9334395ff824a750ac565fbf49cf5a", "bytes": 39928},
+    {"path": "BRAIN/40-CONHECIMENTO/Operacional/Estado-terminal-requer-convergencia-do-lifecycle.md", "sha256": "d5f0196e1218136413ee1a36739911c628838af341b5170756537702b203ba78", "bytes": 26484},
+    {"path": "BRAIN/01-DIARIO/README.md", "sha256": "915a1a57e81ff7fbb9841f3b4884df6fcb91ce35cc024d7b7db746ed5a8f2ec7", "bytes": 5824},
+    {"path": "BRAIN/99-SISTEMA/CHANGELOG.md", "sha256": "0ac018071c636fd1f789630e6c2fe62fc9d44849eef75f6085d1c229f0fe9f02", "bytes": 193857},
+    {"path": "BRAIN/99-SISTEMA/HEALTH.md", "sha256": "1c2ac16d5e4f285405ff3177b1bf473098a1a17a18fbcbf9f277226ccbd0d0f4", "bytes": 147023}
+  ],
+  "pending": [
+    {"id": "W50_DAILY_NOTES_ABSENT", "dependency": "Fontes autênticas ou diários canônicos de 08–13/12; não fabricar retrospectiva."},
+    {"id": "PRIMARY_WINDOW_CONTENT_UNREVIEWED", "dependency": "Leitura e disposição individual dos históricos, trajectories, Codex e memórias pertinentes em ciclo autorizado."},
+    {"id": "ARX_WEEKLY_2026_12_05_PRODUCT_UNCERTIFIED", "dependency": "Reconciliar a mesma identidade e chamadas já iniciadas antes de retry, consumo ou envio."},
+    {"id": "BITDEFENDER_WEEKLY_CURRENT_STATE_UNPROVEN", "dependency": "Conferir evidência canônica da coleta, produto e consumos de 07/12."},
+    {"id": "BRAIN_MONTHLY_2026_11_PRODUCT_INCOMPLETE", "dependency": "Produzir síntese, recibo, métricas e validação reais no ciclo mensal apropriado."},
+    {"id": "ARX_MONTHLY_2026_11_REVIEW_AND_DELIVERY", "dependency": "Revisão humana das prévias; qualquer SMTP exige autorização e recibo próprios."},
+    {"id": "BILLING_BATCH7_PREFLIGHT_BLOCKED", "dependency": "Completar gates e dados fiscais; emissão, boleto e comunicação permanecem superfícies separadas."}
+  ],
+  "validation": {
+    "git_diff_check": {"status": "PASS", "command": "git diff --check"},
+    "schema_and_relationships": {"status": "PASS", "notes": 6, "relationships": 26, "errors": []},
+    "schema_validator_recovery": "A primeira versão do validador local leu a chave errada do catálogo de relacionamentos e gerou falsos unknown type; a chamada corrigida usou approved_relationship_types e passou sem nova mutação.",
+    "link_gate": {"status": "PASS", "markdown_total": 475, "internal_links": 1169, "broken_internal_links": 0, "uncategorized_markdown": 0, "duplicate_ids": {}, "duplicate_aliases": {}, "secret_candidates": [], "graph_components": 1, "reachability_rate": 1.0, "failures": []},
+    "content_or_coverage_certified": false,
+    "limitation": "Gates estruturais e hashes não certificam completude semântica, saúde viva, aceite humano ou transporte."
+  },
+  "publication": {
+    "current_local_commit": "NOT_CREATED_BY_THIS_RUN",
+    "push": "NOT_EXECUTED",
+    "sync": "NOT_INVOKED",
+    "remote_confirmation_for_current_cycle": "NOT_QUERIED",
+    "scheduled_git_routines": "UNCHANGED"
+  },
+  "safety": {
+    "silent": true,
+    "messages_sent_by_consolidation": 0,
+    "external_access_by_consolidation": false,
+    "sessions_spawn": false,
+    "sessions_yield": false,
+    "new_agent_or_scheduler": false,
+    "config_changes": false,
+    "business_effects": false,
+    "tickets_or_financial_mutations": false,
+    "commit_push_or_sync": false
+  }
+}

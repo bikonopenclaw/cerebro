@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-08T02:00:00Z'
+updated: '2026-12-13T06:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,17 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação semanal — 2026-12-13
+
+- [[01-DIARIO/Semanal/2026-W50|W50]]: o único diário existente de 07–13/12 foi lido integralmente; faltam 08–13/12, inclusive quatro dias úteis, sem inferência de ausência de atividade.
+- O inventário obrigatório declarou `coverage_complete=false` e zero erros. As fontes recentes listadas permaneceram `unreviewed/content_read=false`; inventário de metadados não é cobertura de conteúdo nem saúde viva.
+- Cinco padrões foram reconciliados e duas notas permanentes existentes atualizadas. Coleta, ticketing, relatório, transporte, entrega, snapshot e atividade continuam dimensões independentes.
+- Produto documental local produzido; cobertura integral bloqueada (`PRODUCT_INCOMPLETE`) por seis diários ausentes, fontes primárias inventariadas sem leitura integral, índice semântico anterior ao fim da janela e sessão ativa mutável.
+- ARX semanal de 05/12, estado atual Bitdefender, mensal de novembro, revisão/entrega das prévias ARX e lote fiscal 7 mantêm dependências próprias. Nenhuma delas foi reclassificada por ausência de nova fonte.
+- Pesquisa semântica local concluída read-only/sem refresh com índice de 08/12 às 02:13 UTC; resultados gerais orientaram navegação e não certificam históricos brutos ou delta posterior.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-12-13-weekly.json`. Score legado 96/100 mantido sem recálculo; integridade estrutural não equivale a cobertura, saúde, aceite ou transporte.
+- Nenhum arquivamento/exclusão, commit, push ou sync nesta recuperação. Restrições PGL/Golden, owners e gates vigentes foram preservados.
 
 ## Verificação de cobertura — 2026-12-07 (execução em 08/12 às 02:00 UTC)
 
