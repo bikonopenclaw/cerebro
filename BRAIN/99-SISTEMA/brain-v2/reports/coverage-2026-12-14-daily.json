@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "cycle": "daily",
+  "cycle_date": "2026-12-14",
+  "cycle_timezone": "America/Sao_Paulo",
+  "executed_at_utc": "2026-12-15T02:00:00Z",
+  "job_id": "d95bbe73-24d9-4e2b-ba57-0032082bb54b",
+  "run_id": "7bb4713a-62e7-4f36-bf2e-cdba75bafa07",
+  "session_key": "agent:main:cron:d95bbe73-24d9-4e2b-ba57-0032082bb54b:run:7bb4713a-62e7-4f36-bf2e-cdba75bafa07",
+  "recovery_instruction": "OPENCLAW_OPERATIONAL_RECOVERY_20261003_V1",
+  "reliability_instruction": "BRAIN_DAILY_RELIABILITY_20261026",
+  "base_commit": "7b45dda60e0fcaf76c1631309282bf095a52c30c",
+  "product_state": "PRODUCED_DOCUMENTARY_PARTIAL",
+  "coverage_complete": false,
+  "window": {
+    "inventory_days": 7,
+    "inventory_generated_at": "2026-12-15T02:00:22.340045+00:00",
+    "selected_delta_start_utc": "2026-12-08T02:00:00Z",
+    "selected_delta_end_utc": "2026-12-15T02:00:00Z",
+    "note": "A data do ciclo em America/Sao_Paulo foi separada da execução UTC. A seleção cobre o delta desde o último diário concluído, incluindo o fim de semana. A sessão ativa desta consolidação permanece mutável e não certifica a própria cobertura."
+  },
+  "scope": "Revisão local seletiva de três coletas semanais Sentinel de 12/12, fechamento executivo main de 13/12, semanal W50 e quatro históricos prompt-only de consolidações diárias sem produto persistido. Trajectories, Codex, memórias, históricos fora das unidades declaradas, payloads, providers, anexos e audits não foram revisados integralmente.",
+  "sources_reviewed": [
+    {
+      "path": "/data/.openclaw/agents/sentinel/sessions/2fe5b118-8ee8-40eb-9609-cf5b6507a329.jsonl",
+      "sha256": "32125f357efaca13733e8125c4132e2db224094a407b86a657a507266a4c4399",
+      "bytes": 9569,
+      "mtime_ns": 1797045429879944910,
+      "agent": "sentinel",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 7], "complete_document": true},
+      "disposition": "Coleta semanal WhatsApp 07–11/12 validada com geração e fonte identificadas; EXTERNAL_DELIVERY=NONE.",
+      "target_notes": ["BRAIN/01-DIARIO/2026/2026-12-14.md", "BRAIN/70-AUTOMACOES/RELATORIOS-OPERACIONAIS-TELEGRAM.md"]
+    },
+    {
+      "path": "/data/.openclaw/agents/sentinel/sessions/7c37267d-88aa-4661-ac36-fcd6d56643cc.jsonl",
+      "sha256": "f3e299fbe10d445925a94418f8e6b50d0fbcc975743fc454e868eea671cf3e38",
+      "bytes": 42755,
+      "mtime_ns": 1797047267493306438,
+      "agent": "sentinel",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 37], "complete_document": true},
+      "disposition": "Coleta semanal ARX de 12/12 falhou por timeout de 720 segundos, sem geração, cobertura, ciclo lógico ou publicação certificados.",
+      "target_notes": ["BRAIN/01-DIARIO/2026/2026-12-14.md", "BRAIN/70-AUTOMACOES/ARX-BACKUP-NINJAONE.md"]
+    },
+    {
+      "path": "/data/.openclaw/agents/sentinel/sessions/205d89fc-c4ec-41b2-ab2c-295d5d79bd55.jsonl",
+      "sha256": "4a2308ef06fa25e7029439e8b16ae4222dbf83b1af2000d944a4cf5a90e6f6af",
+      "bytes": 9300,
+      "mtime_ns": 1797047753349482843,
+      "agent": "sentinel",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 7], "complete_document": true},
+      "disposition": "Coleta semanal NinjaOne 07–11/12 validada com geração e fonte identificadas; EXTERNAL_DELIVERY=NONE.",
+      "target_notes": ["BRAIN/01-DIARIO/2026/2026-12-14.md", "BRAIN/70-AUTOMACOES/RELATORIOS-OPERACIONAIS-TELEGRAM.md"]
+    },
+    {
+      "path": "/data/.openclaw/agents/main/sessions/f72b07cb-c5d9-4c94-9723-54557f993946.jsonl",
+      "sha256": "a4f36834b3a5b6f87824574746f3fdf5a80baa9e50b57a8258d4a37c5ca4aae5",
+      "bytes": 101173,
+      "mtime_ns": 1797195680505564735,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 16], "complete_document": true},
+      "disposition": "Fechamento executivo read-only: separou coletas de ticketing, preservou ARX e Bitdefender como lacunas e registrou a falha da Torre por modelo indisponível.",
+      "target_notes": ["BRAIN/01-DIARIO/2026/2026-12-14.md", "BRAIN/70-AUTOMACOES/ARX-BACKUP-NINJAONE.md", "BRAIN/70-AUTOMACOES/BITDEFENDER-GRAVITYZONE.md", "BRAIN/70-AUTOMACOES/BIKON-DURABLE-WORK-ORCHESTRATION.md", "BRAIN/99-SISTEMA/HEALTH.md"]
+    },
+    {
+      "path": "/data/.openclaw/agents/main/sessions/41a2d60c-5745-474c-9979-f7bf8febc20a.jsonl",
+      "sha256": "ab48895752830126ab84fac33f7925576d15f436452f344bc1d717c9f84dcb99",
+      "bytes": 12099,
+      "mtime_ns": 1797152425166234309,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {"jsonl_lines": [1, 8], "complete_document": true},
+      "disposition": "Sync de 13/12 09:00 UTC publicou o checkpoint semanal 7b45dda."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/CONFIG.md",
+      "path_base": "brain",
+      "sha256": "9c30d7fdd2df9e7b6b6e28b4eabdb585c6c59e5c92cdaeb02b378db9a37658bd",
+      "bytes": 6594,
+      "read_scope": "Documento completo",
+      "disposition": "Critérios de relevância, atualização e estrutura aplicados."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/ROTINA-CONSOLIDACAO.md",
+      "path_base": "brain",
+      "sha256": "53ff9e88f0d6347545eb7cf0f58b5b819cb2cd8add324b134f0f836f43f51ae8",
+      "bytes": 6961,
+      "read_scope": "Documento completo",
+      "disposition": "Rotina diária, inventário, cobertura, recibo e separação Git/transporte aplicados."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/Semanal/2026-W50.md",
+      "path_base": "brain",
+      "sha256": "c32ab7dd749e36cc1a405b5a14b748c395745391b14bae12e9053ce25fb31726",
+      "bytes": 7658,
+      "read_scope": "Documento completo",
+      "disposition": "Continuidade e lacunas da semana anterior consumidas sem reprocessar o produto."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-13-weekly.json",
+      "path_base": "brain",
+      "sha256": "631bd7226cb1318a8c61a835d525c7a9484df1e20a60d385d2da2756c0a77217",
+      "bytes": 10502,
+      "read_scope": "Documento completo",
+      "disposition": "Identidades, produtos, validações e limites da semanal W50 conferidos."
+    }
+  ],
+  "prompt_only_daily_histories": [
+    {"path": "/data/.openclaw/agents/main/sessions/ba091843-38fe-4b6d-af61-26811c148fba.jsonl", "sha256": "17825cb2925a140bbe25ec0c3e891f84ee229a363e9d78f6c4da9f78910fb3a4", "bytes": 7748, "mtime_ns": 1796781612331956966, "jsonl_lines": [1, 6]},
+    {"path": "/data/.openclaw/agents/main/sessions/75b7c6fd-9227-4791-a60d-6c9c0e86f1f2.jsonl", "sha256": "910c4b49de802a8420045725a6b445b062494be3976bef758fc974323d8c8142", "bytes": 7748, "mtime_ns": 1796868018432459400, "jsonl_lines": [1, 6]},
+    {"path": "/data/.openclaw/agents/main/sessions/fe1af3ec-b540-42ef-90fc-bd79048da547.jsonl", "sha256": "7cccc13166553dc90087e0ed21db7b7dc57fd38a4249cf0836502a54aef1715f", "bytes": 7746, "mtime_ns": 1796954407437112043, "jsonl_lines": [1, 6]},
+    {"path": "/data/.openclaw/agents/main/sessions/b63bfba0-c540-427d-ab28-75515435b12c.jsonl", "sha256": "413261dd0ae0106f4df9f2ac55623e2c4414b85dac6cd343ae2de6b661fe9d91", "bytes": 7748, "mtime_ns": 1797040810673078638, "jsonl_lines": [1, 6]}
+  ],
+  "prompt_only_disposition": "Os quatro documentos foram lidos integralmente e contêm o prompt do job, sem resposta terminal ou ferramenta persistida. Em conjunto com a ausência dos diários, preservam a lacuna de produto de 08–11/12; não provam ausência de atividade em outras fontes.",
+  "source_recheck_before_receipt": {
+    "status": "PASS",
+    "command": "python3 local SHA-256/size/mtime verifier over nine mutable history sources",
+    "matching_mutable_sources": 9,
+    "total_mutable_sources": 9,
+    "note": "As identidades conferidas coincidiram com a leitura inicial. A sessão ativa desta consolidação não integrou a comparação."
+  },
+  "previous_cycle_validation": {
+    "commit": "7b45dda60e0fcaf76c1631309282bf095a52c30c",
+    "receipt_path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-13-weekly.json",
+    "receipt_sha256": "631bd7226cb1318a8c61a835d525c7a9484df1e20a60d385d2da2756c0a77217",
+    "receipt_bytes": 10502,
+    "declared_products_checked": 6,
+    "matching_products": 6,
+    "status": "PASS",
+    "meaning": "Confere integridade da semanal no commit publicado exato; não amplia cobertura nem reprocessa conteúdo."
+  },
+  "inventory": {
+    "mandatory_command": "python3 /data/.openclaw/workspace/Brain/scripts/brain-source-inventory.py --days 7",
+    "mandatory_workdir": "/data/.openclaw/workspace/Brain",
+    "status": "COMPLETED",
+    "generated_at": "2026-12-15T02:00:22.340045+00:00",
+    "coverage_complete": false,
+    "errors": [],
+    "output_persisted": false,
+    "limitation": "O inventário foi executado isoladamente e sua saída integral foi exibida pelo executor. Não foi repetido apenas para reconstruir contagens. Inventário de metadados não prova leitura de conteúdo."
+  },
+  "sources_not_reviewed": {
+    "active_run_source": "/data/.openclaw/agents/main/sessions/7bb4713a-62e7-4f36-bf2e-cdba75bafa07.jsonl",
+    "active_run_disposition": "PENDING_MUTABLE_SOURCE; muda durante esta execução e não pode certificar a própria cobertura.",
+    "classes": ["trajectories", "Codex", "memórias", "históricos fora das unidades declaradas", "payloads", "providers", "anexos", "audit logs fora do recorte"],
+    "meaning": "Não revisado ou ausente não significa ausência de conhecimento, inatividade, fila vazia ou saúde."
+  },
+  "knowledge_dispositions": {
+    "updated_existing": ["BRAIN/70-AUTOMACOES/RELATORIOS-OPERACIONAIS-TELEGRAM.md", "BRAIN/70-AUTOMACOES/ARX-BACKUP-NINJAONE.md", "BRAIN/70-AUTOMACOES/BITDEFENDER-GRAVITYZONE.md", "BRAIN/70-AUTOMACOES/BIKON-DURABLE-WORK-ORCHESTRATION.md", "BRAIN/01-DIARIO/README.md", "BRAIN/99-SISTEMA/CHANGELOG.md", "BRAIN/99-SISTEMA/HEALTH.md"],
+    "created_required_daily": ["BRAIN/01-DIARIO/2026/2026-12-14.md"],
+    "new_permanent_notes": [],
+    "new_people_companies_projects_agents": [],
+    "archive_or_delete": [],
+    "reason": "O delta atualiza quatro registros existentes e preserva falhas e lacunas por identidade; não exige fragmentação em novas notas temáticas."
+  },
+  "products": [
+    {"path": "BRAIN/01-DIARIO/2026/2026-12-14.md", "sha256": "ff0c6ffcc8f5bb9e9523dce3c8b02ff4ca64391bdd08fae4ff6aa0ba865a08c9", "bytes": 6426},
+    {"path": "BRAIN/70-AUTOMACOES/RELATORIOS-OPERACIONAIS-TELEGRAM.md", "sha256": "28d7646a3f3dcabc2f7abda4f7814010710de2eb5aa248c47d07cff0da267875", "bytes": 44767},
+    {"path": "BRAIN/70-AUTOMACOES/ARX-BACKUP-NINJAONE.md", "sha256": "60a1c268188048747021d5bbb7d1ea2af181c22d8b4ed37a412fd3ada6b9eaf7", "bytes": 51310},
+    {"path": "BRAIN/70-AUTOMACOES/BITDEFENDER-GRAVITYZONE.md", "sha256": "5c580ff41ec52cbc65108a09069eb0a954ec923dd916f4072f423b7f248408b9", "bytes": 22206},
+    {"path": "BRAIN/70-AUTOMACOES/BIKON-DURABLE-WORK-ORCHESTRATION.md", "sha256": "0c6711897ba4b3cc9f34cb3e0ffd79c8bbf6e513c1e6c0044aef93dd28da324a", "bytes": 27737},
+    {"path": "BRAIN/01-DIARIO/README.md", "sha256": "3bebe9bde77397e8f51e445af390a18bfd4d00bf595cde56ec0c8977d11e2684", "bytes": 5867},
+    {"path": "BRAIN/99-SISTEMA/CHANGELOG.md", "sha256": "a33d68311f67646cb5f056829ab5d12c554f2cb5c7419f489a63ff8c41d703c7", "bytes": 195409},
+    {"path": "BRAIN/99-SISTEMA/HEALTH.md", "sha256": "b735743bfcbf6553ae577e4c5191dcc08bf8725113edb957942561ea8af77f94", "bytes": 148676}
+  ],
+  "pending": [
+    {"id": "ARX_WEEKLY_2026_12_12_PRODUCT_UNCERTIFIED", "dependency": "Reconciliar a mesma execução e confirmar artefato válido antes de retry, consumo ou envio."},
+    {"id": "BITDEFENDER_WEEKLY_CURRENT_STATE_UNPROVEN", "dependency": "Conferir evidência canônica da coleta/produto atual; não reutilizar artefato antigo ou status do ticketing."},
+    {"id": "WEEKEND_TOWER_MODEL_UNAVAILABLE", "dependency": "Identificar modelo suportado e owner competente antes de alteração autorizada de configuração."},
+    {"id": "BRAIN_DAILY_NOTES_2026_12_08_TO_11_ABSENT", "dependency": "Preservar lacuna; não fabricar diários retrospectivos sem fontes autênticas."},
+    {"id": "BRAIN_MONTHLY_2026_11_PRODUCT_INCOMPLETE", "dependency": "Produzir síntese, recibo, métricas e validação reais no ciclo mensal apropriado."},
+    {"id": "ARX_MONTHLY_2026_11_REVIEW_AND_DELIVERY", "dependency": "Revisar prévias; qualquer SMTP exige autorização e recibo próprios."},
+    {"id": "BILLING_BATCH7_PREFLIGHT_BLOCKED", "dependency": "Completar gates e dados fiscais; emissão, boleto e comunicação permanecem superfícies separadas."},
+    {"id": "PRIMARY_WINDOW_BACKLOG", "dependency": "Trajectories, Codex, memórias, históricos não selecionados, payloads, providers, anexos e audits não foram revisados integralmente."}
+  ],
+  "semantic_search": {
+    "command": "/data/.openclaw/skills/brain-semantic-search/scripts/search \"Quais decisões, pendências e mudanças duráveis dos últimos sete dias ainda precisam ser consolidadas no Brain?\"",
+    "mode": "read_only_no_refresh",
+    "index_at": "2026-12-13T09:03:11.200130Z",
+    "source_digest": "4e4d16c9669693b7ae7e53ec1ff2be0ed9771a6a66f3a1141bf1b5267ba58278",
+    "status": "COMPLETED_CANDIDATES_ONLY",
+    "disposition": "Candidatos gerais orientaram navegação. O índice não consulta históricos brutos e não certifica cobertura ou estado atual.",
+    "index_refresh_executed": false
+  },
+  "native_memory_search": {
+    "query": "consolidação diária Brain decisões recentes pendências conhecimento útil dezembro 2026",
+    "status": "HISTORICAL_HITS_ONLY",
+    "provider": "none",
+    "disposition": "Resultados eram históricos e não foram promovidos como novidade de 14/12."
+  },
+  "validation": {
+    "product_readback_before_receipt": {"status": "PASS", "command": "native read plus git diff inspection and python3 full-file UTF-8/SHA-256/size calculation", "products_read": 8},
+    "diff_check": {"status": "PASS", "command": "git diff --check"},
+    "schema_and_relationships": {"status": "PASS", "command": "python3 local validator using note.schema.json and relationships/relationship-types.yaml for changed Markdown notes", "notes": 8, "relationships": 31, "errors": []},
+    "link_gate": {"status": "PASS", "command": "python3 BRAIN/99-SISTEMA/brain-v2/tools/brain_link_gate.py --root . --json", "markdown_total": 476, "internal_links": 1170, "broken_internal_links": 0, "uncategorized_markdown": 0, "duplicate_ids": {}, "duplicate_aliases": {}, "secret_candidates": [], "graph_components": 1, "reachability_rate": 1.0, "failures": []},
+    "content_or_coverage_certified": false,
+    "limitation": "Gates reais certificam schema, vínculos e integridade estrutural; não certificam conteúdo, cobertura semântica, saúde viva, aceite humano ou transporte."
+  },
+  "publication": {
+    "previous_commit_remote_transport": "7b45dda published by scheduled sync at 2026-12-13T09:00Z",
+    "current_local_commit": "PENDING_AT_RECEIPT_CREATION",
+    "push": "NOT_EXECUTED",
+    "sync": "NOT_INVOKED",
+    "remote_confirmation_for_current_cycle": "NOT_QUERIED",
+    "scheduled_git_routines": "UNCHANGED"
+  },
+  "operational_recovery": {
+    "invalid_tool_calls": 0,
+    "failed_read_calls": 0,
+    "failed_commands": 0,
+    "semantic_search_continuation": "A busca read-only excedeu o yield inicial e concluiu no mesmo processo por uma consulta de status; nenhum refresh ou busca duplicada foi executado.",
+    "mutation_repeated": false
+  },
+  "safety": {
+    "silent": true,
+    "messages_sent_by_consolidation": 0,
+    "external_access_by_consolidation": false,
+    "sessions_spawn": false,
+    "sessions_yield": false,
+    "new_agent_or_scheduler": false,
+    "config_changes": false,
+    "business_effects": false,
+    "tickets_or_financial_mutations": false,
+    "push_or_sync": false
+  }
+}

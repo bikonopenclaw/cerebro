@@ -27,16 +27,20 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-11-25.md
   reason: Vincula a release de isolamento do outbox histórico e o ciclo natural da Ronda de 25/11.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-11-25-daily.json
-updated: '2026-11-26T02:00:00Z'
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-14.md
+  reason: Vincula o bloqueio da Torre ampliada por modelo indisponível e a ausência de produto daquela ocorrência.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-14-daily.json
+updated: '2026-12-15T02:00:00Z'
 ---
 
 # Bikon Durable Work Orchestration
 
 ```yaml
 categoria: automacao_operacional
-fonte: contrato canonico, requests de 2026-09-16/19, recusas protegidas de 2026-09-22, cadeias canônicas Ronda de 2026-11-06, 2026-11-10 e 2026-11-25 e reconciliação de delegação nativa de 2026-11-20
+fonte: contrato canonico, requests de 2026-09-16/19, recusas protegidas de 2026-09-22, cadeias canônicas Ronda de 2026-11-06, 2026-11-10 e 2026-11-25, reconciliação de delegação nativa de 2026-11-20 e fechamento executivo read-only de 2026-12-13
 confiabilidade: alta para os eventos e estados persistidos citados, sem inferir saúde viva ou sucesso de ciclos futuros
-ultima_revisao: 2026-11-25
+ultima_revisao: 2026-12-14
 tags: [bikon, durable-work, relatorios, documentos, sentinel, kowalski, ronda, ninjaone, telegram, lifecycle, idempotencia]
 ```
 
@@ -193,6 +197,14 @@ Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-parallel-batch8-20260
 No testeNinja1502, sucessivos pedidos de aprovação atrasaram sequência já autorizada e a credencial deixou de funcionar antes da escrita. Definir escopo completo e executável de autenticar/ler/alterar/verificar, capturar valores necessários em memória e respeitar a autorização já concedida. Callbacklocalhost requer handler no dispositivo que recebe o redirecionamento ou túnel validado; nó ausente não permite prometer fluxo de um gesto. Uma sequênciaGET/PUT/GET não é transação reversível: falha apósPUT pode deixar alteração remota; registrar resultado parcial/incerto e não repetir escrita cegamente. Fonte: unidades 36216.
 
 Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-parallel-batch9-20260921.json`. Casos históricos não comprovam estado atual nem autorizam reexecução.
+
+## Torre ampliada de 12/12 — bloqueio por modelo indisponível
+
+- O fechamento executivo de 13/12 registrou que a Torre ampliada falhou antes de produzir resumo porque o modelo configurado `openai/gpt-6-astra` não estava disponível no runtime.
+- A evidência consultada é o snapshot executivo, não o histórico primário da Torre. Ela sustenta o bloqueio e a ausência de produto naquela ocorrência, mas não identifica por si só o owner técnico da configuração nem prova saúde geral do runtime.
+- Retomada segura exige identificar um modelo efetivamente suportado e submeter eventual correção ao responsável competente antes do próximo ciclo. Esta consolidação não alterou configuração, scheduler, modelo ou job.
+
+Proveniência: fechamento main `f72b07cb-c5d9-4c94-9723-54557f993946`, linha 16; identidade no recibo diário de 14/12.
 
 ## Complementos reconciliados — lote 10 de 2026-09-21
 

@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-13T06:00:00Z'
+updated: '2026-12-15T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,16 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação de cobertura — 2026-12-14 (execução em 15/12 às 02:00 UTC)
+
+- Data de ciclo calculada em `America/Sao_Paulo`: 14/12. O inventário obrigatório declarou `coverage_complete=false` e zero erros; metadados não comprovam leitura de conteúdo ou saúde viva.
+- WhatsApp e NinjaOne semanais de 12/12 passaram validação para `weekly:2026-12-07:2026-12-11`, ambos sem entrega externa. A coleta ARX falhou pela terceira semana consecutiva observada por timeout de 720 segundos, sem produto/publicação certificados; ticketing posterior não substitui essa unidade.
+- O fechamento de 13/12 manteve Bitdefender com telemetria semanal antiga e cinco falhas diárias consecutivas. O `OK` do ticketing não prova coleta ou produto. A Torre ampliada falhou por modelo configurado indisponível e não produziu resumo.
+- A semanal W50 foi consumida por identidade no commit publicado `7b45dda`: recibo e seis produtos declarados coincidiram por SHA-256 e tamanho. Isso comprova somente os bytes daquele checkpoint.
+- Os diários de 08–11/12 continuam ausentes e não foram fabricados. Históricos não selecionados, trajectories, Codex, memórias, payloads, providers, anexos e a sessão ativa permaneceram fora da leitura integral.
+- Pesquisa semântica local concluída read-only/sem refresh com índice de 13/12 às 09:03 UTC. Os candidatos gerais não contêm históricos brutos nem certificam o delta posterior.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-12-14-daily.json`. Score legado 96/100 mantido sem recálculo; gates estruturais não certificam conteúdo, completude semântica, saúde viva, aceite humano ou transporte.
 
 ## Verificação semanal — 2026-12-13
 

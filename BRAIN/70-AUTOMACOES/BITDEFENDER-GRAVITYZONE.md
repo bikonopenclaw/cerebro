@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-12-08T02:00:00Z'
+updated: '2026-12-15T02:00:00Z'
 relationships:
 - type: references
   target: BRAIN/20-EMPRESAS/BIKON/README.md
@@ -28,15 +28,19 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-12-07.md
   reason: Vincula a anomalia temporal observada no fluxo semanal e a ausência de prova do consumo de 07/12.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-07-daily.json
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-14.md
+  reason: Vincula a persistência da lacuna semanal e separa o ticketing concluído da coleta e do produto.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-14-daily.json
 ---
 
 # Bitdefender GravityZone - integração Bikon
 
 ```yaml
 categoria: automacao_seguranca
-fonte: conversa com Hebert em 2026-06-18/19, documentação pública Bitdefender consultada na sessão, relatório executivo gerado em 2026-06-19, relatórios operacionais read-only até 2026-08-12, solicitação de licenciamento em 2026-10-20, recuperação semanal reconciliada em 2026-10-26, fechamento executivo/auditoria local de 2026-11-29/30 e fechamentos somente leitura de 2026-12-05/06
+fonte: conversa com Hebert em 2026-06-18/19, documentação pública Bitdefender consultada na sessão, relatório executivo gerado em 2026-06-19, relatórios operacionais read-only até 2026-08-12, solicitação de licenciamento em 2026-10-20, recuperação semanal reconciliada em 2026-10-26, fechamento executivo/auditoria local de 2026-11-29/30 e fechamentos somente leitura de 2026-12-05/06 e 2026-12-13
 confiabilidade: media
-ultima_revisao: 2026-12-07
+ultima_revisao: 2026-12-14
 tags: [bikon, bitdefender, gravityzone, seguranca, inventario, endpoints, licenciamento, relatorios, ninjaone, tickets]
 ```
 
@@ -244,3 +248,12 @@ Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-metadata-summary-9103
 - Esse recorte comprova a supressão de duplicidade somente para as 25 identidades auditadas. Não certifica o terminal completo do job, a coleta semanal ausente, entrega do relatório, saúde futura do provider ou resolução dos tickets lidos.
 
 Proveniência: sessão main `96dfb372-ca1e-4230-867a-b738b274b29c`, linha 16; log `/data/.openclaw/workspace-kowalski/bitdefender-gravityzone/jobs/bitdefender-ninja-ticket-production-log.jsonl`, linhas 1527–1551, com identidades no recibo diário de 30/11.
+
+## Persistência da lacuna semanal — fechamento de 13/12/2026
+
+- O snapshot executivo ainda mostrava a coleta semanal habilitada, mas sem início registrado desde 21/11 e com próximo horário persistido no passado. Também registrou cinco falhas diárias consecutivas.
+- O fluxo separado Bitdefender → tickets concluiu no domingo às 02:30. Esse `OK` comprova somente a ocorrência do cron de ticketing; não certifica atualidade da fonte, coleta semanal, produto de relatório, saúde do provider ou entrega.
+- O recorte não trouxe causa canônica nem estado posterior. A combinação permanece anomalia temporal e lacuna de produto, não processo comprovadamente travado.
+- Antes de usar o fluxo semanal, confirmar fonte e artefato correntes. Não reutilizar produto antigo, repetir coleta, abrir ticket manual ou comunicar cliente apenas para preencher a lacuna.
+
+Proveniência: fechamento main `f72b07cb-c5d9-4c94-9723-54557f993946`, linhas 1–16; identidade e hash no recibo diário de 14/12.

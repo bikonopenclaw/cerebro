@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-12-08T02:00:00Z'
+updated: '2026-12-15T02:00:00Z'
 relationships:
 - type: references
   target: BRAIN/60-AGENTES/KOWALSKI.md
@@ -40,6 +40,10 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-12-07.md
   reason: Vincula as coletas semanais WhatsApp e NinjaOne validadas para 30/11–04/12 sem entrega externa.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-07-daily.json
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-14.md
+  reason: Vincula as coletas semanais WhatsApp e NinjaOne validadas para 07–11/12 sem entrega externa.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-14-daily.json
 ---
 
 # Relatórios Operacionais Telegram
@@ -441,3 +445,12 @@ Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-parallel-batch5-20260
 No relatório diário de tíquetes NinjaOne, priorizar abertos/novos/fechados, vencidos/parados, prioridade, status e responsável e tempos apenas quando fonte suportar. Organizações/dispositivos entram somente como contexto de ticket, não como substituto do produto solicitado; declarar métricas indisponíveis. Fonte: unidades 35843.
 
 Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-parallel-batch6-20260921.json`. Casos históricos não comprovam estado atual nem autorizam reexecução.
+
+## Coletas semanais de 12/12 — WhatsApp e NinjaOne sem entrega externa
+
+- A coleta WhatsApp terminou `PRODUCTIVE_RESULT=PASS`, `MANDATORY_VALIDATION=PASS`, pós-checagem e limpeza aprovadas para `weekly:2026-12-07:2026-12-11`. O hash de geração é `e833aafcb18d9fc5f1000989bc6b7d2ce53b22adcf481c1f1038d500484e5e87`.
+- A coleta NinjaOne terminou com os mesmos gates aprovados para o mesmo ciclo lógico. O hash de geração é `8c2010ab7073105e2f8799b643f824fdc76b00ea68e1a7d28b406cbf2b8eac13`.
+- Ambas declararam cobertura autenticada com limites explícitos e `EXTERNAL_DELIVERY=NONE`. Isso certifica as ocorrências de geração observadas, não consumo, publicação em canal, leitura humana ou ciclos posteriores.
+- O fechamento de 13/12 tratou os resultados como utilizáveis, mas não trouxe recibo suficiente para ampliar a prova para produto final entregue. Nenhum envio ou reenvio foi executado por esta consolidação.
+
+Proveniência: sessões Sentinel `2fe5b118-8ee8-40eb-9609-cf5b6507a329` e `205d89fc-c4ec-41b2-ab2c-295d5d79bd55`; fechamento main `f72b07cb-c5d9-4c94-9723-54557f993946`; identidades completas no recibo diário de 14/12.
