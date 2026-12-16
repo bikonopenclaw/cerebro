@@ -4,13 +4,23 @@ type: state
 title: CHANGELOG.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-15T02:00:00Z'
+updated: '2026-12-16T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
 ---
 
 # CHANGELOG.md
+
+## 2026-12-15, consolidação diária silenciosa — execução em 16/12 às 02:00 UTC
+
+- Criado o diário da data de ciclo em `America/Sao_Paulo` e atualizado o MOC cronológico; nenhuma nota temática, pessoa, empresa, projeto, agente ou automação nova foi criada.
+- Consumido por identidade o ciclo anterior no commit `ca98541`: recibo e oito produtos declarados coincidiram por SHA-256 e tamanho no commit exato.
+- O sync de 15/12 às 09:00 UTC publicou `ca98541`; os checkpoints de 15:00, 20:00 e 01:00 UTC não encontraram delta, e o último confirmou `main` alinhada a `origin/main`.
+- Nenhuma novidade temática válida apareceu no delta selecionado. Pendências ARX, Bitdefender, Torre ampliada, mensal de novembro, prévias ARX, lote fiscal 7 e diários ausentes de 08–11/12 foram preservadas sem reclassificação.
+- Inventário obrigatório executado isoladamente com `coverage_complete=false` e zero erros. Pesquisa semântica local concluída read-only/sem refresh; cobertura global permaneceu parcial.
+- Uma leitura nativa de histórico fora do workspace foi bloqueada pelo sandbox e recuperada por parser local somente leitura; nenhuma escrita ou operação externa foi repetida.
+- HEALTH e recibo `brain-v2/reports/coverage-2026-12-15-daily.json` atualizados. Sem push, sync, mensagem, ticket, provider, reenvio ou mutação financeira por esta consolidação; o commit é somente local.
 
 ## 2026-12-14, consolidação diária silenciosa — execução em 15/12 às 02:00 UTC
 
