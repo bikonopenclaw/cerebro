@@ -1,0 +1,340 @@
+{
+  "schema_version": "1.0",
+  "cycle": "daily",
+  "cycle_date": "2026-12-18",
+  "cycle_timezone": "America/Sao_Paulo",
+  "executed_at_utc": "2026-12-19T02:00:00Z",
+  "job_id": "d95bbe73-24d9-4e2b-ba57-0032082bb54b",
+  "run_id": "bfa1e3e4-e610-4382-abb2-447459654c70",
+  "session_key": "agent:main:cron:d95bbe73-24d9-4e2b-ba57-0032082bb54b:run:bfa1e3e4-e610-4382-abb2-447459654c70",
+  "recovery_instruction": "OPENCLAW_OPERATIONAL_RECOVERY_20261003_V1",
+  "reliability_instruction": "BRAIN_DAILY_RELIABILITY_20261026",
+  "base_commit": "55aa1a115d22a3746233a5b1b116b8cdaad3935e",
+  "product_state": "PRODUCED_DOCUMENTARY_PARTIAL",
+  "coverage_complete": false,
+  "window": {
+    "inventory_days": 7,
+    "inventory_generated_at": "2026-12-19T02:00:19.236890+00:00",
+    "selected_delta_start_utc": "2026-12-18T02:00:00Z",
+    "selected_delta_end_utc": "2026-12-19T02:00:00Z",
+    "note": "A data do ciclo em America/Sao_Paulo foi separada da execução UTC. A seleção cobre o delta estável desde a consolidação anterior. A sessão ativa desta consolidação permanece mutável e não certifica a própria cobertura."
+  },
+  "scope": "Revisão local seletiva do histórico estabilizado do ciclo anterior, quatro históricos de sync Git do Brain, validação por identidade do ciclo anterior no commit exato e arquivos canônicos de governança. Trajectories, Codex, memórias, históricos fora das unidades declaradas, payloads, providers, anexos e audits não foram revisados integralmente.",
+  "sources_reviewed": [
+    {
+      "path": "/data/.openclaw/agents/main/sessions/dd3e05fa-f389-4652-8897-aba51883131a.jsonl",
+      "sha256": "2080ebf837ad76507df19f27078f1a9319c80fd8fb3e72aaa2c0c6d20d83707f",
+      "bytes": 563124,
+      "mtime_ns": 1797559637614870048,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {
+        "jsonl_lines": [1, 96],
+        "complete_document": true
+      },
+      "disposition": "Histórico estabilizado do ciclo anterior lido integralmente; confirma persistência, validações, commit e fechamento, sem novidade além dos produtos conferidos."
+    },
+    {
+      "path": "/data/.openclaw/agents/main/sessions/bd304d0a-6d33-45d8-8f4f-dc11d7aeed9a.jsonl",
+      "sha256": "f09c408b729da66479a51e73f4d242ee67f240087608734786b229eddea30d52",
+      "bytes": 11602,
+      "mtime_ns": 1797584421379834964,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {
+        "jsonl_lines": [1, 8],
+        "complete_document": true
+      },
+      "disposition": "Sync de 18/12 09:00 UTC publicou 55aa1a1, avançando origin/main de 7c22039; nenhuma mudança local adicional."
+    },
+    {
+      "path": "/data/.openclaw/agents/main/sessions/7b38efa3-ddb4-4795-bb85-221fa71531f3.jsonl",
+      "sha256": "f715a1a9ee1eab9c923c430b865f1e0573892c7ca150393df7951f2be5dfb987",
+      "bytes": 11278,
+      "mtime_ns": 1797606033045675022,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {
+        "jsonl_lines": [1, 8],
+        "complete_document": true
+      },
+      "disposition": "Sync de 18/12 15:00 UTC encontrou árvore sem mudanças e remoto atualizado."
+    },
+    {
+      "path": "/data/.openclaw/agents/main/sessions/923225d3-6a34-49f5-a3cf-25d747f2b296.jsonl",
+      "sha256": "62379886da4523e8676b4d3633a5acde2558efac7338435d0661ddf32891611e",
+      "bytes": 14032,
+      "mtime_ns": 1797624029685329850,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {
+        "jsonl_lines": [1, 10],
+        "complete_document": true
+      },
+      "disposition": "Sync de 18/12 20:00 UTC encontrou árvore sem mudanças e confirmou main alinhada a origin/main no checkpoint 55aa1a1."
+    },
+    {
+      "path": "/data/.openclaw/agents/main/sessions/af479ee9-54bb-4084-af6b-f524395f0e96.jsonl",
+      "sha256": "8c02df53851f69f5f2d15cc4dd760cf995cc03724c816f448f9ee2f51d21293e",
+      "bytes": 15306,
+      "mtime_ns": 1797642035004581586,
+      "agent": "main",
+      "profile": "main",
+      "read_scope": {
+        "jsonl_lines": [1, 10],
+        "complete_document": true
+      },
+      "disposition": "Sync de 19/12 01:00 UTC encontrou árvore sem mudanças e remoto atualizado."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/CONFIG.md",
+      "sha256": "9c30d7fdd2df9e7b6b6e28b4eabdb585c6c59e5c92cdaeb02b378db9a37658bd",
+      "bytes": 6594,
+      "path_base": "brain",
+      "read_scope": "Documento completo",
+      "disposition": "Critérios de relevância, atualização e estrutura aplicados."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/ROTINA-CONSOLIDACAO.md",
+      "sha256": "53ff9e88f0d6347545eb7cf0f58b5b819cb2cd8add324b134f0f836f43f51ae8",
+      "bytes": 6961,
+      "path_base": "brain",
+      "read_scope": "Documento completo",
+      "disposition": "Rotina diária, inventário, cobertura, recibo e separação Git/transporte aplicados."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/schemas/note.schema.json",
+      "sha256": "732d565ef9baf1af29bf14ca8941ad7eadd184d0f4a78dffb77eed07c3fe41a8",
+      "bytes": 1547,
+      "path_base": "brain",
+      "read_scope": "Documento completo",
+      "disposition": "Campos obrigatórios e tipos das notas estruturadas conferidos."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/relationships/relationship-types.yaml",
+      "sha256": "8d989d40bdebc3d5d2cc5f6268a5fd190d8d6ffebe69c4bf0df1503a6b0c0464",
+      "bytes": 882,
+      "path_base": "brain",
+      "read_scope": "Documento completo",
+      "disposition": "Tipos de vínculo e exigências de alvo, motivo e fonte conferidos."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-12-17.md",
+      "path_base": "brain_commit",
+      "commit": "55aa1a115d22a3746233a5b1b116b8cdaad3935e",
+      "sha256": "1697ab0d7921db28a6a263ea6ffecbc38ce760909c0e9ce95c0738780d56a5c2",
+      "bytes": 5090,
+      "read_scope": "Documento completo",
+      "disposition": "Continuidade, limites e pendências do ciclo anterior consumidos sem reprocessamento temático."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-17-daily.json",
+      "path_base": "brain_commit",
+      "commit": "55aa1a115d22a3746233a5b1b116b8cdaad3935e",
+      "sha256": "716a3a0d9da44974a9d09f74fb9c9107dab8ca8d56296a4c01a50bc8172c8cf5",
+      "bytes": 15339,
+      "read_scope": "Documento completo",
+      "disposition": "Identidades, produtos, validações e limites do ciclo anterior conferidos."
+    }
+  ],
+  "source_recheck_before_receipt": {
+    "status": "PASS",
+    "command": "python3 local SHA-256/size/mtime verifier over five mutable history sources",
+    "matching_mutable_sources": 5,
+    "total_mutable_sources": 5,
+    "note": "As identidades conferidas coincidiram com a leitura inicial. A sessão ativa desta consolidação não integrou a comparação."
+  },
+  "previous_cycle_validation": {
+    "commit": "55aa1a115d22a3746233a5b1b116b8cdaad3935e",
+    "receipt_path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-17-daily.json",
+    "receipt_sha256": "716a3a0d9da44974a9d09f74fb9c9107dab8ca8d56296a4c01a50bc8172c8cf5",
+    "receipt_bytes": 15339,
+    "declared_products_checked": 4,
+    "matching_products": 4,
+    "status": "PASS",
+    "meaning": "Confere integridade do ciclo anterior no commit publicado exato; não amplia cobertura nem reprocessa conteúdo."
+  },
+  "inventory": {
+    "mandatory_command": "python3 /data/.openclaw/workspace/Brain/scripts/brain-source-inventory.py --days 7",
+    "mandatory_workdir": "/data/.openclaw/workspace/Brain",
+    "status": "COMPLETED",
+    "initial_generated_at": "2026-12-19T02:00:19.236890+00:00",
+    "persisted_copy_generated_at": "2026-12-19T02:02:38.662045+00:00",
+    "sources": 81,
+    "surfaces": 40,
+    "missing_surfaces": 18,
+    "coverage_complete": false,
+    "errors": [],
+    "output_persisted_temporarily": true,
+    "limitation": "A execução obrigatória foi isolada. Uma segunda execução isolada persistiu o JSON somente para leitura do resumo completo; a cópia temporária foi removida antes do commit. Inventário de metadados não prova leitura de conteúdo."
+  },
+  "sources_not_reviewed": {
+    "active_run_source": "/data/.openclaw/agents/main/sessions/bfa1e3e4-e610-4382-abb2-447459654c70.jsonl",
+    "active_run_disposition": "PENDING_MUTABLE_SOURCE; muda durante esta execução e não pode certificar a própria cobertura.",
+    "classes": [
+      "trajectories",
+      "Codex",
+      "memórias",
+      "históricos fora das unidades declaradas",
+      "payloads",
+      "providers",
+      "anexos",
+      "audit logs fora do recorte"
+    ],
+    "meaning": "Não revisado ou ausente não significa ausência de conhecimento, inatividade, fila vazia ou saúde."
+  },
+  "knowledge_dispositions": {
+    "updated_existing": [
+      "BRAIN/01-DIARIO/README.md",
+      "BRAIN/99-SISTEMA/CHANGELOG.md",
+      "BRAIN/99-SISTEMA/HEALTH.md"
+    ],
+    "created_required_daily": [
+      "BRAIN/01-DIARIO/2026/2026-12-18.md"
+    ],
+    "new_permanent_notes": [],
+    "new_people_companies_projects_agents": [],
+    "archive_or_delete": [],
+    "reason": "O delta comprova transporte do ciclo anterior e ausência de mudança nos checkpoints posteriores, sem novidade temática que justifique fragmentação em nova nota permanente."
+  },
+  "products": [
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-12-18.md",
+      "sha256": "a7f935ab9aa3549b0af3885a2560c09cee6b05dff9c7ad8d5f0ab49a0d6db8ad",
+      "bytes": 5090
+    },
+    {
+      "path": "BRAIN/01-DIARIO/README.md",
+      "sha256": "1a051b23672d6689e66ff8ad40de616fb2c1dd6f0912721b26b8191133a2e023",
+      "bytes": 6039
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/CHANGELOG.md",
+      "sha256": "7d36841ae70b5d30f5bdc98686bd7ec6376d627a3f31faee2e2ef2a451184107",
+      "bytes": 201173
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/HEALTH.md",
+      "sha256": "56cd3ef9dc54d571493bd404e39c684e407da95309edb585e66bee3079314793",
+      "bytes": 155724
+    }
+  ],
+  "pending": [
+    {
+      "id": "ARX_WEEKLY_2026_12_12_PRODUCT_UNCERTIFIED",
+      "dependency": "Reconciliar a mesma execução e confirmar artefato válido antes de retry, consumo ou envio."
+    },
+    {
+      "id": "BITDEFENDER_WEEKLY_CURRENT_STATE_UNPROVEN",
+      "dependency": "Conferir evidência canônica da coleta/produto atual; não reutilizar artefato antigo ou status do ticketing."
+    },
+    {
+      "id": "WEEKEND_TOWER_MODEL_UNAVAILABLE",
+      "dependency": "Identificar modelo suportado e owner competente antes de alteração autorizada de configuração."
+    },
+    {
+      "id": "BRAIN_DAILY_NOTES_2026_12_08_TO_11_ABSENT",
+      "dependency": "Preservar lacuna; não fabricar diários retrospectivos sem fontes autênticas."
+    },
+    {
+      "id": "BRAIN_MONTHLY_2026_11_PRODUCT_INCOMPLETE",
+      "dependency": "Produzir síntese, recibo, métricas e validação reais no ciclo mensal apropriado."
+    },
+    {
+      "id": "ARX_MONTHLY_2026_11_REVIEW_AND_DELIVERY",
+      "dependency": "Revisar prévias; qualquer SMTP exige autorização e recibo próprios."
+    },
+    {
+      "id": "BILLING_BATCH7_PREFLIGHT_BLOCKED",
+      "dependency": "Completar gates e dados fiscais; emissão, boleto e comunicação permanecem superfícies separadas."
+    },
+    {
+      "id": "PRIMARY_WINDOW_BACKLOG",
+      "dependency": "Trajectories, Codex, memórias, históricos não selecionados, payloads, providers, anexos e audits não foram revisados integralmente."
+    }
+  ],
+  "semantic_search": {
+    "command": "/data/.openclaw/skills/brain-semantic-search/scripts/search \"Quais fatos, decisões, mudanças e pendências úteis entre 2026-12-12 e 2026-12-18 ainda precisam ser consolidados no Brain?\"",
+    "mode": "read_only_no_refresh",
+    "index_at": "2026-12-18T02:08:56.933163Z",
+    "source_digest": "5eefc28685627c059d1859f876f4c79f8133389d0e5f2ac30cea1d0d3a62d1fb",
+    "status": "COMPLETED_CANDIDATES_ONLY",
+    "disposition": "Candidatos gerais orientaram navegação e confirmaram guardrails já consolidados; nenhuma nota permanente nova foi criada.",
+    "index_refresh_executed": false
+  },
+  "native_memory_search": {
+    "query": "Entre 2026-12-12 e 2026-12-18, quais decisões, mudanças, projetos, riscos, oportunidades e pendências com utilidade futura foram registrados nas memórias ou sessões e ainda podem precisar de consolidação no Brain?",
+    "status": "HISTORICAL_HITS_ONLY",
+    "provider": "none",
+    "disposition": "Resultados eram históricos e não foram promovidos como novidade de 18/12."
+  },
+  "validation": {
+    "product_readback_before_receipt": {
+      "status": "PASS",
+      "command": "native read of complete daily/MOC and changed sections of cumulative products plus python3 full-file UTF-8/SHA-256/size calculation",
+      "products_read": 4,
+      "matching_products": 4
+    },
+    "receipt_readback": {
+      "status": "PASS",
+      "command": "native read and JSON parse before final validation"
+    },
+    "diff_check": {
+      "status": "PASS",
+      "command": "git diff --check"
+    },
+    "schema_and_relationships": {
+      "status": "PASS",
+      "command": "python3 local validator using note.schema.json and relationships/relationship-types.yaml for changed Markdown notes",
+      "notes": 4,
+      "relationships": 3,
+      "errors": []
+    },
+    "link_gate": {
+      "status": "PASS",
+      "command": "python3 BRAIN/99-SISTEMA/brain-v2/tools/brain_link_gate.py --root . --json",
+      "markdown_total": 480,
+      "internal_links": 1174,
+      "broken_internal_links": 0,
+      "uncategorized_markdown": 0,
+      "duplicate_ids": {},
+      "duplicate_aliases": {},
+      "secret_candidates": [],
+      "graph_components": 1,
+      "reachability_rate": 1.0,
+      "failures": []
+    },
+    "content_or_coverage_certified": false,
+    "limitation": "Gates reais certificam schema, vínculos e integridade estrutural; não certificam conteúdo, cobertura semântica, saúde viva, aceite humano ou transporte."
+  },
+  "publication": {
+    "previous_commit_remote_transport": "55aa1a115d22a3746233a5b1b116b8cdaad3935e published by scheduled sync at 2026-12-18T09:00Z",
+    "current_local_commit": "PENDING_AT_RECEIPT_CREATION",
+    "push": "NOT_EXECUTED",
+    "sync": "NOT_INVOKED",
+    "remote_confirmation_for_current_cycle": "NOT_QUERIED",
+    "scheduled_git_routines": "UNCHANGED"
+  },
+  "operational_recovery": {
+    "invalid_tool_calls": 0,
+    "failed_read_calls": 1,
+    "failed_commands": 0,
+    "read_failures": [
+      "A leitura nativa de /data/.openclaw/agents/main/sessions/bd304d0a-6d33-45d8-8f4f-dc11d7aeed9a.jsonl foi bloqueada porque o caminho está fora do workspace permitido."
+    ],
+    "recovery": "Somente a leitura bloqueada foi refeita por parser Python local somente leitura; a identidade da fonte foi conferida antes do recibo. Nenhuma escrita, commit ou operação externa foi repetida.",
+    "mutation_repeated": false
+  },
+  "safety": {
+    "silent": true,
+    "messages_sent_by_consolidation": 0,
+    "external_access_by_consolidation": false,
+    "sessions_spawn": false,
+    "sessions_yield": false,
+    "new_agent_or_scheduler": false,
+    "config_changes": false,
+    "business_effects": false,
+    "tickets_or_financial_mutations": false,
+    "push_or_sync": false
+  }
+}

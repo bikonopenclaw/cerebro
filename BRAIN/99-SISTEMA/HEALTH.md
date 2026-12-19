@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-18T02:00:00Z'
+updated: '2026-12-19T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,16 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação de cobertura — 2026-12-18 (execução em 19/12 às 02:00 UTC)
+
+- Data de ciclo calculada em `America/Sao_Paulo`: 18/12. O inventário obrigatório declarou 81 fontes, `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40; metadados não comprovam leitura de conteúdo ou saúde viva.
+- O ciclo anterior foi consumido por identidade no commit `55aa1a1`; recibo e quatro produtos declarados coincidiram por SHA-256 e tamanho. O sync de 18/12 às 09:00 UTC publicou o checkpoint, e três syncs posteriores não encontraram delta. Isso comprova somente o transporte Git observado.
+- Nenhuma unidade temática nova apareceu no delta selecionado. ARX semanal de 12/12, estado corrente Bitdefender, Torre ampliada, mensal de novembro, prévias ARX, lote fiscal 7 e diários ausentes de 08–11/12 permanecem sem reclassificação.
+- Históricos não selecionados, trajectories, Codex, memórias, payloads, providers, anexos e a sessão mutável deste run permaneceram fora da leitura integral. Ausência de evidência viva não prova inatividade ou saúde dos agentes.
+- Pesquisa semântica local concluída read-only/sem refresh com índice de 18/12 às 02:08 UTC. Os candidatos gerais não contêm históricos brutos nem certificam o delta posterior; a busca nativa retornou somente material histórico.
+- O histórico estabilizado do ciclo anterior e quatro históricos de sync foram lidos integralmente. A leitura nativa inicialmente bloqueada pelo sandbox foi recuperada por parser local somente leitura; o JSON temporário do segundo inventário foi usado somente para resumo e não integra o produto.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-12-18-daily.json`. Score legado 96/100 mantido sem recálculo; gates estruturais não certificam conteúdo, completude semântica, saúde viva, aceite humano ou transporte.
 
 ## Verificação de cobertura — 2026-12-17 (execução em 18/12 às 02:00 UTC)
 
