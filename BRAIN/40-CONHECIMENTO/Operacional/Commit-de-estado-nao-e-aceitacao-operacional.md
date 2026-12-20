@@ -3,10 +3,10 @@
 ```yaml
 categoria: operacional
 tipo: guardrail
-fonte: consolidacao semanal 2026-W32
+fonte: consolidacoes semanais 2026-W32/W44/W46/W51
 confiabilidade: alta
-ultima_revisao: 2026-08-09
-tags: [commit, runtime, dashboard, provimento-213, fail-closed]
+ultima_revisao: 2026-12-20
+tags: [commit, runtime, dashboard, provimento-213, fail-closed, transporte, aceite]
 ```
 
 ## Principio
@@ -46,3 +46,9 @@ Três evidências devem permanecer separadas: **bytes conferidos em um commit**,
 A sequência de 11–13/11 reforçou três estados distintos. Em um ciclo, produtos foram persistidos e validados, mas a sessão terminou sem commit; o sync posterior criou e publicou o objeto Git. No ciclo seguinte, a rotina diária criou o commit local e o sync apenas transportou esse objeto. Em ambos, checkpoints sem delta provaram somente a relação Git observada.
 
 O fechamento deve nomear quem persistiu os bytes, quem criou o commit, quem publicou o objeto e qual hash foi conferido. Transporte posterior não satisfaz retroativamente uma etapa local ausente, e silêncio de resposta não apaga execução quando produto, commit e validação ficaram persistidos. Nenhuma dessas provas amplia cobertura cognitiva ou aceite operacional. Síntese em [[01-DIARIO/Semanal/2026-W46|W46]].
+
+## Sequência de publicações não resolve o conteúdo carregado — semana 2026-W51
+
+De 15 a 18/12, quatro ciclos documentaram a publicação do commit anterior e checkpoints posteriores sem delta. A cadeia demonstra transporte estável dos objetos Git observados e ausência de nova mudança na árvore naqueles instantes. Não demonstra que ARX, Bitdefender, Torre, mensal de novembro, prévias ARX ou lote fiscal tenham convergido.
+
+Ao revisar uma sequência Git, registrar **commit exato**, **momento da publicação**, **estado posterior da árvore** e **pendências temáticas separadas**. Repetir `up-to-date` ao longo dos dias aumenta a evidência sobre a relação Git, não sobre saúde operacional, cobertura semântica, aceite humano ou resultado de negócio. Síntese em [[01-DIARIO/Semanal/2026-W51|W51]].

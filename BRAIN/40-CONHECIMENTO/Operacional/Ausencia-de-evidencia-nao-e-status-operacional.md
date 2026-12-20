@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-12-13T06:00:00Z'
+updated: '2026-12-20T06:00:00Z'
 relationships:
 - type: derived_from
   target: BRAIN/01-DIARIO/Semanal/2026-W39.md
@@ -68,6 +68,10 @@ relationships:
   target: BRAIN/01-DIARIO/Semanal/2026-W50.md
   reason: Limita snapshots de scheduler e ausência de diários ao instante e à superfície efetivamente observados.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-13-weekly.json
+- type: derived_from
+  target: BRAIN/01-DIARIO/Semanal/2026-W51.md
+  reason: Distingue continuidade documental repetida de nova observação operacional independente.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-20-weekly.json
 ---
 
 # Ausência de evidência não é status operacional
@@ -75,9 +79,9 @@ relationships:
 ```yaml
 categoria: operacional
 tipo: aprendizado_permanente
-fonte: consolidação semanal 2026-W28; Portal 213 Stage 1B R2.4 em 2026-08-20; qualificacao mensal ARX em 2026-09-08/09; fechamento semanal Relatorios Operacionais em 2026-09-14; consolidacao semanal 2026-W38; consolidações semanais 2026-W42/W43/W46/W47/W48/W49/W50; piloto read-only de status Telegram em 2026-11-24
+fonte: consolidação semanal 2026-W28; Portal 213 Stage 1B R2.4 em 2026-08-20; qualificacao mensal ARX em 2026-09-08/09; fechamento semanal Relatorios Operacionais em 2026-09-14; consolidacao semanal 2026-W38; consolidações semanais 2026-W42/W43/W46/W47/W48/W49/W50/W51; piloto read-only de status Telegram em 2026-11-24
 confiabilidade: alta
-ultima_revisao: 2026-12-13
+ultima_revisao: 2026-12-20
 tags: [monitoramento, evidencia, recencia, revalidacao, ninjaone, backup, hyper-v, operacao, checkpoint, cobertura-temporal, paginacao, canario, prova-estreita]
 ```
 
@@ -333,3 +337,9 @@ Conclusões positivas devem carregar **população**, **camada**, **janela** e *
 A Torre observou, em um instante, 22 de 30 crons ativos com último resultado `OK`, oito com erro e uma anomalia temporal no fluxo Bitdefender. Esses valores descrevem o snapshot consultado; não provam execução futura, causa comum, saúde viva, fila vazia ou indisponibilidade geral. Da mesma forma, a ausência de seis diários na janela — inclusive quatro dias úteis — limita a cobertura cognitiva, mas não comprova ausência de atividade, decisão ou efeito.
 
 Sempre registrar **fonte**, **instante**, **população** e **superfície ausente**. Estado de scheduler, último resultado, arquivo inexistente e silêncio de uma fonte são evidências diferentes. Recuperar somente fonte autêntica quando disponível; até lá, manter a dependência explícita, sem fabricar diário retroativo, zero, resolução ou inatividade. Síntese em [[01-DIARIO/Semanal/2026-W50|W50]].
+
+## Repetição de pendência não multiplica a evidência — semana 2026-W51
+
+O diário de 14/12 registrou o delta temático da janela. Os quatro diários seguintes preservaram ARX, Bitdefender, Torre, mensal, prévias e lote fiscal sem fonte operacional nova. Essa continuidade é útil para impedir esquecimento, mas não constitui quatro observações independentes do mesmo estado nem atualiza a recência da evidência original.
+
+Ao consolidar, distinguir **ocorrência observada**, **menção de continuidade** e **nova revalidação**. Contar resumos repetidos como eventos infla recorrência e pode transformar evidência antiga em aparência de estado vivo. Manter a dependência por identidade até surgir fonte canônica nova, sem inferir resolução, agravamento ou saúde apenas pela repetição documental. Síntese em [[01-DIARIO/Semanal/2026-W51|W51]].

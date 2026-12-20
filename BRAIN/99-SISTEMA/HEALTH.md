@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-19T02:00:00Z'
+updated: '2026-12-20T06:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,17 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação semanal — 2026-12-20
+
+- [[01-DIARIO/Semanal/2026-W51|W51]]: cinco diários existentes de 14–20/12 foram lidos integralmente; faltam 19 e 20/12, datas de fim de semana fora da frequência diária documentada, sem inferência de ausência de atividade.
+- O inventário obrigatório declarou `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40. Históricos, trajectories, sessões Codex, memórias, payloads, providers, anexos e sessão ativa permaneceram sem leitura integral nesta semanal.
+- Cinco padrões foram reconciliados e três notas permanentes existentes atualizadas. Repetição documental, ocorrência operacional, coleta, ticketing, produto, transporte Git, entrega e aceite permanecem dimensões independentes.
+- Produto documental local produzido; cobertura integral bloqueada (`PRODUCT_INCOMPLETE`) por dois diários ausentes, domingo aberto, fontes primárias inventariadas sem leitura integral e sessão ativa mutável.
+- ARX semanal de 12/12, estado corrente Bitdefender, Torre ampliada, mensal de novembro, revisão/entrega das prévias ARX e lote fiscal 7 mantêm dependências próprias. Nenhuma foi reclassificada pela repetição nos diários ou por checkpoints Git.
+- Pesquisa semântica local concluída read-only/sem refresh com índice de 19/12 às 02:09 UTC; candidatos orientaram deduplicação e não certificam históricos brutos ou o fim da janela. A busca nativa builtin com `provider: none` serviu apenas como apoio lexical histórico.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-12-20-weekly.json`. Score legado 96/100 mantido sem recálculo; integridade estrutural não equivale a cobertura, saúde, aceite ou transporte.
+- Nenhum arquivamento/exclusão, commit, push ou sync nesta recuperação. Restrições PGL/Golden, owners e gates vigentes foram preservados.
 
 ## Verificação de cobertura — 2026-12-18 (execução em 19/12 às 02:00 UTC)
 

@@ -4,13 +4,23 @@ type: state
 title: CHANGELOG.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-19T02:00:00Z'
+updated: '2026-12-20T06:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
 ---
 
 # CHANGELOG.md
+
+## 2026-12-20, consolidação semanal silenciosa — 2026-W51
+
+- Revisados integralmente os cinco diários existentes de 14–20/12; 19 e 20/12 não possuem nota, são datas de fim de semana fora da frequência diária documentada, e nenhum diário retroativo foi fabricado.
+- Criado `BRAIN/01-DIARIO/Semanal/2026-W51.md` com cinco padrões: repetição documental sem nova observação, transporte Git sem resolução temática, terminalidade própria por unidade, pré-condição de runtime e continuidade por identidade.
+- Atualizadas três notas permanentes existentes: ausência de evidência, convergência do lifecycle e commit de estado versus aceitação operacional. O MOC Diário foi atualizado; nenhuma nota permanente nova foi criada apenas para cumprir quota.
+- Inventário obrigatório executado isoladamente com `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40. Históricos, trajectories, sessões Codex, memórias, payloads, providers, anexos e sessão ativa não foram revisados integralmente nesta semanal.
+- Pesquisa semântica local concluída read-only/sem refresh com índice de 19/12 às 02:09 UTC. A busca nativa usou backend builtin com `provider: none` e `effectiveMode: n/a`; leitura integral dos diários e conferência lexical local sustentaram o produto.
+- Nenhum candidato seguro a arquivamento. HEALTH e recibo `brain-v2/reports/coverage-2026-12-20-weekly.json` atualizados; checkpoint local preserva caminhos, hashes, referências e estado `PRODUCT_INCOMPLETE`.
+- Sem commit, push, sync, mensagem externa, agente Brain, scheduler novo ou alteração de gates PGL/Golden, conforme a recuperação operacional vigente.
 
 ## 2026-12-18, consolidação diária silenciosa — execução em 19/12 às 02:00 UTC
 

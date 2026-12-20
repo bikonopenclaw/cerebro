@@ -4,7 +4,7 @@ type: state
 title: MOC Diario
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-19T02:00:00Z'
+updated: '2026-12-20T06:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -172,6 +172,7 @@ Este MOC liga os registros cronologicos do Brain sem mover notas historicas. Ele
 - [[01-DIARIO/Semanal/2026-W48|2026-W48 — cinco diários revistos; cobertura integral bloqueada]]
 - [[01-DIARIO/Semanal/2026-W49|2026-W49 — cinco diários revistos; cobertura integral bloqueada]]
 - [[01-DIARIO/Semanal/2026-W50|2026-W50 — um diário revisto; cobertura integral bloqueada]]
+- [[01-DIARIO/Semanal/2026-W51|2026-W51 — cinco diários revistos; cobertura integral bloqueada]]
 
 ## Consolidados Mensais
 

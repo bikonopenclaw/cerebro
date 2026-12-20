@@ -35,7 +35,11 @@ relationships:
   target: BRAIN/01-DIARIO/Semanal/2026-W50.md
   reason: Separa coleta, ticketing, relatório, transporte e entrega quando unidades adjacentes encerram em estados diferentes.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-13-weekly.json
-updated: '2026-12-13T06:00:00Z'
+- type: derived_from
+  target: BRAIN/01-DIARIO/Semanal/2026-W51.md
+  reason: Preserva terminalidade própria após a terceira falha semanal ARX observada e o sucesso adjacente do ticketing.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-20-weekly.json
+updated: '2026-12-20T06:00:00Z'
 ---
 
 # Estado terminal requer convergencia do lifecycle
@@ -43,9 +47,9 @@ updated: '2026-12-13T06:00:00Z'
 ```yaml
 categoria: operacional
 tipo: aprendizado_permanente
-fonte: consolidacao semanal 2026-W35, teste controlado de relatorios operacionais em 2026-09-02, publicacao Instagram Bikon em 2026-09-10, lifecycle ad-hoc ARX em 2026-09-16, consolidacao semanal 2026-W38, revisão documental de 2026-10-11 e consolidações semanais 2026-W42/W43/W46/W47/W48/W49/W50
+fonte: consolidacao semanal 2026-W35, teste controlado de relatorios operacionais em 2026-09-02, publicacao Instagram Bikon em 2026-09-10, lifecycle ad-hoc ARX em 2026-09-16, consolidacao semanal 2026-W38, revisão documental de 2026-10-11 e consolidações semanais 2026-W42/W43/W46/W47/W48/W49/W50/W51
 confiabilidade: alta
-ultima_revisao: 2026-12-13
+ultima_revisao: 2026-12-20
 tags: [lifecycle, execucao, registry, cgroup, terminalidade, reconciliacao, supervisao, transcript, produto-duravel, aceite]
 ```
 
@@ -115,6 +119,12 @@ O fechamento deve preservar a sequência **tentativa → falha observada → mud
 As coletas semanais WhatsApp e NinjaOne fecharam `PASS`, enquanto a coleta ARX de 05/12 expirou sem produto certificado. O `OK` posterior de ARX → tickets pertenceu a outra unidade e não completou coleta, relatório ou entrega. Proximidade temática ou temporal não cria uma única identidade de lifecycle.
 
 Cada etapa deve declarar **identidade**, **autoridade**, **produto**, **validação** e **recibo** próprios. Uma unidade pode ser terminal enquanto a vizinha permanece falha ou desconhecida; retry só pode considerar a linhagem incompleta depois de reconciliar efeitos e chamadas já iniciadas. Síntese em [[01-DIARIO/Semanal/2026-W50|W50]].
+
+## Recorrência de falha não converge por sucesso vizinho — semana 2026-W51
+
+A coleta semanal ARX de 12/12 expirou sem produto certificado, terceira falha semanal consecutiva observada. O `OK` posterior do fluxo ARX → tickets pertenceu a outra identidade; as coletas WhatsApp e NinjaOne que passaram também não completam ARX. A repetição da pendência nos diários seguintes preservou o bloqueio, mas não criou terminal novo.
+
+Recorrência deve ser contabilizada pelas ocorrências canônicas, e convergência deve ser verificada por unidade. **Quantidade de falhas**, **ticketing terminal**, **produto da coleta**, **relatório**, **transporte** e **entrega** permanecem eixos próprios. Antes de retry, reconciliar a mesma execução e seus possíveis efeitos; não usar sucesso adjacente ou repetição documental para fabricar fechamento. Síntese em [[01-DIARIO/Semanal/2026-W51|W51]].
 
 ## Relacoes
 

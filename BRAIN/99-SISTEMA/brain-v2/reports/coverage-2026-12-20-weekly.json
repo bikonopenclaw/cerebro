@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0",
+  "cycle": "weekly",
+  "cycle_date": "2026-12-20",
+  "iso_week": "2026-W51",
+  "cycle_timezone": "America/Sao_Paulo",
+  "executed_at_utc": "2026-12-20T06:00:00Z",
+  "job_id": "1a1ed29a-fd45-4c5f-93f6-c3b556a2743c",
+  "run_id": "d5a2f201-79b6-49f3-bc2b-4d2183eaa07f",
+  "session_key": "agent:main:cron:1a1ed29a-fd45-4c5f-93f6-c3b556a2743c:run:d5a2f201-79b6-49f3-bc2b-4d2183eaa07f",
+  "recovery_instruction": "OPENCLAW_OPERATIONAL_RECOVERY_20261003_V1",
+  "focal_correction": "CORREÇÃO FOCAL 01/11/2026 — chamadas completas e leituras opcionais",
+  "base_commit": "02be37f08d67c4d15aa5bcb40fb66f0b43ef58fa",
+  "product_state": "PRODUCED_DOCUMENTARY_PARTIAL",
+  "coverage_state": "PRODUCT_INCOMPLETE",
+  "coverage_complete": false,
+  "window": {
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-20",
+    "iso_week": "2026-W51",
+    "note": "A execução ocorreu no domingo às 03:00 America/Sao_Paulo; o domingo ainda estava aberto no corte."
+  },
+  "scope": "Consolidação semanal documental das daily notes existentes na janela. Fontes locais complementares foram usadas somente para filosofia, rotina, continuidade W50, recibo anterior, deduplicação das notas permanentes e atualização dos registros de sistema. Não houve revisão integral de históricos brutos, trajectories, Codex, memórias, payloads, providers ou anexos.",
+  "sources_reviewed": [
+    {
+      "path": "BRAIN/99-SISTEMA/FILOSOFIA.md",
+      "sha256": "d4b9e39d381debdc2bce19bbd7d4b1d4ae7d9337859cbb503b5542ca0483598f",
+      "bytes": 8482,
+      "read_scope": "Documento completo",
+      "disposition": "Princípios de relevância, conexão, esquecimento e consolidação aplicados."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/ROTINA-CONSOLIDACAO.md",
+      "sha256": "53ff9e88f0d6347545eb7cf0f58b5b819cb2cd8add324b134f0f836f43f51ae8",
+      "bytes": 6961,
+      "read_scope": "Documento completo",
+      "disposition": "Rotina semanal, inventário, recibo e separação de Git/transporte aplicados."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-12-14.md",
+      "sha256": "ff0c6ffcc8f5bb9e9523dce3c8b02ff4ca64391bdd08fae4ff6aa0ba865a08c9",
+      "bytes": 6426,
+      "read_scope": "Documento completo",
+      "disposition": "Delta temático da semana: coletas, ARX, Bitdefender, Torre e limites de evidência."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-12-15.md",
+      "sha256": "c80178ada7b010c1e25d7ce25794466ac8ff1f7c6a73130561d7099f719f5d86",
+      "bytes": 5016,
+      "read_scope": "Documento completo",
+      "disposition": "Publicação Git e continuidade sem delta temático."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-12-16.md",
+      "sha256": "a845e64d1f48fd855aae5af4f18bc21c78dd474dd00437e5960d469334748d4d",
+      "bytes": 5225,
+      "read_scope": "Documento completo",
+      "disposition": "Continuidade sem delta; pendências preservadas por identidade."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-12-17.md",
+      "sha256": "1697ab0d7921db28a6a263ea6ffecbc38ce760909c0e9ce95c0738780d56a5c2",
+      "bytes": 5090,
+      "read_scope": "Documento completo",
+      "disposition": "Continuidade sem delta; prova Git limitada aos bytes observados."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/2026/2026-12-18.md",
+      "sha256": "a7f935ab9aa3549b0af3885a2560c09cee6b05dff9c7ad8d5f0ab49a0d6db8ad",
+      "bytes": 5090,
+      "read_scope": "Documento completo",
+      "disposition": "Último diário disponível; continuidade sem nova evidência temática."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/Semanal/2026-W50.md",
+      "sha256": "c32ab7dd749e36cc1a405b5a14b748c395745391b14bae12e9053ce25fb31726",
+      "bytes": 7658,
+      "read_scope": "Documento completo",
+      "disposition": "Continuidade dos padrões e pendências anteriores sem reprocessar fases aceitas."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-13-weekly.json",
+      "sha256": "631bd7226cb1318a8c61a835d525c7a9484df1e20a60d385d2da2756c0a77217",
+      "bytes": 10502,
+      "read_scope": "Documento completo",
+      "disposition": "Identidades, produtos, limitações e pendências do ciclo W50 conferidos."
+    },
+    {
+      "path": "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md",
+      "sha256_before": "e60499a274e6aaa811f0fce6b775c1fe6b9334395ff824a750ac565fbf49cf5a",
+      "bytes_before": 39928,
+      "read_scope": "Documento completo",
+      "disposition": "Nota existente selecionada para promoção sem duplicação."
+    },
+    {
+      "path": "BRAIN/40-CONHECIMENTO/Operacional/Estado-terminal-requer-convergencia-do-lifecycle.md",
+      "sha256_before": "d5f0196e1218136413ee1a36739911c628838af341b5170756537702b203ba78",
+      "bytes_before": 26484,
+      "read_scope": "Documento completo",
+      "disposition": "Nota existente selecionada para promoção sem duplicação."
+    },
+    {
+      "path": "BRAIN/40-CONHECIMENTO/Operacional/Commit-de-estado-nao-e-aceitacao-operacional.md",
+      "sha256_before": "78555d99569ece2c1f29b22fa23cd67f13b789005125724e38f16d3f2dd3a14f",
+      "bytes_before": 3513,
+      "read_scope": "Documento completo",
+      "disposition": "Nota legada existente selecionada para promoção sem duplicação; formato legado sem frontmatter preservado."
+    },
+    {
+      "path": "BRAIN/01-DIARIO/README.md",
+      "sha256_before": "1a051b23672d6689e66ff8ad40de616fb2c1dd6f0912721b26b8191133a2e023",
+      "bytes_before": 6039,
+      "read_scope": "Documento completo",
+      "disposition": "MOC cronológico atualizado com W51."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/CHANGELOG.md",
+      "sha256_before": "7d36841ae70b5d30f5bdc98686bd7ec6376d627a3f31faee2e2ef2a451184107",
+      "bytes_before": 201173,
+      "read_scope": "Cabeçalho, entradas recentes e recorte final",
+      "disposition": "Mudanças W51 registradas."
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/HEALTH.md",
+      "sha256_before": "56cd3ef9dc54d571493bd404e39c684e407da95309edb585e66bee3079314793",
+      "bytes_before": 155724,
+      "read_scope": "Cabeçalho, verificações recentes e recorte final",
+      "disposition": "Cobertura parcial e limites W51 registrados; score legado mantido sem recálculo."
+    }
+  ],
+  "daily_notes": {
+    "reviewed": [
+      "BRAIN/01-DIARIO/2026/2026-12-14.md",
+      "BRAIN/01-DIARIO/2026/2026-12-15.md",
+      "BRAIN/01-DIARIO/2026/2026-12-16.md",
+      "BRAIN/01-DIARIO/2026/2026-12-17.md",
+      "BRAIN/01-DIARIO/2026/2026-12-18.md"
+    ],
+    "absent": [
+      "BRAIN/01-DIARIO/2026/2026-12-19.md",
+      "BRAIN/01-DIARIO/2026/2026-12-20.md"
+    ],
+    "meaning": "19–20/12 são fim de semana fora da frequência diária documentada; ausência de arquivo não prova ausência de atividade. Nenhuma nota retroativa foi fabricada."
+  },
+  "inventory": {
+    "command": "python3 scripts/brain-source-inventory.py --days 7",
+    "workdir": "/data/.openclaw/workspace/Brain",
+    "generated_at": "2026-12-20T06:00:20.465988+00:00",
+    "coverage_complete": false,
+    "errors": [],
+    "surfaces_total": 40,
+    "surfaces_absent": 18,
+    "content_read": false,
+    "disposition": "Executado uma vez no estágio obrigatório. A saída listou superfícies e fontes recentes como não revisadas; não foi repetido para persistência ou reconstrução de contagem. Inventário de stat não prova cobertura de conteúdo."
+  },
+  "sources_absent_or_not_reviewed": {
+    "absent_daily_notes": 2,
+    "classes_not_reviewed_integrally": [
+      "openclaw histories",
+      "trajectories",
+      "Codex histories",
+      "memórias de main, Kowalski, Darth Vader, Robotnik e Sentinel",
+      "payloads, providers, anexos e audit logs fora do recorte",
+      "sessão ativa mutável desta consolidação"
+    ],
+    "missing_surfaces_observed_by_inventory": [
+      "/home/openclaw/.openclaw-kowalski/agents/main/codex-home/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/main/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/main/codex-home/sessions",
+      "/data/.openclaw/workspace-kowalski/MEMORY.md",
+      "/home/openclaw/.openclaw-kowalski/agents/kowalski/codex-home/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/kowalski/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/kowalski/codex-home/sessions",
+      "/data/.openclaw/workspace-darth-vader/MEMORY.md",
+      "/home/openclaw/.openclaw-kowalski/agents/darth-vader/codex-home/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/darth-vader/codex-home/sessions",
+      "/data/.openclaw/workspace-robotnik/MEMORY.md",
+      "/home/openclaw/.openclaw-kowalski/agents/robotnik/codex-home/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/robotnik/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/robotnik/codex-home/sessions",
+      "/data/.openclaw/workspace-sentinel/MEMORY.md",
+      "/home/openclaw/.openclaw-kowalski/agents/sentinel/codex-home/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/sentinel/sessions",
+      "/home/openclaw/.openclaw-darth-vader/agents/sentinel/codex-home/sessions"
+    ],
+    "meaning": "Fonte ausente ou não lida não significa ausência de conhecimento, inatividade, fila vazia ou saúde."
+  },
+  "semantic_search": {
+    "command": "/data/.openclaw/skills/brain-semantic-search/scripts/search \"Quais padrões recorrentes, decisões, riscos e aprendizados entre 14 e 20 de dezembro de 2026 devem entrar na consolidação semanal W51 do Brain?\"",
+    "mode": "read_only_no_refresh",
+    "index_at": "2026-12-19T02:09:16.767490Z",
+    "source_digest": "134c6214776886ad349a21615d2d138b4e9a7fa9b452b120557a7a58dcc533ed",
+    "status": "COMPLETED_CANDIDATES_ONLY",
+    "disposition": "A pesquisa local estava disponível e retornou candidatos já consolidados. O índice não consulta históricos brutos e é anterior ao domingo aberto; não certifica cobertura integral nem o fim da janela.",
+    "index_refresh_executed": false,
+    "native_memory_search": {
+      "backend": "builtin",
+      "provider": "none",
+      "effectiveMode": "n/a",
+      "disposition": "Apoio lexical histórico sem pertinência temporal suficiente para promoção autônoma."
+    }
+  },
+  "knowledge_dispositions": {
+    "created_weekly_summary": [
+      "BRAIN/01-DIARIO/Semanal/2026-W51.md"
+    ],
+    "updated_permanent_notes": [
+      "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md",
+      "BRAIN/40-CONHECIMENTO/Operacional/Estado-terminal-requer-convergencia-do-lifecycle.md",
+      "BRAIN/40-CONHECIMENTO/Operacional/Commit-de-estado-nao-e-aceitacao-operacional.md"
+    ],
+    "updated_system_notes": [
+      "BRAIN/01-DIARIO/README.md",
+      "BRAIN/99-SISTEMA/CHANGELOG.md",
+      "BRAIN/99-SISTEMA/HEALTH.md"
+    ],
+    "new_permanent_notes": [],
+    "archive_or_delete": [],
+    "archive_reason": "Nenhum candidato seguro: os cinco diários mantêm valor decisório e de continuidade, e a cobertura parcial impede provar irrelevância e ausência de dependências."
+  },
+  "products": [
+    {
+      "path": "BRAIN/01-DIARIO/Semanal/2026-W51.md",
+      "sha256": "689dbab1252c3c63fff9a84392b738ff78e790f0cee52f42097c7e9f7e7dd0f3",
+      "bytes": 9673
+    },
+    {
+      "path": "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md",
+      "sha256": "62cfd8ce755e3a6b769603d9242053e93027a65b4e308ca28a24a37641cd9a39",
+      "bytes": 41046
+    },
+    {
+      "path": "BRAIN/40-CONHECIMENTO/Operacional/Estado-terminal-requer-convergencia-do-lifecycle.md",
+      "sha256": "94b014496b3c632013a1293e279ece96b6e613a84f0e51603115590077b9397f",
+      "bytes": 27656
+    },
+    {
+      "path": "BRAIN/40-CONHECIMENTO/Operacional/Commit-de-estado-nao-e-aceitacao-operacional.md",
+      "sha256": "089ca25e4ff9aba14513f4eabf1d5798973660aa245e9d7a5df067ffa216349f",
+      "bytes": 4370
+    },
+    {
+      "path": "BRAIN/01-DIARIO/README.md",
+      "sha256": "c6cba480e31e59726ada9a05dc2cdf9a9eca7345104bd658049ceccbe0f1ceb2",
+      "bytes": 6139
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/CHANGELOG.md",
+      "sha256": "c364214e13e8bde56233dc0cf79fd0974b615a1a6c40327a3d47e4302b2989d0",
+      "bytes": 202850
+    },
+    {
+      "path": "BRAIN/99-SISTEMA/HEALTH.md",
+      "sha256": "cda37d7c9dd0c43dbfecd4f0f4383f71d135903941dcb165598d0f76a455b44d",
+      "bytes": 157574
+    }
+  ],
+  "references_declared_and_verified": [
+    "BRAIN/99-SISTEMA/ROTINA-CONSOLIDACAO.md",
+    "BRAIN/99-SISTEMA/brain-v2/governance/semantic-coverage-and-archive.md",
+    "BRAIN/01-DIARIO/2026/2026-12-14.md",
+    "BRAIN/01-DIARIO/2026/2026-12-15.md",
+    "BRAIN/01-DIARIO/2026/2026-12-16.md",
+    "BRAIN/01-DIARIO/2026/2026-12-17.md",
+    "BRAIN/01-DIARIO/2026/2026-12-18.md",
+    "BRAIN/01-DIARIO/Semanal/2026-W50.md",
+    "BRAIN/40-CONHECIMENTO/Operacional/Ausencia-de-evidencia-nao-e-status-operacional.md",
+    "BRAIN/40-CONHECIMENTO/Operacional/Estado-terminal-requer-convergencia-do-lifecycle.md",
+    "BRAIN/40-CONHECIMENTO/Operacional/Commit-de-estado-nao-e-aceitacao-operacional.md"
+  ],
+  "pending": [
+    {
+      "id": "W51_DAILY_NOTES_ABSENT",
+      "dependency": "Fontes autênticas ou diários canônicos de 19–20/12, se vierem a existir; não fabricar retrospectiva."
+    },
+    {
+      "id": "PRIMARY_WINDOW_CONTENT_UNREVIEWED",
+      "dependency": "Leitura e disposição individual dos históricos, trajectories, Codex e memórias pertinentes em ciclo autorizado."
+    },
+    {
+      "id": "ARX_WEEKLY_2026_12_12_PRODUCT_UNCERTIFIED",
+      "dependency": "Reconciliar a mesma identidade e chamadas já iniciadas antes de retry, consumo ou envio."
+    },
+    {
+      "id": "BITDEFENDER_WEEKLY_CURRENT_STATE_UNPROVEN",
+      "dependency": "Conferir evidência canônica da coleta e do produto corrente; ticketing não substitui essa prova."
+    },
+    {
+      "id": "TORRE_EXTENDED_2026_12_12_NO_PRODUCT",
+      "dependency": "Owner competente deve selecionar e autorizar modelo suportado antes de eventual nova execução; esta consolidação não altera configuração."
+    },
+    {
+      "id": "BRAIN_MONTHLY_2026_11_PRODUCT_INCOMPLETE",
+      "dependency": "Produzir síntese, recibo, métricas e validação reais no ciclo mensal apropriado."
+    },
+    {
+      "id": "ARX_MONTHLY_2026_11_REVIEW_AND_DELIVERY",
+      "dependency": "Revisão humana das prévias; qualquer SMTP exige autorização e recibo próprios."
+    },
+    {
+      "id": "BILLING_BATCH7_PREFLIGHT_BLOCKED",
+      "dependency": "Completar gates e dados fiscais; emissão, boleto e comunicação permanecem superfícies separadas."
+    }
+  ],
+  "validation": {
+    "git_diff_check": {
+      "status": "PASS",
+      "command": "git diff --check"
+    },
+    "schema_and_relationships": {
+      "status": "PASS",
+      "structured_notes": 6,
+      "relationships": 33,
+      "legacy_markdown_preserved": [
+        "BRAIN/40-CONHECIMENTO/Operacional/Commit-de-estado-nao-e-aceitacao-operacional.md"
+      ],
+      "errors": []
+    },
+    "link_gate": {
+      "status": "PASS",
+      "markdown_total": 481,
+      "internal_links": 1189,
+      "broken_internal_links": 0,
+      "uncategorized_markdown": 0,
+      "duplicate_ids": {},
+      "duplicate_aliases": {},
+      "secret_candidates": [],
+      "graph_components": 1,
+      "reachability_rate": 1.0,
+      "failures": []
+    },
+    "content_or_coverage_certified": false,
+    "limitation": "Gates estruturais, releitura e hashes não certificam completude semântica, saúde viva, aceite humano ou transporte."
+  },
+  "publication": {
+    "current_local_commit": "NOT_CREATED_BY_THIS_RUN",
+    "push": "NOT_EXECUTED",
+    "sync": "NOT_INVOKED",
+    "remote_confirmation_for_current_cycle": "NOT_QUERIED",
+    "scheduled_git_routines": "UNCHANGED"
+  },
+  "safety": {
+    "silent": true,
+    "messages_sent_by_consolidation": 0,
+    "external_access_by_consolidation": false,
+    "sessions_spawn": false,
+    "sessions_yield": false,
+    "new_agent_or_scheduler": false,
+    "config_changes": false,
+    "business_effects": false,
+    "tickets_or_financial_mutations": false,
+    "commit_push_or_sync": false
+  }
+}
