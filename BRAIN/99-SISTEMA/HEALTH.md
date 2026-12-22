@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-20T06:00:00Z'
+updated: '2026-12-22T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,17 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação de cobertura — 2026-12-21 (execução em 22/12 às 02:00 UTC)
+
+- Data de ciclo calculada em `America/Sao_Paulo`: 21/12. O inventário obrigatório declarou `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40; metadados não comprovam leitura de conteúdo ou saúde viva.
+- WhatsApp semanal de 19/12 falhou por arquivo protegido; NinjaOne semanal passou todos os gates para `weekly:2026-12-14:2026-12-18`, com `EXTERNAL_DELIVERY=NONE`. ARX semanal acumulou a quarta falha consecutiva observada por timeout, sem produto certificado.
+- O fechamento de 20/12 registrou sete falhas diárias consecutivas no ticketing Bitdefender, telemetria semanal ainda antiga e segunda falha consecutiva da Torre ampliada por modelo desconhecido. Esses sinais não diagnosticam provider, scheduler ou saúde geral dos agentes.
+- Os resultados dos consumos Kowalski previstos para 21/12 não apareceram nas fontes estáveis selecionadas. Agenda não foi convertida em execução, produto ou entrega; ausência de fonte não prova ausência de atividade.
+- A semanal W51 foi consumida por identidade no commit publicado `3a37503`; recibo e sete produtos declarados coincidiram por SHA-256 e tamanho. Checkpoints posteriores não encontraram delta, o que comprova somente a relação Git observada.
+- Três históricos Sentinel, o fechamento executivo main e doze históricos de sync foram lidos integralmente. Históricos não selecionados, trajectories, Codex, memórias, payloads, providers, anexos, audits fora do recorte e sessão ativa permaneceram sem leitura integral.
+- Pesquisa semântica local concluída read-only/sem refresh com índice de 20/12 às 09:02 UTC; candidatos orientaram deduplicação e não certificam históricos brutos ou o fim da janela. A busca nativa retornou material histórico.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-12-21-daily.json`. Score legado 96/100 mantido sem recálculo; gates estruturais não certificam conteúdo, completude semântica, saúde viva, aceite humano ou transporte.
 
 ## Verificação semanal — 2026-12-20
 

@@ -31,16 +31,20 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-12-14.md
   reason: Vincula o bloqueio da Torre ampliada por modelo indisponível e a ausência de produto daquela ocorrência.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-14-daily.json
-updated: '2026-12-15T02:00:00Z'
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-21.md
+  reason: Vincula a segunda falha consecutiva observada da Torre ampliada por modelo desconhecido.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-21-daily.json
+updated: '2026-12-22T02:00:00Z'
 ---
 
 # Bikon Durable Work Orchestration
 
 ```yaml
 categoria: automacao_operacional
-fonte: contrato canonico, requests de 2026-09-16/19, recusas protegidas de 2026-09-22, cadeias canônicas Ronda de 2026-11-06, 2026-11-10 e 2026-11-25, reconciliação de delegação nativa de 2026-11-20 e fechamento executivo read-only de 2026-12-13
+fonte: contrato canonico, requests de 2026-09-16/19, recusas protegidas de 2026-09-22, cadeias canônicas Ronda de 2026-11-06, 2026-11-10 e 2026-11-25, reconciliação de delegação nativa de 2026-11-20 e fechamentos executivos read-only de 2026-12-13 e 2026-12-20
 confiabilidade: alta para os eventos e estados persistidos citados, sem inferir saúde viva ou sucesso de ciclos futuros
-ultima_revisao: 2026-12-14
+ultima_revisao: 2026-12-21
 tags: [bikon, durable-work, relatorios, documentos, sentinel, kowalski, ronda, ninjaone, telegram, lifecycle, idempotencia]
 ```
 
@@ -205,6 +209,14 @@ Proveniência: `BRAIN/99-SISTEMA/brain-v2/reports/coverage-parallel-batch9-20260
 - Retomada segura exige identificar um modelo efetivamente suportado e submeter eventual correção ao responsável competente antes do próximo ciclo. Esta consolidação não alterou configuração, scheduler, modelo ou job.
 
 Proveniência: fechamento main `f72b07cb-c5d9-4c94-9723-54557f993946`, linha 16; identidade no recibo diário de 14/12.
+
+## Torre ampliada de 19/12 — segunda falha consecutiva observada
+
+- O fechamento executivo de 20/12 registrou nova falha da Torre ampliada Kowalski por modelo desconhecido, classificada como segundo erro consecutivo.
+- O recorte não repete o identificador literal do modelo, não contém histórico primário da Torre e não prova falha geral do agente. A ausência de produto continua delimitada à ocorrência observada.
+- Antes do próximo ciclo de 26/12, confirmar modelo suportado no runtime e owner da configuração. Esta consolidação não alterou modelo, scheduler, provider ou job.
+
+Proveniência: fechamento main `1214a34c-ea8c-43cc-bc1b-2107220528e7`, linha 16; identidade e hash no recibo diário de 21/12.
 
 ## Complementos reconciliados — lote 10 de 2026-09-21
 

@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-12-15T02:00:00Z'
+updated: '2026-12-22T02:00:00Z'
 relationships:
 - type: references
   target: BRAIN/20-EMPRESAS/BIKON/README.md
@@ -32,15 +32,19 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-12-14.md
   reason: Vincula a persistência da lacuna semanal e separa o ticketing concluído da coleta e do produto.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-14-daily.json
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-21.md
+  reason: Vincula a persistência da lacuna semanal e a sequência de sete falhas diárias observadas.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-21-daily.json
 ---
 
 # Bitdefender GravityZone - integração Bikon
 
 ```yaml
 categoria: automacao_seguranca
-fonte: conversa com Hebert em 2026-06-18/19, documentação pública Bitdefender consultada na sessão, relatório executivo gerado em 2026-06-19, relatórios operacionais read-only até 2026-08-12, solicitação de licenciamento em 2026-10-20, recuperação semanal reconciliada em 2026-10-26, fechamento executivo/auditoria local de 2026-11-29/30 e fechamentos somente leitura de 2026-12-05/06 e 2026-12-13
+fonte: conversa com Hebert em 2026-06-18/19, documentação pública Bitdefender consultada na sessão, relatório executivo gerado em 2026-06-19, relatórios operacionais read-only até 2026-08-12, solicitação de licenciamento em 2026-10-20, recuperação semanal reconciliada em 2026-10-26, fechamento executivo/auditoria local de 2026-11-29/30 e fechamentos somente leitura de 2026-12-05/06, 2026-12-13 e 2026-12-20
 confiabilidade: media
-ultima_revisao: 2026-12-14
+ultima_revisao: 2026-12-21
 tags: [bikon, bitdefender, gravityzone, seguranca, inventario, endpoints, licenciamento, relatorios, ninjaone, tickets]
 ```
 
@@ -257,3 +261,12 @@ Proveniência: sessão main `96dfb372-ca1e-4230-867a-b738b274b29c`, linha 16; lo
 - Antes de usar o fluxo semanal, confirmar fonte e artefato correntes. Não reutilizar produto antigo, repetir coleta, abrir ticket manual ou comunicar cliente apenas para preencher a lacuna.
 
 Proveniência: fechamento main `f72b07cb-c5d9-4c94-9723-54557f993946`, linhas 1–16; identidade e hash no recibo diário de 14/12.
+
+## Persistência da lacuna semanal e sete falhas diárias — fechamento de 20/12/2026
+
+- O snapshot executivo ainda mostrava a coleta semanal habilitada sem início registrado depois de 21/11 e com próximo horário persistido no passado. Configuração habilitada não comprova execução viva nem produto atual.
+- O fluxo separado Bitdefender → tickets falhou em 20/12 às 02:30 BRT e acumulou sete erros consecutivos observados. O recorte não traz causa canônica, lista de tickets afetados ou estado do provider.
+- O envio semanal anterior de 14/12 havia falhado, e o consumo seguinte estava agendado para 21/12. As fontes estáveis selecionadas não comprovam o resultado desse consumo; agenda não foi tratada como entrega.
+- Antes de retry, uso do relatório ou ação em tickets, confirmar scheduler, fonte, artefato e deduplicação por evidência canônica. Não inferir causa comum ou indisponibilidade do GravityZone apenas pela contagem de erros.
+
+Proveniência: fechamento main `1214a34c-ea8c-43cc-bc1b-2107220528e7`, linha 16; identidade e hash no recibo diário de 21/12.

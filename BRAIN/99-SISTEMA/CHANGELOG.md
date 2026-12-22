@@ -4,13 +4,25 @@ type: state
 title: CHANGELOG.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-20T06:00:00Z'
+updated: '2026-12-22T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
 ---
 
 # CHANGELOG.md
+
+## 2026-12-21, consolidação diária silenciosa — execução em 22/12 às 02:00 UTC
+
+- Criado o diário da data de ciclo em `America/Sao_Paulo` e atualizado o MOC cronológico; nenhuma pessoa, empresa, projeto, agente ou nota permanente nova foi criada.
+- Atualizados os registros existentes de Relatórios Operacionais, ARX Backup → NinjaOne, Bitdefender GravityZone e Bikon Durable Work Orchestration.
+- WhatsApp semanal falhou por arquivo protegido; NinjaOne semanal passou todos os gates para `weekly:2026-12-14:2026-12-18`, com limites explícitos e `EXTERNAL_DELIVERY=NONE`.
+- ARX semanal registrou a quarta falha consecutiva observada por timeout de 720 segundos, sem produto ou cobertura certificados. O ticketing separado encerrou com código `1` e estado intermediário, sem tickets criados comprovados.
+- Bitdefender permaneceu com telemetria semanal antiga e sete falhas diárias consecutivas observadas. A Torre ampliada registrou o segundo erro consecutivo por modelo desconhecido; nenhuma configuração ou operação foi alterada.
+- Consumida por identidade a semanal W51 no commit publicado `3a37503`: recibo e sete produtos declarados coincidiram por SHA-256 e tamanho. Checkpoints Git posteriores não encontraram delta.
+- Inventário obrigatório executado isoladamente com `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40. Pesquisa semântica local concluída read-only/sem refresh; cobertura global permaneceu parcial.
+- Uma leitura nativa de histórico fora do workspace foi bloqueada pelo sandbox e recuperada por parser local somente leitura; nenhuma escrita ou operação externa foi repetida.
+- HEALTH e recibo `brain-v2/reports/coverage-2026-12-21-daily.json` atualizados. Sem push, sync, mensagem, ticket, provider, reenvio ou mutação financeira por esta consolidação; o commit é somente local.
 
 ## 2026-12-20, consolidação semanal silenciosa — 2026-W51
 

@@ -6,7 +6,7 @@ created: '2026-09-21T17:53:52Z'
 created_semantics: Data de criação deste registro estruturado; não é a data de origem do conteúdo legado.
 schema_version: '1.0'
 legacy_content_preserved: true
-updated: '2026-12-15T02:00:00Z'
+updated: '2026-12-22T02:00:00Z'
 relationships:
 - type: references
   target: BRAIN/60-AGENTES/KOWALSKI.md
@@ -44,15 +44,19 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-12-14.md
   reason: Vincula as coletas semanais WhatsApp e NinjaOne validadas para 07–11/12 sem entrega externa.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-14-daily.json
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-21.md
+  reason: Vincula a falha WhatsApp e o produto NinjaOne validado sem entrega externa no ciclo semanal de 14–18/12.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-21-daily.json
 ---
 
 # Relatórios Operacionais Telegram
 
 ```yaml
 categoria: canal_operacional
-fonte: decisão do Hebert em 2026-06-22, ajuste operacional de crons em 2026-08-03, reparo de rota em 2026-08-17, alias-router em 2026-08-19, checkpoint de crons em 2026-08-24, autoridade controlada de Felipe em 2026-08-26, incidente P1 em 2026-08-27/29, cancelamento RSE em 2026-08-31, snapshot da Torre de Controle em 2026-09-01, teste controlado ponta a ponta em 2026-09-02, qualificacao ARX em 2026-09-08/09, fechamento semanal de 2026-09-14, qualificacao do fluxo universal em 2026-09-16, fechamento executivo somente leitura de 2026-11-15, reconciliação da Torre de 2026-11-20, fechamentos WhatsApp de 2026-11-23, evidências diárias NinjaOne de 2026-11-24/25 e coletas semanais de 2026-12-05
+fonte: decisão do Hebert em 2026-06-22, ajuste operacional de crons em 2026-08-03, reparo de rota em 2026-08-17, alias-router em 2026-08-19, checkpoint de crons em 2026-08-24, autoridade controlada de Felipe em 2026-08-26, incidente P1 em 2026-08-27/29, cancelamento RSE em 2026-08-31, snapshot da Torre de Controle em 2026-09-01, teste controlado ponta a ponta em 2026-09-02, qualificacao ARX em 2026-09-08/09, fechamento semanal de 2026-09-14, qualificacao do fluxo universal em 2026-09-16, fechamento executivo somente leitura de 2026-11-15, reconciliação da Torre de 2026-11-20, fechamentos WhatsApp de 2026-11-23, evidências diárias NinjaOne de 2026-11-24/25 e coletas semanais de 2026-12-05, 2026-12-12 e 2026-12-19
 confiabilidade: alta
-ultima_revisao: 2026-12-07
+ultima_revisao: 2026-12-21
 tags: [telegram, relatorios, kowalski, ninjaone, eol, operacao, gateway, identidade-visual, supervisao, idempotencia]
 ```
 
@@ -136,6 +140,15 @@ Proveniência: evidência canônica e cópia publicada com SHA-256 `50d70a…`; 
 - Os fechamentos de 05 e 06/12 trataram esses produtos como prontos para a janela normal de segunda-feira. As fontes selecionadas nesta consolidação não comprovaram o resultado efetivo dos consumos de 07/12; não inferir entrega nem repetir envio.
 
 Proveniência: sessões Sentinel `d8c16e32-9863-4b60-a958-13b68656433f` e `0cd5ad36-2d5e-4840-90e0-def08b7093d3`; identidades completas no recibo diário de 07/12.
+
+## Coletas semanais WhatsApp e NinjaOne — ciclo 14–18/12 observado em 19–20/12/2026
+
+- WhatsApp encerrou `PRODUCTIVE_RESULT=FAIL / MANDATORY_VALIDATION=FAIL` porque o produtor encontrou `WEEKLY_PROTECTED_FILE` no audit local. A ocorrência não certifica geração, consumo, entrega ou falha do provider; qualquer recuperação exige reconciliar acesso e identidade antes de retry.
+- NinjaOne concluiu produto, validação obrigatória, pós-checagem e limpeza em `PASS` para `weekly:2026-12-14:2026-12-18`. A geração tem SHA-256 `6bcf8ede1487c58bbf7373272e97cba8ad247811324efaa50daaced05dc42a7a` e a fonte `2fc9b0404cc2b9ceb167bf6968e6a317fb2c047e5f1d7ee8e78d5e1000964238`.
+- O produto NinjaOne declarou `SOURCE_COVERAGE=AUTHENTICATED_EXPLICIT_LIMITS` e `EXTERNAL_DELIVERY=NONE`. O fechamento executivo posterior registrou resultado do cron, mas não trouxe hash nem prova de entrega; o histórico primário delimita o que foi certificado.
+- Os consumos Kowalski previstos para 21/12 não apareceram nas fontes estáveis selecionadas pela consolidação. Agenda não prova execução, produto, transporte ou leitura e não autoriza replay.
+
+Proveniência: sessões Sentinel `ae3264d7-c22d-4bfc-8f50-e866ce4894cf` e `c5f71035-e8b6-44fe-b8f2-41d862a48454`; fechamento main `1214a34c-ea8c-43cc-bc1b-2107220528e7`; identidades completas no recibo diário de 21/12.
 
 ## Grupo
 

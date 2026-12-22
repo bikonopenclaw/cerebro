@@ -31,16 +31,20 @@ relationships:
   target: BRAIN/01-DIARIO/2026/2026-12-14.md
   reason: Vincula a terceira falha semanal consecutiva observada e sua separação do ticketing posterior.
   source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-14-daily.json
-updated: '2026-12-15T02:00:00Z'
+- type: references
+  target: BRAIN/01-DIARIO/2026/2026-12-21.md
+  reason: Vincula a quarta falha semanal consecutiva observada e a ausência de terminalidade do ticketing separado.
+  source: BRAIN/99-SISTEMA/brain-v2/reports/coverage-2026-12-21-daily.json
+updated: '2026-12-22T02:00:00Z'
 ---
 
 # ARX Backup diário → tickets NinjaOne
 
 ```yaml
 categoria: automacao_monitoramento
-fonte: execuções cron Kowalski em 2026-06-19, 2026-06-23, 2026-06-24, 2026-06-25, 2026-06-26, 2026-06-29, 2026-07-02, 2026-07-06, relatorios operacionais ate 2026-08-12, checkpoints de reativacao em 2026-08-24/25, relatorios Cartorio Gerusa em 2026-08-26, qualificacao/ciclo ARX de 2026-09-08 a 2026-09-10, fechamento semanal entregue em 2026-09-14, ciclo diario de 2026-09-15, requests mensais/qualificacao nativa reconciliadas em 2026-09-16/19, recuperacao mensal de outubro reconciliada em 2026-11-02/23, fechamentos executivos somente leitura de 2026-11-08, 2026-11-15, 2026-11-22, 2026-11-29, 2026-12-06 e 2026-12-13, diagnóstico read-only de 2026-11-20, coletas semanais de 2026-11-28, 2026-12-05 e 2026-12-12 e prévias mensais de novembro reconciliadas em 2026-12-01
+fonte: execuções cron Kowalski em 2026-06-19, 2026-06-23, 2026-06-24, 2026-06-25, 2026-06-26, 2026-06-29, 2026-07-02, 2026-07-06, relatorios operacionais ate 2026-08-12, checkpoints de reativacao em 2026-08-24/25, relatorios Cartorio Gerusa em 2026-08-26, qualificacao/ciclo ARX de 2026-09-08 a 2026-09-10, fechamento semanal entregue em 2026-09-14, ciclo diario de 2026-09-15, requests mensais/qualificacao nativa reconciliadas em 2026-09-16/19, recuperacao mensal de outubro reconciliada em 2026-11-02/23, fechamentos executivos somente leitura de 2026-11-08, 2026-11-15, 2026-11-22, 2026-11-29, 2026-12-06, 2026-12-13 e 2026-12-20, diagnóstico read-only de 2026-11-20, coletas semanais de 2026-11-28, 2026-12-05, 2026-12-12 e 2026-12-19 e prévias mensais de novembro reconciliadas em 2026-12-01
 confiabilidade: alta
-ultima_revisao: 2026-12-14
+ultima_revisao: 2026-12-21
 tags: [arx, backup, ninjaone, tickets, monitoramento, kowalski, relatorio-mensal, no-send]
 ```
 
@@ -432,3 +436,12 @@ Proveniência: sessões Sentinel e Kowalski individualizadas em `BRAIN/99-SISTEM
 - Antes de retry, consumo ou envio extraordinário, reconciliar a execução `7c37267d-88aa-4661-ac36-fcd6d56643cc` e procurar evidência autêntica da mesma identidade. Não repetir a operação apenas para obter estado verde.
 
 Proveniência: sessão Sentinel `7c37267d-88aa-4661-ac36-fcd6d56643cc`, linhas 1–37; fechamento main `f72b07cb-c5d9-4c94-9723-54557f993946`; identidades e hashes no recibo diário de 14/12.
+
+## Coleta semanal de 19/12 — quarta falha consecutiva sem produto certificado
+
+- A execução Sentinel voltou a expirar após `720` segundos no cliente read-only ARX e encerrou `PRODUCTIVE_RESULT=FAIL / MANDATORY_VALIDATION=FAIL`, com `ERROR_CLASS=TimeoutExpired`.
+- Não foram emitidos ciclo lógico, `GENERATION_SHA256`, `SOURCE_COVERAGE`, `SOURCE_SHA256`, pós-checagem ou limpeza. Nenhum produto ou mensagem Telegram foi gerado.
+- Esta é a quarta falha semanal consecutiva observada, após 28/11, 05/12 e 12/12. O fechamento executivo registrou o fluxo separado ARX → tickets com código `1` e resumo ainda `ACTIVE`; isso não comprova tickets criados nem substitui a coleta.
+- Antes de retry, consumo ou envio, reconciliar a ordem `ORDER-SENTINEL-SCHEDULED-ARX-2FB902531AC5DF771BE1CA5E` e a execução correspondente. Não repetir a operação apenas para obter estado verde.
+
+Proveniência: sessão Sentinel `729cb4e9-2b4a-4771-a611-fe742bbd0a8e`, linhas 1–37; fechamento main `1214a34c-ea8c-43cc-bc1b-2107220528e7`, linha 16; identidades completas no recibo diário de 21/12.
