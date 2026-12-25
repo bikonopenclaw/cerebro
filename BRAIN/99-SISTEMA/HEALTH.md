@@ -4,7 +4,7 @@ type: state
 title: HEALTH.md
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-24T02:00:00Z'
+updated: '2026-12-25T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -13,6 +13,15 @@ relationships: []
 # HEALTH.md
 
 Health Score: 96/100
+
+## Verificação de cobertura — 2026-12-24 (execução em 25/12 às 02:00 UTC)
+
+- Data de ciclo calculada em `America/Sao_Paulo`: 24/12. O inventário obrigatório declarou `coverage_complete=false`, zero erros e 18 superfícies ausentes entre 40; metadados não comprovam leitura de conteúdo ou saúde viva.
+- O ciclo anterior foi consumido por identidade no commit publicado `d25f076`; recibo e quatro produtos declarados coincidiram por SHA-256 e tamanho. O sync de 24/12 às 09:00 UTC publicou esse checkpoint, e três syncs posteriores não encontraram delta. Isso comprova somente o transporte Git observado.
+- Nenhuma unidade temática nova apareceu nas cinco fontes estáveis selecionadas. Pendências WhatsApp, ARX, Bitdefender, Torre ampliada, consumos Kowalski, mensal de novembro, prévias ARX, lote fiscal 7 e diários ausentes de 08–11/12 permanecem sem reclassificação.
+- O histórico estabilizado do ciclo anterior e quatro históricos main de sync foram lidos integralmente. Históricos não selecionados, trajectories, Codex, memórias, payloads, providers, anexos, audits e a sessão ativa permaneceram sem leitura integral; ausência de evidência viva não prova inatividade ou saúde dos agentes.
+- Pesquisa semântica local concluída read-only/sem refresh com índice de 24/12 às 02:08 UTC; candidatos orientaram deduplicação e não certificam históricos brutos ou o fim da janela. A busca nativa retornou material histórico.
+- Recibo efetivo: `brain-v2/reports/coverage-2026-12-24-daily.json`. Score legado 96/100 mantido sem recálculo; gates estruturais não certificam conteúdo, completude semântica, saúde viva, aceite humano ou transporte.
 
 ## Verificação de cobertura — 2026-12-23 (execução em 24/12 às 02:00 UTC)
 

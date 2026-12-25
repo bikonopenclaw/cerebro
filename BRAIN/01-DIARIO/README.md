@@ -4,7 +4,7 @@ type: state
 title: MOC Diario
 created: '2026-09-21T21:52:07.972617Z'
 created_semantics: Data do registro estruturado; origem anterior preservada quando aplicável.
-updated: '2026-12-24T02:00:00Z'
+updated: '2026-12-25T02:00:00Z'
 schema_version: '1.0'
 legacy_content_preserved: true
 relationships: []
@@ -147,6 +147,7 @@ Este MOC liga os registros cronologicos do Brain sem mover notas historicas. Ele
 - [[01-DIARIO/2026/2026-12-21|2026-12-21]]
 - [[01-DIARIO/2026/2026-12-22|2026-12-22]]
 - [[01-DIARIO/2026/2026-12-23|2026-12-23]]
+- [[01-DIARIO/2026/2026-12-24|2026-12-24]]
 
 ## Consolidados Semanais
 
